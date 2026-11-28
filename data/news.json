@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:53:08.632Z",
+  "generated_at": "2026-11-28T15:42:07.802Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -125,6 +125,42 @@
     ],
     "myanmar-civil-war": [
       {
+        "title": "Myanmar airstrike on wedding house kills around 20 , say witnesses",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/myanmar-airstrike-on-wedding-house-kills-around-20-say-witnesses",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T13:45:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
+      {
+        "title": "Unexploded Myanmar Military Drone and Bomb Found on Village Rooftop in Arakan",
+        "url": "https://www.bnionline.net/en/news/unexploded-myanmar-military-drone-and-bomb-found-village-rooftop-arakan",
+        "source": "bnionline.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English",
+        "source_country": "Myanmar"
+      },
+      {
+        "title": "Myanmar Junta Shifts to Conciliatory Tone Toward ASEAN After ICJ Ruling",
+        "url": "https://www.bnionline.net/en/news/myanmar-junta-shifts-conciliatory-tone-toward-asean-after-icj-ruling",
+        "source": "bnionline.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English",
+        "source_country": "Myanmar"
+      },
+      {
+        "title": "Genocide Against The Rohingya : The ICJ Ruling Against Myanmar",
+        "url": "https://www.scoop.co.nz/stories/HL2611/S00060/genocide-against-the-rohingya-the-icj-ruling-against-myanmar.htm",
+        "source": "scoop.co.nz",
+        "provider": "GDELT",
+        "published_at": "2026-11-26T04:15:00Z",
+        "language": "English",
+        "source_country": "New Zealand"
+      },
+      {
         "title": "Rohingya genocide: What ICJ's historic ruling really means for Myanmar & its refugees",
         "url": "https://timesofindia.indiatimes.com/world/rest-of-world/rohingya-genocide-what-icjs-historic-ruling-really-means-for-myanmar-its-refugees/articleshow/136119331.cms",
         "source": "The Times of India",
@@ -147,30 +183,6 @@
         "url": "https://www.thegatewaypundit.com/2026/11/iran-war-turns-burmas-hand-dug-oil-wells/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-11-24T14:30:02Z"
-      },
-      {
-        "title": "Malaysia to repatriate another 6,803 Myanmar nationals despite ICJ genocide ruling",
-        "url": "https://abcnews.com/International/wireStory/malaysia-repatriate-6803-myanmar-nationals-despite-icj-genocide-138404157",
-        "source": "Abcnews.com",
-        "published_at": "2026-11-24T11:15:19Z"
-      },
-      {
-        "title": "Malaysia to continue working with Myanmar on refugee repatriation after genocide ruling",
-        "url": "https://www.irishtimes.com/world/asia-pacific/2026/11/24/malaysia-to-continue-working-with-myanmar-on-refugee-repatriation-after-genocide-ruling/",
-        "source": "The Irish Times",
-        "published_at": "2026-11-24T09:38:24Z"
-      },
-      {
-        "title": "Malaysia set to return thousands of Rohingya refugees to Myanmar",
-        "url": "https://www.aljazeera.com/news/2026/11/24/malaysia-set-to-return-thousands-of-rohingya-refugees-to-myanmar-2",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-24T08:21:41Z"
-      },
-      {
-        "title": "Burma’s Junta Courts Washington With Rare Earths as ASEAN Keeps Its Leader Barred From Summits",
-        "url": "https://www.thegatewaypundit.com/2026/11/burmas-junta-courts-washington-rare-earths-as-asean/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-11-23T23:00:33Z"
       }
     ],
     "yemen-civil-war": [
@@ -468,6 +480,32 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Armenia approves US control of controversial transit route",
+        "url": "http://www.azerbaijannews.net/news/279469604/armenia-approves-us-control-of-controversial-transit-route",
+        "source": "azerbaijannews.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Armenia and Azerbaijan seek CIS chairmanship for the first time",
+        "url": "https://www.pan.am/en/628143",
+        "source": "pan.am",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Turkey and Azerbaijan have interconnected interests that may hinder the normalization of relations with Armenia , said Ellen Hovhikyan .",
+        "url": "https://nt.am/en/news/363968/",
+        "source": "nt.am",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:15:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
         "title": "US and Armenia launch Trump-backed regional transit route as Baku welcomes move",
         "url": "https://biztoc.com/x/1f3e8c9a41b1cc10",
         "source": "Biztoc.com",
@@ -514,6 +552,23 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "NYT Iran dam - missile narrative crumbles under statistical scrutiny and engineering evidence",
+        "url": "https://www.presstv.co.uk/Detail/2026/11/21/781246/the-dam-riddle-that-isnt-refuting-the-new-york-times-case-against-irans-water-infrastructure",
+        "source": "presstv.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T12:45:00Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korea tells Swiss diplomat to shut office , leave country",
+        "url": "http://www.indiagazette.com/news/279454321/north-korea-tells-swiss-diplomat-to-shut-office-leave-country",
+        "source": "indiagazette.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T09:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
         "title": "What to know about North Korean move to shut down Swiss diplomatic office",
         "url": "https://abcnews.com/International/wireStory/north-korean-move-shut-swiss-diplomatic-office-138475957",
         "source": "Abcnews.com",
@@ -548,18 +603,6 @@
         "url": "https://www.breitbart.com/asia/2026/11/26/report-expansion-at-north-korean-nuclear-facility-could-help-make-more-weapons-grade-uranium/",
         "source": "Breitbart News",
         "published_at": "2026-11-26T15:40:49Z"
-      },
-      {
-        "title": "North Korean’s Kim Jong Un brazenly inspects nuclear weapons — and declares he’ll ‘never seek the approval of anyone’",
-        "url": "https://nypost.com/2026/11/26/world-news/north-koreans-kim-jong-un-inspects-nuclear-weapons/",
-        "source": "New York Post",
-        "published_at": "2026-11-26T15:28:00Z"
-      },
-      {
-        "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-        "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-        "source": "NPR",
-        "published_at": "2026-11-26T13:31:28Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [],
