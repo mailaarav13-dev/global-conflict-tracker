@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-11-28T20:06:46.212Z",
+  "generated_at": "2026-11-28T23:49:35.724Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
+      {
+        "title": "WW3 map shows 10 safest areas in united kingdom if we go to war - and 6 dangerous places",
+        "url": "https://www.aol.co.uk/articles/ww3-map-shows-10-safest-213300000.html",
+        "source": "aol.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T22:30:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
+      },
+      {
+        "title": "Israeli technology used in Ukrainian attack on Russia amid Starlink speed limit",
+        "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-916388",
+        "source": "jpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T22:30:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "Watch : Zelensky Calls Putin A Killer ... Wants Crimea Bridge Demolished Completely As Russia Warns Nuclear War Inching Closer",
+        "url": "http://www.zerohedge.com/geopolitical/watch-zelensky-wants-putins-crimean-bridge-demolished-completely-russia-warns-nuclear",
+        "source": "zerohedge.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T22:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Iran used Elon Musk Starlink to help wage attacks against US",
+        "url": "https://www.adn.com/nation-world/2026/11/28/iran-used-elon-musks-starlink-to-help-wage-attacks-against-us/",
+        "source": "adn.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T22:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Kyiv offers Black Sea ceasefire, as Putin expands Russia’s navy",
         "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
@@ -71,6 +107,42 @@
     ],
     "myanmar-civil-war": [
       {
+        "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+        "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+        "source": "theguardian.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T22:15:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
+      },
+      {
+        "title": "Dozens reported killed in series of Myanmar air attacks - Grenada Chronicle – Daily Grenada And Caribbean News",
+        "url": "https://grenadachronicle.com/dozens-reported-killed-in-series-of-myanmar-air-attacks/",
+        "source": "grenadachronicle.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T20:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Air strike on Myanmar wedding venue kills 20",
+        "url": "https://www.omanobserver.om/article/1200340/world/asia/air-strike-on-myanmar-wedding-venue-kills-20",
+        "source": "omanobserver.om",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T20:30:00Z",
+        "language": "English",
+        "source_country": "Oman"
+      },
+      {
+        "title": "Airstrikes on wedding venue , other sites kill at least 30 in Myanmar",
+        "url": "https://www.justiceinfo.net/en/169312-airstrikes-on-wedding-venue-other-sites-kill-at-least-30-in-myanmar.html",
+        "source": "justiceinfo.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T20:30:00Z",
+        "language": "English",
+        "source_country": "Syria"
+      },
+      {
         "title": "Rohingya genocide: What ICJ's historic ruling really means for Myanmar & its refugees",
         "url": "https://timesofindia.indiatimes.com/world/rest-of-world/rohingya-genocide-what-icjs-historic-ruling-really-means-for-myanmar-its-refugees/articleshow/136119331.cms",
         "source": "The Times of India",
@@ -93,30 +165,6 @@
         "url": "https://www.thegatewaypundit.com/2026/11/iran-war-turns-burmas-hand-dug-oil-wells/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-11-24T14:30:02Z"
-      },
-      {
-        "title": "Malaysia to repatriate another 6,803 Myanmar nationals despite ICJ genocide ruling",
-        "url": "https://abcnews.com/International/wireStory/malaysia-repatriate-6803-myanmar-nationals-despite-icj-genocide-138404157",
-        "source": "Abcnews.com",
-        "published_at": "2026-11-24T11:15:19Z"
-      },
-      {
-        "title": "Malaysia to continue working with Myanmar on refugee repatriation after genocide ruling",
-        "url": "https://www.irishtimes.com/world/asia-pacific/2026/11/24/malaysia-to-continue-working-with-myanmar-on-refugee-repatriation-after-genocide-ruling/",
-        "source": "The Irish Times",
-        "published_at": "2026-11-24T09:38:24Z"
-      },
-      {
-        "title": "Malaysia set to return thousands of Rohingya refugees to Myanmar",
-        "url": "https://www.aljazeera.com/news/2026/11/24/malaysia-set-to-return-thousands-of-rohingya-refugees-to-myanmar-2",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-24T08:21:41Z"
-      },
-      {
-        "title": "Burma’s Junta Courts Washington With Rare Earths as ASEAN Keeps Its Leader Barred From Summits",
-        "url": "https://www.thegatewaypundit.com/2026/11/burmas-junta-courts-washington-rare-earths-as-asean/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-11-23T23:00:33Z"
       }
     ],
     "yemen-civil-war": [
@@ -243,10 +291,46 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Somalia intelligence operation kills at least 2 senior terrorist al - Shabaab members",
+        "url": "https://aa.com.tr/en/africa/somalia-intelligence-operation-kills-at-least-2-senior-terrorist-al-shabaab-members/4141410",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T21:15:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "Somalia Says Airstrikes Kill Two Senior Al - Shabaab Commanders in Hiran Region",
+        "url": "https://horseedmedia.net/somalia-says-airstrikes-kill-two-senior-al-shabaab-commanders-in-hiran-region/428101/",
+        "source": "horseedmedia.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T20:30:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
+      {
         "title": "America’s Long-Running War On Terror Mission In Somalia Gets Another Chapter",
         "url": "https://dailycaller.com/2026/11/26/somalia-baledogle-airbase-us-military-bancroft-africom/",
         "source": "The Daily Caller",
         "published_at": "2026-11-26T16:57:50Z"
+      },
+      {
+        "title": "Somalia opposition greets Uganda President Museveni planned Mogadishu visit",
+        "url": "https://kenya-today.com/report-somalia-opposition-greets-uganda-president-musevenis-planned-mogadishu-visit-32774/",
+        "source": "kenya-today.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-25T03:45:00Z",
+        "language": "English",
+        "source_country": "Kenya"
+      },
+      {
+        "title": "Somalia Claims 61 Militants Killed",
+        "url": "https://www.riotimesonline.com/somalia-claims-61-al-shabaab-killed-leego/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-25T00:45:00Z",
+        "language": "English",
+        "source_country": "Brazil"
       },
       {
         "title": "Somali President Accuses U.A.E. of Interfering in Internal Affairs, Building Illegal Military Bases",
@@ -265,12 +349,6 @@
         "url": "https://rt-english.com/africa/648999-somali-army-kills-militant-commander/",
         "source": "Rt-english.com",
         "published_at": "2026-11-18T10:42:11Z"
-      },
-      {
-        "title": "US Decides To Keep Funding Somalia Campaign, Reversing Planned Cuts",
-        "url": "https://dailycaller.com/2026/11/17/us-reverses-cuts-un-support-office-in-somalia-unsos-military-funding-african-union/",
-        "source": "The Daily Caller",
-        "published_at": "2026-11-17T13:58:44Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -324,6 +402,32 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Armenia approves US control of controversial transit route",
+        "url": "http://www.azerbaijannews.net/news/279469604/armenia-approves-us-control-of-controversial-transit-route",
+        "source": "azerbaijannews.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Armenia and Azerbaijan seek CIS chairmanship for the first time",
+        "url": "https://www.pan.am/en/628143",
+        "source": "pan.am",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Turkey and Azerbaijan have interconnected interests that may hinder the normalization of relations with Armenia , said Ellen Hovhikyan .",
+        "url": "https://nt.am/en/news/363968/",
+        "source": "nt.am",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:15:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
         "title": "US and Armenia launch Trump-backed regional transit route as Baku welcomes move",
         "url": "https://biztoc.com/x/1f3e8c9a41b1cc10",
         "source": "Biztoc.com",
@@ -364,6 +468,32 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "World 10 most powerful hypersonic missiles ranked - including Putin 15 , 000mph weapon | World | News",
+        "url": "https://www.express.co.uk/news/world/2269183/10-deadliest-hypersonic-missiles-zircon-avangard-putin",
+        "source": "express.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T19:45:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
+      },
+      {
+        "title": "NYT Iran dam - missile narrative crumbles under statistical scrutiny and engineering evidence",
+        "url": "https://www.presstv.co.uk/Detail/2026/11/21/781246/the-dam-riddle-that-isnt-refuting-the-new-york-times-case-against-irans-water-infrastructure",
+        "source": "presstv.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T12:45:00Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korea tells Swiss diplomat to shut office , leave country",
+        "url": "http://www.indiagazette.com/news/279454321/north-korea-tells-swiss-diplomat-to-shut-office-leave-country",
+        "source": "indiagazette.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T09:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
         "title": "North Korea's Kim Vows to Build More Nuclear Weapons After Ignoring Trump's Overture",
         "url": "https://www.military.com/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
         "source": "Military.com",
@@ -392,24 +522,6 @@
         "url": "https://en.protothema.gr/2026/11/26/rift-in-the-putin-kim-jong-un-alliance-north-korea-has-suspended-missile-deliveries-to-russia-kyiv-says/",
         "source": "Protothema.gr",
         "published_at": "2026-11-26T20:52:00Z"
-      },
-      {
-        "title": "Ukrainian intelligence says North Korea paused missile deliveries to Russia amid friction over South Korea",
-        "url": "https://www.foxnews.com/world/ukrainian-intelligence-north-korea-paused-missile-deliveries-russia-friction-south-korea",
-        "source": "Fox News",
-        "published_at": "2026-11-26T19:10:13Z"
-      },
-      {
-        "title": "Report: Expansion at North Korean Nuclear Facility Could Help Make More Weapons-Grade Uranium",
-        "url": "https://www.breitbart.com/asia/2026/11/26/report-expansion-at-north-korean-nuclear-facility-could-help-make-more-weapons-grade-uranium/",
-        "source": "Breitbart News",
-        "published_at": "2026-11-26T15:40:49Z"
-      },
-      {
-        "title": "North Korean’s Kim Jong Un brazenly inspects nuclear weapons — and declares he’ll ‘never seek the approval of anyone’",
-        "url": "https://nypost.com/2026/11/26/world-news/north-koreans-kim-jong-un-inspects-nuclear-weapons/",
-        "source": "New York Post",
-        "published_at": "2026-11-26T15:28:00Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [],
