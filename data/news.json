@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:31:24.548Z",
+  "generated_at": "2026-11-29T15:43:18.711Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -380,6 +380,33 @@
     ],
     "sahel-jihadist-insurgency": [
       {
+        "title": "Nigerian Refugees Reach Benin and Niger",
+        "url": "https://www.riotimesonline.com/benin-nigerian-refugees-unhcr-niger-appeal/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T13:45:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      },
+      {
+        "title": "Chad Says Niger Orders Arab Minority Out",
+        "url": "https://www.riotimesonline.com/chad-says-niger-orders-mahamid-arab-minority-out/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-25T00:45:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      },
+      {
+        "title": "Mali : JNIM Resistance at Niono Costs Government Troops Dearly Despite Air Support – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/11/22/mali-jnim-resistance-at-niono-costs-government-troops-dearly-despite-air-support/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-22T21:30:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
         "title": "Burkina Faso’s rival armed groups turn on each other as state loses ground",
         "url": "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
         "source": "Al Jazeera English",
@@ -434,6 +461,15 @@
     ],
     "haiti-gang-crisis": [
       {
+        "title": "We cant intercept them all - Chang warns of Haitian gangsters eyeing Jamaica with gaps in coastal security | News",
+        "url": "https://jamaica-gleaner.com/article/news/20261128/we-cant-intercept-them-all-chang-warns-haitian-gangsters-eyeing-jamaica-gaps",
+        "source": "jamaica-gleaner.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:45:00Z",
+        "language": "English",
+        "source_country": "Jamaica"
+      },
+      {
         "title": "Bukele’s Salvadoran Troops Destroy Haitian Gang Bosses’ Homes as 400 Mawozo Gang Leader Flees",
         "url": "https://www.thegatewaypundit.com/2026/11/bukeles-salvadoran-troops-destroy-haitian-gang-bosses-homes/",
         "source": "Thegatewaypundit.com",
@@ -456,6 +492,15 @@
         "url": "https://abcnews.com/International/wireStory/bukele-reveals-circumstances-3-salvadoran-soldiers-died-fighting-138378203",
         "source": "Abcnews.com",
         "published_at": "2026-11-23T17:02:13Z"
+      },
+      {
+        "title": "Haitians rally behind Bukele as Salvadoran troops battle gangs",
+        "url": "http://www.trinidadtimes.com/news/279439846/haitians-rally-behind-bukele-as-salvadoran-troops-battle-gangs",
+        "source": "trinidadtimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-22T20:30:00Z",
+        "language": "English",
+        "source_country": "Trinidad and Tobago"
       }
     ],
     "mexico-cartel-conflict": [
@@ -495,10 +540,39 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Armenian PM calls on opposition to support constitutional referendum",
+        "url": "https://www.azernews.az/karabakh/268327.html",
+        "source": "azernews.az",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T10:45:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Iran pushes back as Trump - backed corridor takes shape in Armenia",
+        "url": "https://www.al-monitor.com/originals/2026/11/iran-pushes-back-trump-backed-corridor-takes-shape-armenia",
+        "source": "al-monitor.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T10:15:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
         "title": "Armenia approves US control of controversial transit route",
-        "url": "https://rt-english.com/russia/649431-armenia-approves-us-control-tripp-corridor/",
-        "source": "Rt-english.com",
-        "published_at": "2026-11-28T01:49:33Z"
+        "url": "http://www.azerbaijannews.net/news/279469604/armenia-approves-us-control-of-controversial-transit-route",
+        "source": "azerbaijannews.net",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Armenia and Azerbaijan seek CIS chairmanship for the first time",
+        "url": "https://www.pan.am/en/628143",
+        "source": "pan.am",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:30:00Z",
+        "language": "English"
       },
       {
         "title": "US and Armenia launch Trump-backed regional transit route as Baku welcomes move",
@@ -624,7 +698,35 @@
         "published_at": "2026-11-27T14:42:22Z"
       }
     ],
-    "india-pakistan-kashmir-conflict": [],
+    "india-pakistan-kashmir-conflict": [
+      {
+        "title": "S - 400 Near LoC : India Fifth S - 400 Could Create Pressure on PAF Kashmir Operations",
+        "url": "https://idrw.org/india-fifth-s400-deployment-loc-paf-kashmir-air-operations/",
+        "source": "idrw.org",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Kashmir Solidarity Day 2026 - High Commission for Pakistan , Canberra , Australia",
+        "url": "https://www.pakistan.org.au/kashmir-solidarity-day-2026/",
+        "source": "pakistan.org.au",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:15:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      },
+      {
+        "title": "Pahalgam Terror Attack : Chinese Satellites Doubled Surveillance Passes Over Kashmir Days Before Killings , Report Says",
+        "url": "https://www.freepressjournal.in/india/pahalgam-terror-attack-chinese-satellites-doubled-surveillance-passes-over-kashmir-days-before-killings-report-says",
+        "source": "freepressjournal.in",
+        "provider": "GDELT",
+        "published_at": "2026-11-24T06:15:00Z",
+        "language": "English",
+        "source_country": "India"
+      }
+    ],
     "ethiopia-northern-conflict": [
       {
         "title": "Amnesty seeks independent probe into possible war crimes in Tigray",
@@ -639,7 +741,44 @@
         "published_at": "2026-11-25T11:08:40Z"
       }
     ],
-    "nigeria-internal-security-crisis": [],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "Political Violence : Loose Ends Of State Police Must Be Tightened",
+        "url": "https://leadership.ng/political-violence-loose-ends-of-state-police-must-be-tightened-cdd/",
+        "source": "leadership.ng",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T13:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Security Reports : Electoral Violence Claims 140 Lives In 26 States – IPAC",
+        "url": "https://leadership.ng/security-reports-electoral-violence-claims-140-lives-in-26-states-ipac/",
+        "source": "leadership.ng",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Counter - insurgency : Army Trains 6 , 490 New Soldiers",
+        "url": "https://leadership.ng/counter-insurgency-army-trains-6490-new-soldiers/",
+        "source": "leadership.ng",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Troops Rescue 29 Kidnapped Children , Smash Terror Network In Zamfara , Kaduna",
+        "url": "https://leadership.ng/troops-rescue-29-kidnapped-children-smash-terror-network-in-zamfara-kaduna/",
+        "source": "leadership.ng",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T10:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
     "afghanistan-governance-security-crisis": [
       {
         "title": "PURE EVIL: Taliban Regime Strips Afghan Women of Their Own Names — Forces Officials to Label Them “Granny,” “Goat,” or “Cow” on Medical Records",
@@ -666,6 +805,16 @@
         "published_at": "2026-11-27T16:10:06Z"
       }
     ],
-    "ecuador-organized-crime-crisis": []
+    "ecuador-organized-crime-crisis": [
+      {
+        "title": "Ecuador Security and Crime Explained",
+        "url": "https://www.riotimesonline.com/ecuador-security-crime-explained-2026/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-27T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      }
+    ]
   }
 }
