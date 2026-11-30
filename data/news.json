@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:25:58.718Z",
+  "generated_at": "2026-11-30T19:26:19.955Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -530,6 +530,33 @@
     ],
     "ethiopia-northern-conflict": [
       {
+        "title": "Tide shifts in Sudan war as commanders defect from a notorious militia – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/world/2026/11/30/tide-shifts-in-sudans-war-as-commanders-defect-from-a-notorious-militia",
+        "source": "winnipegfreepress.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T06:45:00Z",
+        "language": "English",
+        "source_country": "Canada"
+      },
+      {
+        "title": "Burhan Warns Neighboring Countries Will Pay the Price for Hostility Toward Sudan",
+        "url": "https://english.aawsat.com/arab-world/5346869-burhan-warns-neighboring-countries-will-%E2%80%98pay-price%E2%80%99-hostility-toward-sudan",
+        "source": "english.aawsat.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:15:00Z",
+        "language": "English",
+        "source_country": "Syria"
+      },
+      {
+        "title": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan",
+        "url": "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+        "source": "garoweonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T05:15:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
+      {
         "title": "Amnesty seeks independent probe into possible war crimes in Tigray",
         "url": "https://timesofindia.indiatimes.com/world/rest-of-world/amnesty-seeks-independent-probe-into-possible-war-crimes-in-tigray/articleshow/136162131.cms",
         "source": "The Times of India",
@@ -540,6 +567,15 @@
         "url": "https://abcnews.com/International/wireStory/amnesty-calls-independent-war-crimes-probe-ethiopian-shelling-138434543",
         "source": "Abcnews.com",
         "published_at": "2026-11-25T11:08:40Z"
+      },
+      {
+        "title": "Ethiopia : Lethal Artillery Strikes On Civilian Neighbourhoods in Tigray Alamata City Must Be Investigated As War Crimes",
+        "url": "https://allafrica.com/stories/202611240073.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-24T06:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
       }
     ],
     "nigeria-internal-security-crisis": [],
@@ -575,6 +611,16 @@
         "published_at": "2026-11-27T16:10:06Z"
       }
     ],
-    "ecuador-organized-crime-crisis": []
+    "ecuador-organized-crime-crisis": [
+      {
+        "title": "Ecuador Security and Crime Explained",
+        "url": "https://www.riotimesonline.com/ecuador-security-crime-explained-2026/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-27T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      }
+    ]
   }
 }
