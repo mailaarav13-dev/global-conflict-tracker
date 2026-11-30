@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:36:24.472Z",
+  "generated_at": "2026-11-30T00:28:14.916Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -327,6 +327,24 @@
     ],
     "syria-transition-crisis": [
       {
+        "title": "Syrian Refugee Found Dead in Freezer : A Tragic Tale of Family Struggles in the Netherlands",
+        "url": "https://gulfnews.com/world/europe/dad-im-cold-let-me-in-syrian-man-found-dead-in-freezer-in-netherlands-1.500765131",
+        "source": "gulfnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T19:30:00Z",
+        "language": "English",
+        "source_country": "United Arab Emirates"
+      },
+      {
+        "title": "The Wild Grass Helping Farmers in Morocco , Syria , and Lebanon Face a Changing Climate",
+        "url": "https://icarda.org/media/blog/wild-grass-helping-farmers-morocco-syria-and-lebanon-face-changing-climate",
+        "source": "icarda.org",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T16:30:00Z",
+        "language": "English",
+        "source_country": "Morocco"
+      },
+      {
         "title": "Turkey Is closing six university units in Syria. Why is it planning one in Damascus?",
         "url": "https://www.israelnationalnews.com/news/437290",
         "source": "Israelnationalnews.com",
@@ -420,6 +438,24 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "Mexican President Sheinbaum calls DEA new criminal cartel hotline interference",
+        "url": "https://riviera-maya-news.com/mexican-president-sheinbaum-calls-deas-new-criminal-cartel-hotline-interference/2026.html",
+        "source": "riviera-maya-news.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T18:30:00Z",
+        "language": "English",
+        "source_country": "Mexico"
+      },
+      {
+        "title": "Mexico files complaint with US over DEA tip line on alleged drug traffickers , corrupt officials",
+        "url": "https://www.wctrib.com/news/national/mexico-files-complaint-with-us-over-dea-tip-line-on-alleged-drug-traffickers-corrupt-officials",
+        "source": "wctrib.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T13:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Why Mexico’s drug kingpins are suddenly falling one by one",
         "url": "https://nypost.com/2026/11/28/opinion/why-mexicos-drug-kingpins-are-suddenly-falling-one-by-one/",
         "source": "New York Post",
@@ -427,9 +463,12 @@
       },
       {
         "title": "Mexico Escalates US Clash Over DEA Plan For New Cartel Tip Line",
-        "url": "https://biztoc.com/x/07d28dbd7c2f7500",
-        "source": "Biztoc.com",
-        "published_at": "2026-11-28T10:35:08Z"
+        "url": "https://www.newsweek.com/mexico-escalates-us-clash-over-dea-plan-for-new-cartel-tip-line-12775414",
+        "source": "newsweek.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T12:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "Trump's DEA creates a Mexican tipline for reporting cartel criminals and Mexico's president has a cow",
@@ -510,6 +549,42 @@
     ],
     "taiwan-strait-tension": [
       {
+        "title": "White House downplays security risk of Jensen Huang affair as the Nvidia CEO heads to Capitol Hill – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/11/29/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill",
+        "source": "winnipegfreepress.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T21:45:00Z",
+        "language": "English",
+        "source_country": "Canada"
+      },
+      {
+        "title": "China Says Reunification Is Inevitable . Just 1 . 8 % of Taiwanese Want It Now .",
+        "url": "https://pjmedia.com/lucas-greenberg/2026/11/29/china-calls-reunification-inevitable-just-18-of-taiwanese-polled-want-it-now-n4959835",
+        "source": "pjmedia.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Taiwan tourism grows 2 . 12 % in first 10 months",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868644",
+        "source": "taipeitimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T21:15:00Z",
+        "language": "English",
+        "source_country": "Taiwan"
+      },
+      {
+        "title": "Taiwan votes to end its nuclear - free status in election where anti - China party makes huge gains",
+        "url": "https://nypost.com/2026/11/29/world-news/taiwan-votes-to-end-its-nuclear-free-status-in-election-where-anti-china-party-makes-huge-gains/",
+        "source": "nypost.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Taiwan election: DPP gains ground but loses Taipei race - DW.com",
         "url": "https://slashdot.org/firehose.pl?op=view&id=186898929",
         "source": "Slashdot.org",
@@ -532,30 +607,6 @@
         "url": "https://www.fairobserver.com/geopolitical-philosophy/taiwans-fate-off-the-agenda-but-on-the-table/",
         "source": "Fair Observer",
         "published_at": "2026-11-28T17:53:31Z"
-      },
-      {
-        "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China - AP News",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186894395",
-        "source": "Slashdot.org",
-        "published_at": "2026-11-28T16:53:32Z"
-      },
-      {
-        "title": "Taiwan's ruling DPP loses Taipei mayoral race as KMT retains capital and New Taipei",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwans-ruling-dpp-loses-taipei-mayoral-race-as-kmt-retains-capital-and-new-taipei/articleshow/136251227.cms",
-        "source": "The Times of India",
-        "published_at": "2026-11-28T16:25:18Z"
-      },
-      {
-        "title": "Partidul de guvernământ din Taiwan a obținut cel mai bun rezultat din ultimul deceniu la alegerile locale de sâmbătă, în ciuda unei campanii agresive, plină de manipulări, a Chinei, pe rețelele sociale. Totuși, opoziția păstrează primăria capitalei Taipei.",
-        "url": "https://www.biziday.ro/377528-2/",
-        "source": "Biziday.ro",
-        "published_at": "2026-11-28T16:20:34Z"
-      },
-      {
-        "title": "Taiwan votes in local elections as China sends warplanes",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/11/28/taiwan-votes-in-local-elections-as-china-sends-warplanes",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-11-28T08:53:59Z"
       }
     ],
     "korean-armistice-standoff": [
@@ -610,10 +661,37 @@
     ],
     "india-pakistan-kashmir-conflict": [
       {
+        "title": "S - 400 Near LoC : India Fifth S - 400 Could Create Pressure on PAF Kashmir Operations",
+        "url": "https://idrw.org/india-fifth-s400-deployment-loc-paf-kashmir-air-operations/",
+        "source": "idrw.org",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Kashmir Solidarity Day 2026 - High Commission for Pakistan , Canberra , Australia",
+        "url": "https://www.pakistan.org.au/kashmir-solidarity-day-2026/",
+        "source": "pakistan.org.au",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:15:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      },
+      {
         "title": "Kashmiri man drowns while trying to ford Kishanganga river to cross LoC",
         "url": "https://timesofindia.indiatimes.com/india/kashmiri-man-drowns-while-trying-to-ford-kishanganga-river-to-cross-loc/articleshow/136254724.cms",
         "source": "The Times of India",
         "published_at": "2026-11-28T19:26:05Z"
+      },
+      {
+        "title": "Pahalgam Terror Attack : Chinese Satellites Doubled Surveillance Passes Over Kashmir Days Before Killings , Report Says",
+        "url": "https://www.freepressjournal.in/india/pahalgam-terror-attack-chinese-satellites-doubled-surveillance-passes-over-kashmir-days-before-killings-report-says",
+        "source": "freepressjournal.in",
+        "provider": "GDELT",
+        "published_at": "2026-11-24T06:15:00Z",
+        "language": "English",
+        "source_country": "India"
       }
     ],
     "ethiopia-northern-conflict": [
