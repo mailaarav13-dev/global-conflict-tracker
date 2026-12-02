@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:06:16.863Z",
+  "generated_at": "2026-12-02T02:47:17.003Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -49,6 +49,42 @@
     ],
     "israel-gaza-war": [
       {
+        "title": "Spain Election Results Are A Disaster For Hamas And Its Followers » Pirate Cove",
+        "url": "https://www.thepiratescove.us/2026/12/01/spains-election-results-are-a-disaster-for-hamas-and-its-followers/comment-page-1/",
+        "source": "thepiratescove.us",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T02:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Georgetown researcher accused of spreading Hamas propaganda can be deported , federal judge rules",
+        "url": "https://www.clevelandjewishnews.com/jns/georgetown-researcher-accused-of-spreading-hamas-propaganda-can-be-deported-federal-judge-rules/article_575fcacc-e9ea-513c-bc0e-511a57a7d988.html",
+        "source": "clevelandjewishnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T21:30:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "UN Watch Links 50 UNRWA Alumni to Hamas as UN Weighs Reforms",
+        "url": "https://www.miragenews.com/un-watch-links-50-unrwa-alumni-to-hamas-as-un-1786333/",
+        "source": "miragenews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T11:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Germany to fund medical treatment for Gaza children evacuated to Jordan",
+        "url": "https://www.hindustantimes.com/world-news/germany-to-fund-medical-aid-for-gaza-children-affected-by-israeli-war-evacuated-to-jordan-israel-palestine-101796103128883.html",
+        "source": "hindustantimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T06:30:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
         "title": "Trump , Board of Peace officials meet on Gaza plan",
         "url": "https://www.rnz.co.nz/news/world/2927451/trump-board-of-peace-officials-meet-on-gaza-plan",
         "source": "rnz.co.nz",
@@ -82,30 +118,6 @@
         "published_at": "2026-11-30T22:30:00Z",
         "language": "English",
         "source_country": "United States"
-      },
-      {
-        "title": "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan",
-        "url": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
-        "source": "Breitbart News",
-        "published_at": "2026-11-30T01:31:05Z"
-      },
-      {
-        "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-30T00:02:34Z"
-      },
-      {
-        "title": "Under pressure from U.S., Israel approves Gaza peace force deployment - Axios",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186909797",
-        "source": "Slashdot.org",
-        "published_at": "2026-11-29T23:53:06Z"
-      },
-      {
-        "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
-        "url": "https://biztoc.com/x/0f3cd2e1ab7406c1",
-        "source": "Biztoc.com",
-        "published_at": "2026-11-29T22:39:33Z"
       }
     ],
     "sudan-civil-war": [
@@ -317,10 +329,46 @@
     ],
     "drc-eastern-conflict": [
       {
+        "title": "Arab News | Rebels advance toward key city in eastern Congo , sending residents fleeing",
+        "url": "https://www.arabnews.com/world/rebels-advance-toward-key-city-in-eastern-congo-sending-residents-fleeing-3014677",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T00:30:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
+        "title": "Rebels advance toward key city in eastern Congo , sending residents fleeing",
+        "url": "https://www.winknews.com/news/international/rebels-advance-toward-key-city-in-eastern-congo-sending-residents-fleeing/article_43d2d1ad-bb86-53c9-b50f-641f9d26c8db.html",
+        "source": "winknews.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T21:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Uganda : Muhoozi Says Uganda Foreign Minister Made Mistake Calling DR Congo Counterpart Without His Permission",
+        "url": "https://allafrica.com/stories/202611300030.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T04:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
         "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
         "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo",
         "source": "Al Jazeera English",
         "published_at": "2026-11-29T19:34:45Z"
+      },
+      {
+        "title": "DRC Joseph Kabila Establishes Parallel Administration in South Kivu",
+        "url": "https://chimpreports.com/drcs-joseph-kabila-establishes-parallel-administration-in-south-kivu/",
+        "source": "chimpreports.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-28T08:45:00Z",
+        "language": "English",
+        "source_country": "Uganda"
       }
     ],
     "somalia-al-shabaab-insurgency": [
@@ -357,6 +405,42 @@
     ],
     "haiti-gang-crisis": [
       {
+        "title": "El Salvador holds second mass trial for hundreds of suspected gang members - Grenada Chronicle – Daily Grenada And Caribbean News",
+        "url": "https://grenadachronicle.com/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members/",
+        "source": "grenadachronicle.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T02:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "What Comes Next Wont Be Pretty . Nayib Bukele Has a Message for Haitian Gang Cowards",
+        "url": "https://wcbm.com/national-headline/what-comes-next-wont-be-pretty-nayib-bukele-has-a-message-for-haitian-gang-cowards/",
+        "source": "wcbm.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T00:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Haiti efforts to save traditional metal art from gang violence earn UNESCO recognition | World",
+        "url": "http://www.rockymounttelegram.com/news/world/haiti-s-efforts-to-save-traditional-metal-art-from-gang-violence-earn-unesco-recognition/article_e6887b54-18a2-5521-9671-cdf0210169b5.html",
+        "source": "rockymounttelegram.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T21:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Arab News | Mass trial of alleged gang members starts in El Salvador",
+        "url": "https://www.arabnews.com/world/mass-trial-of-alleged-gang-members-starts-in-el-salvador-3014822",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T21:30:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
         "title": "Bukele threatens Haitian gang members if they do not surrender",
         "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
         "source": "Al Jazeera English",
@@ -379,18 +463,6 @@
         "url": "https://acecomments.mu.nu/?post=422309",
         "source": "Acecomments.mu.nu",
         "published_at": "2026-11-24T18:22:30Z"
-      },
-      {
-        "title": "Bukele shares details on deaths of Salvadoran troops in Haiti intervention",
-        "url": "https://www.aljazeera.com/news/2026/11/24/bukele-shares-details-on-deaths-of-salvadoran-troops-in-haiti-intervention",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-24T01:06:00Z"
-      },
-      {
-        "title": "Bukele reveals circumstances in which 3 Salvadoran soldiers died fighting gangs in Haiti",
-        "url": "https://abcnews.com/International/wireStory/bukele-reveals-circumstances-3-salvadoran-soldiers-died-fighting-138378203",
-        "source": "Abcnews.com",
-        "published_at": "2026-11-23T17:02:13Z"
       }
     ],
     "mexico-cartel-conflict": [
