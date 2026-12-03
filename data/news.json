@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:56:44.290Z",
+  "generated_at": "2026-12-03T07:35:45.886Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -507,6 +507,42 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
+        "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation",
+        "source": "asiaone.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T03:30:00Z",
+        "language": "English",
+        "source_country": "Singapore"
+      },
+      {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+        "url": "https://www.redandblack.com/international/china-and-north-korea-draw-closer-as-xi-and-kim-agree-to-deepen-cooperation/article_f4733931-504b-4445-87e8-286eb3c3fc44.html",
+        "source": "redandblack.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T00:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "North Korea Kim tells Xi ties with China are first strategic task – Chennaionline",
+        "url": "https://www.chennaionline.com/news/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/",
+        "source": "chennaionline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T06:30:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
+        "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
+        "source": "asiaone.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T06:30:00Z",
+        "language": "English",
+        "source_country": "Singapore"
+      },
+      {
         "title": "China rolls out the red carpet for North Korea's Kim Jong Un",
         "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
         "source": "CBS News",
@@ -529,30 +565,6 @@
         "url": "https://abcnews.com/International/wireStory/north-korean-leaders-latest-visit-china-138552954",
         "source": "Abcnews.com",
         "published_at": "2026-12-01T09:56:46Z"
-      },
-      {
-        "title": "North Korea's Kim Jong Un arrives in Beijing for visit that will help both leaders consolidate power at home",
-        "url": "https://www.cbc.ca/news/world/kim-jong-un-visit-china-9.7442859",
-        "source": "CBC News",
-        "published_at": "2026-12-01T09:55:08Z"
-      },
-      {
-        "title": "North Korea’s Kim Jong Un arrives in Beijing for historic first state visit to China",
-        "url": "https://nypost.com/2026/12/01/world-news/north-koreas-kim-jong-un-arrives-in-beijing-for-historic-first-state-visit-to-china/",
-        "source": "New York Post",
-        "published_at": "2026-12-01T08:10:37Z"
-      },
-      {
-        "title": "North Korea’s Kim Jong Un travels to China for first state visit",
-        "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-01T05:15:15Z"
-      },
-      {
-        "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
-        "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
-        "source": "CNA",
-        "published_at": "2026-12-01T04:33:35Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
