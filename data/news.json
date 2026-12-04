@@ -1,41 +1,98 @@
 {
-  "generated_at": "2026-12-04T09:50:03.825Z",
+  "generated_at": "2026-12-04T13:32:58.326Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships abroad",
-        "url": "https://rt-english.com/news/649545-merz-meloni-zelensky-rebuke/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-01T10:12:26Z"
+        "title": "Emergency at Russia main nuclear research center leaves 5 dead",
+        "url": "https://www.wtae.com/article/russia-sarov-nuclear-research-center-fire/74609497",
+        "source": "wtae.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
-        "title": "Agra youth missing for 6 weeks after joining Russian army, family fears he was sent to Russia-Ukraine war zone, seeks PM Modi and Centre’s intervention",
-        "url": "https://timesofindia.indiatimes.com/city/agra/agra-youth-missing-for-6-weeks-after-joining-russian-army-family-fears-he-was-sent-to-russia-ukraine-war-zone-seeks-pm-modi-and-centres-intervention/articleshow/136324452.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-01T10:11:58Z"
+        "title": "They left Iraq for a better life . They died on the front lines of Russia war",
+        "url": "https://www.krvs.org/npr-news/2026-12-04/they-left-iraq-for-a-better-life-they-died-on-the-front-lines-of-russias-war",
+        "source": "krvs.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
-        "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
-        "url": "https://nypost.com/2026/12/01/world-news/russian-cargo-ship-sunk-off-egypts-coast-in-suspected-drone-attack-weeks-before-ukraine-blitz-on-warship-off-libya-report/",
+        "title": "Five dead at Russian nuclear arms research centre",
+        "url": "https://www.queanbeyanage.com.au/story/9403613/five-dead-at-russian-nuclear-arms-research-centre/",
+        "source": "queanbeyanage.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      },
+      {
+        "title": "France to summon Russian envoy over fake Macron - Burnham exchange on Ukraine",
+        "url": "https://aa.com.tr/en/world/france-to-summon-russian-envoy-over-fake-macron-burnham-exchange-on-ukraine/4147517",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "4 dead in Russian strike on Kyiv shopping mall after days of attacks killed dozens in Ukraine",
+        "url": "https://nypost.com/2026/12/03/world-news/4-killed-in-russian-strike-on-kyiv-shopping-mall-after-days-of-deadly-attacks/",
         "source": "New York Post",
-        "published_at": "2026-12-01T10:04:12Z"
+        "published_at": "2026-12-03T13:09:52Z"
       },
       {
-        "title": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-        "url": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-01T09:53:31Z"
+        "title": "Russian Drone Attacks Across Ukraine Kill Dozens",
+        "url": "https://www.today.com/video/us-warns-russia-ukraine-war-could-spread-into-other-countries-274568773726",
+        "source": "TODAY",
+        "published_at": "2026-12-03T12:29:21Z"
       },
       {
-        "title": "Ukrainians adapt to Russian attacks on railway system",
-        "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+        "title": "Russia hammers Kyiv with a wave of deadly daylight strikes",
+        "url": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572",
+        "source": "NBC News",
+        "published_at": "2026-12-03T12:05:14Z"
+      },
+      {
+        "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
         "source": "NPR",
-        "published_at": "2026-12-01T09:45:02Z"
+        "published_at": "2026-12-03T11:44:42Z"
       }
     ],
     "israel-gaza-war": [
+      {
+        "title": "UN Urges Removal of Aid Barriers in Gaza Amid Floods",
+        "url": "https://www.miragenews.com/un-urges-removal-of-aid-barriers-in-gaza-amid-1788762/",
+        "source": "miragenews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Gaza winter emergency committee declares displacement sites disaster zones",
+        "url": "https://aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "Palestinian woman dies from charcoal fumes used for heating in Gaza",
+        "url": "https://aa.com.tr/en/middle-east/palestinian-woman-dies-from-charcoal-fumes-used-for-heating-in-gaza/4147745",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
       {
         "title": "UN chief warns Israeli aid obstacles are compounding Gaza catastrophic flooding crisis",
         "url": "http://www.iraqsun.com/news/279482903/un-chief-warns-israeli-aid-obstacles-are-compounding-gaza-catastrophic-flooding-crisis",
@@ -46,178 +103,169 @@
         "source_country": "Iraq"
       },
       {
-        "title": "GAZA DEPLOYMENT : Morocco And Uganda To Send First Troops As International Force Prepares To Enter Rafah",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2632093/gaza-deployment-morocco-and-uganda-to-send-first-troops-as-international-force-prepares-to-enter-rafah.html",
-        "source": "theyeshivaworld.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-04T04:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+        "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T12:47:07Z"
       },
       {
-        "title": "Gaza Stabilization Force Eyes 500 Troops Within 60 Days",
-        "url": "https://www.worthynews.com/119586-gaza-stabilization-force-500-troops",
-        "source": "worthynews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-04T03:30:00Z",
-        "language": "English",
-        "source_country": "Israel"
+        "title": "Mother grieves drowned child amid flooding in Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T12:08:55Z"
       },
       {
-        "title": "European countries seek to evacuate 700 Gaza children",
-        "url": "https://www.rte.ie/news/middle-east/2026/1201/1601272-israel-eu-gaza/",
-        "source": "RTE",
-        "published_at": "2026-12-01T09:53:02Z"
-      },
-      {
-        "title": "Trump's Board of Peace says Israel is delaying crucial steps in Gaza peace plan",
-        "url": "https://www.npr.org/2026/12/01/nx-s1-6058188/trumps-board-of-peace-says-israel-is-delaying-crucial-steps-in-gaza-peace-plan",
-        "source": "NPR",
-        "published_at": "2026-12-01T09:45:08Z"
-      },
-      {
-        "title": "Gaza health officials warn of meningitis outbreak due to dire living conditions",
-        "url": "https://www.cbc.ca/news/world/gaza-meningitis-outbreak-9.7442310",
-        "source": "CBC News",
-        "published_at": "2026-12-01T09:00:00Z"
-      },
-      {
-        "title": "IDF intelligence: Hamas unlikely to retaliate until new government is formed",
-        "url": "https://www.israelnationalnews.com/news/437542",
+        "title": "Hamas Hollywood: COGAT recording shows Hamas is staging floods in Gaza",
+        "url": "https://www.israelnationalnews.com/news/437760",
         "source": "Israelnationalnews.com",
-        "published_at": "2026-12-01T07:46:18Z"
+        "published_at": "2026-12-03T09:51:33Z"
       },
       {
-        "title": "Trump meets ‘Board of Peace’ on Gaza plan",
-        "url": "https://punchng.com/trump-meets-board-of-peace-on-gaza-plan/",
-        "source": "The Punch",
-        "published_at": "2026-12-01T07:42:28Z"
+        "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+        "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T09:21:16Z"
       }
     ],
     "sudan-civil-war": [
       {
-        "title": "Uganda Reaffirms Support for Sudan Ahead of Regional Security Leadership Transition",
-        "url": "https://chimpreports.com/uganda-reaffirms-support-for-sudan-ahead-of-regional-security-leadership-transition/",
-        "source": "chimpreports.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-04T06:30:00Z",
-        "language": "English",
-        "source_country": "Uganda"
+        "title": "UAE exits Sudan peace group as scrutiny of UN candidate persists",
+        "url": "https://biztoc.com/x/90698cfcf30d0f32",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-03T11:38:04Z"
       },
       {
-        "title": "UAE withdraws from Sudan peace talks amid criticism",
-        "url": "http://www.mexicostar.com/news/279479923/uae-withdraws-from-sudan-peace-talks-amid-criticism",
-        "source": "mexicostar.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-04T06:30:00Z",
-        "language": "English",
-        "source_country": "Mexico"
-      },
-      {
-        "title": "Sudan conflict : UAE steps away from global mediation group",
-        "url": "http://www.myanmarnews.net/news/279479923/sudan-conflict-uae-steps-away-from-global-mediation-group",
-        "source": "myanmarnews.net",
-        "provider": "GDELT",
-        "published_at": "2026-12-04T05:30:00Z",
-        "language": "English",
-        "source_country": "Myanmar"
-      },
-      {
-        "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-        "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma",
+        "title": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
+        "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs",
         "source": "Al Jazeera English",
-        "published_at": "2026-11-30T17:50:11Z"
+        "published_at": "2026-12-03T11:26:56Z"
       },
       {
-        "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
-        "url": "https://abcnews.com/International/wireStory/tide-shifts-sudans-war-commanders-defect-notorious-militia-138525555",
-        "source": "Abcnews.com",
-        "published_at": "2026-11-30T06:10:15Z"
+        "title": "Quad no more: UAE quits US-led Sudan peace group",
+        "url": "https://rt-english.com/africa/649639-uae-quits-us-led-sudan-peace-group/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-03T10:25:12Z"
       },
       {
-        "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-        "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart",
+        "title": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
+        "url": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power",
         "source": "Al Jazeera English",
-        "published_at": "2026-11-29T13:14:03Z"
+        "published_at": "2026-12-03T08:29:58Z"
+      },
+      {
+        "title": "What does the UAE’s Quad withdrawal mean for Sudan’s peace process?",
+        "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T07:11:32Z"
+      },
+      {
+        "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+        "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T00:15:55Z"
       }
     ],
     "myanmar-civil-war": [
       {
-        "title": "Myanmar bus crash kills at least 24 students and staff",
-        "url": "https://www.rte.ie/news/world/2026/1130/1601092-myanmar-bus-crash/",
-        "source": "RTE",
-        "published_at": "2026-11-30T06:59:39Z"
-      },
-      {
-        "title": "Myanmar military bombs wedding, kills displaced civilians, opposition says",
-        "url": "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346",
+        "title": "Chinese food, Myanmar make-up and Cambodian weddings gain UNESCO status",
+        "url": "https://www.abc.net.au/news/2026-12-03/unesco-cultural-heritage-list-chinese-cuisine-myanmar-thanaka/107457178",
         "source": "ABC News (AU)",
-        "published_at": "2026-11-29T21:45:29Z"
+        "published_at": "2026-12-03T07:22:33Z"
       },
       {
-        "title": "Burma’s Junta Prints Money for the War, Imposes an Artificial Exchange Rate, Then Arrests Money Changers",
-        "url": "https://www.thegatewaypundit.com/2026/11/burmas-junta-prints-money-war-imposes-artificial-exchange/",
+        "title": "UN-approved carbon credit project in Myanmar under fire",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/un-approved-carbon-credit-project-in-myanmar-under-fire",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-03T06:49:28Z"
+      },
+      {
+        "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+        "url": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
+        "source": "The Conversation Africa",
+        "published_at": "2026-12-03T00:47:32Z"
+      },
+      {
+        "title": "Malaysia: Thousands Face Deportation to Myanmar",
+        "url": "https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar",
+        "source": "Human Rights Watch",
+        "published_at": "2026-12-03T00:15:00Z"
+      },
+      {
+        "title": "Smuggled Jet Fuel Keeps Burma’s Junta Bombing as It Blows Up a Monastery School",
+        "url": "https://www.thegatewaypundit.com/2026/12/smuggled-jet-fuel-keeps-burmas-junta-bombing-as/",
         "source": "Thegatewaypundit.com",
-        "published_at": "2026-11-29T19:40:37Z"
+        "published_at": "2026-12-02T15:15:23Z"
       },
       {
-        "title": "Myanmar Strikes Kill Civilians at School, Buddhist Monastery",
-        "url": "https://www.newser.com/story/400785/myanmar-strikes-kill-civilians-at-school-buddhist-monastery.html",
-        "source": "Newser",
-        "published_at": "2026-11-29T17:37:00Z"
+        "title": "Days After World Court Genocide Ruling, Burma Junta Bombs Wedding and Rakhine Town",
+        "url": "https://www.thegatewaypundit.com/2026/12/days-after-world-court-genocide-ruling-burma-junta/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-02T13:30:55Z"
       },
       {
-        "title": "Myanmar protesters reject ICJ genocide ruling on Rohingya",
-        "url": "https://punchng.com/myanmar-protesters-reject-icj-genocide-ruling-on-rohingya/",
-        "source": "The Punch",
-        "published_at": "2026-11-29T09:08:58Z"
-      },
-      {
-        "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-        "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
-        "source": "Abcnews.com",
-        "published_at": "2026-11-29T07:02:47Z"
-      },
-      {
-        "title": "60 killed in Myanmar air strikes - Who is behind it?",
-        "url": "https://english.gossiplankanews.com/2026/11/60-killed-in-myanmar-air-strikes-who-is.html",
-        "source": "Gossiplankanews.com",
-        "published_at": "2026-11-29T04:30:52Z"
-      },
-      {
-        "title": "Myanmar military air strikes kill dozens, targeting wedding venue, school and residential areas",
-        "url": "https://english.khabarhub.com/2026/29/577428/",
-        "source": "Khabarhub.com",
-        "published_at": "2026-11-29T01:19:27Z"
+        "title": "Mizoram CM says Myanmar govt sought his help for peace negotiations",
+        "url": "https://timesofindia.indiatimes.com/city/guwahati/mizoram-cm-says-myanmar-govt-sought-his-help-for-peace-negotiations/articleshow/136344328.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-01T18:05:31Z"
       }
     ],
     "yemen-civil-war": [
       {
-        "title": "Saudi Arabia: Two Houthi cruise missiles and six drones intercepted",
-        "url": "https://www.israelnationalnews.com/flashes/699031",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-01T04:20:07Z"
+        "title": "No warning: Houthi missile hits building 6 miles from UFC Saudi Arabia venue",
+        "url": "https://www.mmamania.com/ufc-news/489485/no-warning-houthi-missile-hits-building-6-miles-from-ufc-saudi-arabia-venue",
+        "source": "MMA Mania",
+        "published_at": "2026-12-03T13:00:00Z"
       },
       {
-        "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-        "url": "https://biztoc.com/x/4318aa88a2fefa28",
+        "title": "Pakistan to join Saudi in response to Houthi attacks: Pak defence minister",
+        "url": "https://www.business-standard.com/world-news/pakistan-to-join-saudi-in-response-to-houthi-attacks-pak-defence-minister-126120300170_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-03T06:58:53Z"
+      },
+      {
+        "title": "Saudi coalition says intercepted Houthi missile fired towards Riyadh",
+        "url": "https://www.hurriyetdailynews.com/saudi-coalition-says-intercepted-houthi-missile-fired-towards-riyadh-230101",
+        "source": "Hurriyet Daily News",
+        "published_at": "2026-12-03T06:14:47Z"
+      },
+      {
+        "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+        "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T04:41:00Z"
+      },
+      {
+        "title": "Pakistan set to join Saudi Arabia in response to Houthi attacks",
+        "url": "https://m.economictimes.com/news/defence/pakistan-set-to-join-saudi-arabia-in-response-to-houthi-attacks/articleshow/136400772.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-03T04:36:01Z"
+      },
+      {
+        "title": "Saudi Arabia seeks UN terrorist designation for Houthis; Russia warns move could undermine peace efforts",
+        "url": "https://m.economictimes.com/news/defence/saudi-arabia-seeks-un-terrorist-designation-for-houthis-russia-warns-move-could-undermine-peace-efforts/articleshow/136399256.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-03T03:25:06Z"
+      },
+      {
+        "title": "Saudi Arabia downs Houthi missile aimed at Riyadh",
+        "url": "https://biztoc.com/x/4b01555b086b0055",
         "source": "Biztoc.com",
-        "published_at": "2026-12-01T04:17:18Z"
+        "published_at": "2026-12-03T02:14:40Z"
       },
       {
-        "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
-        "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-01T03:47:08Z"
-      },
-      {
-        "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
-        "url": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-01T02:10:27Z"
+        "title": "Israel’s Unit 9900: Directly Aiding Saudi Targeting In Yemen While Committing Genocide In Gaza",
+        "url": "https://activistpost.com/israels-unit-9900-directly-aiding-saudi-targeting-in-yemen-while-committing-genocide-in-gaza/",
+        "source": "Activistpost.com",
+        "published_at": "2026-12-02T23:00:00Z"
       }
     ],
     "south-china-sea-dispute": [
+      {
+        "title": "Prabowo renews South China Sea joint development proposal to China",
+        "url": "https://en.antaranews.com/news/447143/prabowo-renews-south-china-sea-joint-development-proposal-to-china",
+        "source": "Antaranews.com",
+        "published_at": "2026-12-03T10:01:53Z"
+      },
       {
         "title": "Malaysia committed to diplomacy in solving South China Sea issues",
         "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/26/malaysia-committed-to-diplomacy-in-solving-south-china-sea-issues",
@@ -227,61 +275,92 @@
     ],
     "israel-iran-confrontation": [
       {
-        "title": "Israel was a ‘step away’ from attacking Iran but called off strikes over lack of US support: Official",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-was-a-step-away-from-attacking-iran-but-called-off-strikes-over-lack-of-us-support-official/articleshow/136325564.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-01T10:48:05Z"
-      },
-      {
-        "title": "Israel’s Eisenkot speaks with Trump as coalition talks gain steam",
-        "url": "https://www.irishtimes.com/world/middle-east/2026/12/01/israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-01T10:06:21Z"
-      },
-      {
-        "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-        "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-01/ty-article/.premium/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/000001a2-30e6-d4e3-a3a6-f3ef1d9d0000",
-        "source": "Haaretz",
-        "published_at": "2026-12-01T09:29:47Z"
+        "title": "Katz urges joint US-Israeli action against Iran",
+        "url": "https://biztoc.com/x/ede92a0c3b338fd5",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-03T11:54:23Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Rubio warns Russia - Ukraine conflict could metastasize into other nations amid NATO airspace threats",
+        "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats",
+        "source": "thenews.com.pk",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T02:30:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
+        "title": "Pipeline security key to Nigeria $50bn offshore oil goal",
+        "url": "https://punchng.com/oil-production-ambitions-raise-stakes-for-pipeline-security/",
+        "source": "punchng.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T01:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Libya Tripoli - based government recalls ambassador to Ukraine for consultations over Benghazi port attack",
+        "url": "https://aa.com.tr/en/middle-east/libya-s-tripoli-based-government-recalls-ambassador-to-ukraine-for-consultations-over-benghazi-port-attack/4142268",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T20:30:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "France election rules bar big spenders like Musk , can derail maverick runs for presidency",
+        "url": "https://www.wlky.com/article/frances-election-bar-big-spender-presidency/74556567",
+        "source": "wlky.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T18:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ],
     "syria-transition-crisis": [
       {
-        "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-        "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-        "source": "NPR",
-        "published_at": "2026-11-30T20:46:16Z"
+        "title": "Former Assad aide held in France over chemical attack that killed hundreds in Syria",
+        "url": "https://abcnews.com/International/wireStory/former-assad-aide-detained-france-2013-chemical-attack-138627858",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-03T12:49:53Z"
       },
       {
-        "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-        "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+        "title": "UK urged to press Syria on protecting religious minorities after attack on archbishop",
+        "url": "https://www.christiantoday.com/news/uk-urged-to-press-syria-on-protecting-religious-minorities-after-attack-on-archbishop",
+        "source": "Christiantoday.com",
+        "published_at": "2026-12-03T12:20:00Z"
+      },
+      {
+        "title": "Trump Clears Way For US Weapons Sales To Syria, Despite Leader's Al-Qaeda Ties",
+        "url": "https://biztoc.com/x/1a259b6b9e91b7bf",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-03T03:45:28Z"
+      },
+      {
+        "title": "Syria’s Yazidis fear loss of religious identity as schools drop their faith classes",
+        "url": "https://www.voanews.com/a/syrias-yazidis-fear-loss-of-religious-identity-as-schools-drop-their-faith-classes/8230490.html",
+        "source": "VOA News",
+        "published_at": "2026-12-02T21:30:20Z"
+      },
+      {
+        "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+        "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks",
         "source": "Al Jazeera English",
-        "published_at": "2026-11-30T15:35:47Z"
+        "published_at": "2026-12-02T21:24:49Z"
       },
       {
-        "title": "Former Assad aide Bassam al-Hassan arrested in Lebanon over Syria chemical attacks",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/former-assad-aide-bassam-al-hassan-arrested-in-lebanon-over-syria-chemical-attacks/articleshow/136297404.cms",
-        "source": "The Times of India",
-        "published_at": "2026-11-30T14:12:38Z"
+        "title": "Syria general, Assad adviser extradited to France on war crime charges",
+        "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821",
+        "source": "DW (English)",
+        "published_at": "2026-12-02T20:23:00Z"
       },
       {
-        "title": "Firms selling arms to Israel, Syria and Myanmar to be denied Welsh government support",
-        "url": "https://www.bbc.com/news/articles/cqkg7j0jx42wo",
-        "source": "BBC News",
-        "published_at": "2026-11-30T11:04:19Z"
-      },
-      {
-        "title": "The First Advent Candle Stands for Hope. In Syria, Nigeria and Iran, Christians Light It Under Threat",
-        "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-11-29T21:20:42Z"
-      },
-      {
-        "title": "Damascus eyes potential Eisenkot premiership with cautious optimism",
-        "url": "https://www.israelnationalnews.com/news/437401",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-11-29T18:49:54Z"
+        "title": "Trump administration clears Syria to receive military assistance",
+        "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-02T20:22:40Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -336,37 +415,13 @@
         "source_country": "Saudi Arabia"
       },
       {
-        "title": "Rebels advance toward key city in eastern Congo , sending residents fleeing",
-        "url": "https://www.winknews.com/news/international/rebels-advance-toward-key-city-in-eastern-congo-sending-residents-fleeing/article_43d2d1ad-bb86-53c9-b50f-641f9d26c8db.html",
-        "source": "winknews.com",
-        "provider": "GDELT",
-        "published_at": "2026-11-30T21:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
         "title": "Rebels advance toward key city in eastern Congo, sending residents fleeing",
         "url": "https://abcnews.com/International/wireStory/rebels-advance-key-city-eastern-congo-sending-residents-138543417",
         "source": "Abcnews.com",
         "published_at": "2026-11-30T20:44:07Z"
-      },
-      {
-        "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-        "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-29T19:34:45Z"
       }
     ],
     "somalia-al-shabaab-insurgency": [
-      {
-        "title": "US Has Launched at Least 104 Airstrikes in Somalia This Year",
-        "url": "https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/",
-        "source": "news.antiwar.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-02T02:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
       {
         "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
         "url": "https://press.un.org/en/2026/sc16521.doc.htm",
@@ -378,33 +433,6 @@
         "url": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo",
         "source": "Www.gov.uk",
         "published_at": "2026-11-30T21:41:49Z"
-      },
-      {
-        "title": "BUILDING PARTNERSHIPS FOR A SECURE AND PEACEFUL SOMALIA – Ministry of Defence – Kenya",
-        "url": "https://www.mod.go.ke/news/building-partnerships-for-a-secure-and-peaceful-somalia/",
-        "source": "mod.go.ke",
-        "provider": "GDELT",
-        "published_at": "2026-11-29T19:15:00Z",
-        "language": "English",
-        "source_country": "Kenya"
-      },
-      {
-        "title": "Somalia intelligence operation kills at least 2 senior terrorist al - Shabaab members",
-        "url": "https://aa.com.tr/en/africa/somalia-intelligence-operation-kills-at-least-2-senior-terrorist-al-shabaab-members/4141410",
-        "source": "aa.com.tr",
-        "provider": "GDELT",
-        "published_at": "2026-11-28T21:15:00Z",
-        "language": "English",
-        "source_country": "Turkey"
-      },
-      {
-        "title": "Somalia Says Airstrikes Kill Two Senior Al - Shabaab Commanders in Hiran Region",
-        "url": "https://horseedmedia.net/somalia-says-airstrikes-kill-two-senior-al-shabaab-commanders-in-hiran-region/428101/",
-        "source": "horseedmedia.net",
-        "provider": "GDELT",
-        "published_at": "2026-11-28T20:30:00Z",
-        "language": "English",
-        "source_country": "Somalia"
       },
       {
         "title": "America’s Long-Running War On Terror Mission In Somalia Gets Another Chapter",
@@ -420,6 +448,24 @@
       }
     ],
     "haiti-gang-crisis": [
+      {
+        "title": "Haiti opens new public hospital in major triumph over violent gangs",
+        "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
+        "source": "NBC News",
+        "published_at": "2026-12-02T21:28:29Z"
+      },
+      {
+        "title": "El Salvador president issues ultimatum to Haiti gangs",
+        "url": "https://nypost.com/video/el-salvador-president-issues-ultimatum-to-haiti-gangs/",
+        "source": "New York Post",
+        "published_at": "2026-12-01T21:20:03Z"
+      },
+      {
+        "title": "Haiti's security forces raid notorious gang stronghold",
+        "url": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo",
+        "source": "BBC News",
+        "published_at": "2026-12-01T12:30:16Z"
+      },
       {
         "title": "Salvadoran forces deploy armed robot dogs alongside troops to combat gangs in Haiti",
         "url": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti",
@@ -437,56 +483,32 @@
         "url": "https://abcnews.com/International/wireStory/jamaica-reinforces-coastal-borders-fears-grow-gangs-fleeing-138535498",
         "source": "Abcnews.com",
         "published_at": "2026-11-30T16:30:04Z"
-      },
-      {
-        "title": "Robot dogs join the fight against Haitian gangs",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-30T03:42:48Z"
-      },
-      {
-        "title": "Bukele threatens Haitian gang members if they do not surrender",
-        "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
-        "source": "Al Jazeera English",
-        "published_at": "2026-11-29T22:18:21Z"
-      },
-      {
-        "title": "El Salvador’s Bukele calls on Haitian gangs to surrender",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/11/30/el-salvador-s-bukele-calls-on-haitian-gangs-to-surrender",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-11-29T22:15:20Z"
-      },
-      {
-        "title": "Bukele’s Salvadoran Troops Destroy Haitian Gang Bosses’ Homes as 400 Mawozo Gang Leader Flees",
-        "url": "https://www.thegatewaypundit.com/2026/11/bukeles-salvadoran-troops-destroy-haitian-gang-bosses-homes/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-11-26T21:40:14Z"
-      },
-      {
-        "title": "Salvadoran President Nakib Bukele Is Now Taking Requests from Twitter About Which Haitian Gang Mansions He Should Bomb Next",
-        "url": "https://acecomments.mu.nu/?post=422309",
-        "source": "Acecomments.mu.nu",
-        "published_at": "2026-11-24T18:22:30Z"
       }
     ],
     "mexico-cartel-conflict": [
       {
-        "title": "Mexican President Claims Country's War on Drugs Was Unconstitutional, Illegal",
-        "url": "https://www.breitbart.com/border/2026/11/30/mexican-president-claims-war-on-drugs-was-unconstitutional-and-illegal/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-01T00:35:24Z"
+        "title": "In the Dystopia of ‘Azul,’ a Boy and His Robot Dog Search for His Father in Cartel-Bloodied Mexico",
+        "url": "https://variety.com/2026/film/features/azul-young-man-robot-dog-1236962832/",
+        "source": "Variety",
+        "published_at": "2026-12-02T22:51:22Z"
       },
       {
-        "title": "Why Mexico’s drug kingpins are suddenly falling one by one",
-        "url": "https://nypost.com/2026/11/28/opinion/why-mexicos-drug-kingpins-are-suddenly-falling-one-by-one/",
+        "title": "Car bombs rock Mexico as cartel turf war intensifies, one injured",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/car-bombs-rock-mexico-as-cartel-turf-war-intensifies-one-injured/articleshow/136358000.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-02T04:24:14Z"
+      },
+      {
+        "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
+        "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-02T01:46:52Z"
+      },
+      {
+        "title": "Car bombings rock Mexican towns in latest violence during brutal cartel turf war",
+        "url": "https://nypost.com/2026/12/01/world-news/car-bombings-rock-mexican-towns-in-latest-surge-of-cartel-violence/",
         "source": "New York Post",
-        "published_at": "2026-11-28T13:00:00Z"
-      },
-      {
-        "title": "Mexico Escalates US Clash Over DEA Plan For New Cartel Tip Line",
-        "url": "https://biztoc.com/x/07d28dbd7c2f7500",
-        "source": "Biztoc.com",
-        "published_at": "2026-11-28T10:35:08Z"
+        "published_at": "2026-12-01T22:20:59Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [],
@@ -500,154 +522,98 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
-        "title": "Armenia approves US control of controversial transit route",
-        "url": "https://rt-english.com/russia/649431-armenia-approves-us-control-tripp-corridor/",
-        "source": "Rt-english.com",
-        "published_at": "2026-11-28T01:49:33Z"
+        "title": "‘Defence sales chapter reopened’: Azerbaijan signals major reset in US ties",
+        "url": "https://economictimes.indiatimes.com/news/short-videos/defence-sales-chapter-reopened-azerbaijan-signals-major-reset-in-us-ties/videoshow/136354100.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-02T01:42:03Z"
       },
       {
-        "title": "US and Armenia launch Trump-backed regional transit route as Baku welcomes move",
-        "url": "https://biztoc.com/x/1f3e8c9a41b1cc10",
+        "title": "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
+        "url": "https://biztoc.com/x/e8769e0bbef46ba6",
         "source": "Biztoc.com",
-        "published_at": "2026-11-24T12:29:32Z"
+        "published_at": "2026-12-01T21:06:26Z"
+      },
+      {
+        "title": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
+        "url": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html",
+        "source": "OilPrice.com",
+        "published_at": "2026-12-01T19:00:00Z"
+      },
+      {
+        "title": "Trump ends decades-old restrictions on Azerbaijan over its long conflict with Armenia",
+        "url": "https://m.economictimes.com/news/international/world-news/trump-ends-decades-old-restrictions-on-azerbaijan-over-its-long-conflict-with-armenia/articleshow/136345425.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-01T18:39:39Z"
       }
     ],
     "taiwan-strait-tension": [
       {
-        "title": "Taiwan server makers turn back to China as costs rise",
-        "url": "https://www.digitimes.com/news/a20261201VL222/taiwan-manufacturing-production-2026-hardware.html",
-        "source": "Digitimes",
-        "published_at": "2026-12-01T08:55:00Z"
-      },
-      {
-        "title": "Direct flights between India, Taiwan resume after gap of six years",
-        "url": "https://www.business-standard.com/external-affairs-defence-security/news/direct-flights-between-india-taiwan-resume-after-gap-of-six-years-126120100523_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-01T08:35:01Z"
-      },
-      {
-        "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag - Investing.com",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186921727",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-01T07:13:03Z"
-      },
-      {
-        "title": "‘Cannot Be Stopped’: China Doubles Down on Reunification After Meeting Taiwan Opposition, and Crypto Bettors…",
-        "url": "https://biztoc.com/x/4741be1280c92b1d",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-01T06:33:23Z"
-      },
-      {
-        "title": "China hosts Taiwan’s opposition, repeats call for ‘reunification’",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-01T04:11:15Z"
-      },
-      {
-        "title": "Taiwan Made Me Look Twice (10 Photos)",
-        "url": "https://streetartutopia.com/2026/12/01/taiwan-rock-formations-murals-and-street-sights/",
-        "source": "Streetartutopia.com",
-        "published_at": "2026-12-01T00:20:44Z"
-      },
-      {
-        "title": "US drone startups surge under Pentagon's DDP, opening supply chain doors for Taiwan",
-        "url": "https://www.digitimes.com/news/a20261130PD230/supply-chain-manufacturing-production-2026-competition.html",
-        "source": "Digitimes",
-        "published_at": "2026-11-30T23:39:38Z"
-      },
-      {
-        "title": "Taiwan’s local elections set stage for 2028 presidential race",
-        "url": "https://www.voanews.com/a/taiwan-s-local-elections-set-stage-for-2028-presidential-race/8229612.html",
+        "title": "US congratulates Taiwan on local elections, rejects interference allegation",
+        "url": "https://www.voanews.com/a/us-congratulates-taiwan-on-local-elections-rejects-interference-allegations-20261202/8230468.html",
         "source": "VOA News",
-        "published_at": "2026-11-30T22:05:39Z"
+        "published_at": "2026-12-02T20:18:28Z"
       }
     ],
     "korean-armistice-standoff": [
       {
-        "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
-        "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation",
-        "source": "asiaone.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-03T03:30:00Z",
-        "language": "English",
-        "source_country": "Singapore"
+        "title": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
+        "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-03T11:21:51Z"
       },
       {
-        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-        "url": "https://www.redandblack.com/international/china-and-north-korea-draw-closer-as-xi-and-kim-agree-to-deepen-cooperation/article_f4733931-504b-4445-87e8-286eb3c3fc44.html",
-        "source": "redandblack.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-03T00:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports - Reuters",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=186949461",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-03T10:53:02Z"
       },
       {
-        "title": "North Korea Kim tells Xi ties with China are first strategic task – Chennaionline",
-        "url": "https://www.chennaionline.com/news/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/",
-        "source": "chennaionline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-02T06:30:00Z",
-        "language": "English",
-        "source_country": "India"
+        "title": "Takeaways from North Korean leader Kim's second and third days in China",
+        "url": "https://m.economictimes.com/news/international/world-news/takeaways-from-north-korean-leader-kims-second-and-third-days-in-china/articleshow/136413093.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-03T10:19:36Z"
       },
       {
-        "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
-        "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
-        "source": "asiaone.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-02T06:30:00Z",
-        "language": "English",
-        "source_country": "Singapore"
+        "title": "South Korea says China has not accepted North Korea as nuclear weapons state: Report",
+        "url": "https://www.channelnewsasia.com/east-asia/south-korea-china-pyongyang-nuclear-weapons-state-6601061",
+        "source": "CNA",
+        "published_at": "2026-12-03T06:02:43Z"
       },
       {
-        "title": "China rolls out the red carpet for North Korea's Kim Jong Un",
-        "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
-        "source": "CBS News",
-        "published_at": "2026-12-01T10:43:59Z"
+        "title": "The Xi-Kim summit could bring Trump and North Korea back to the negotiating table",
+        "url": "https://m.economictimes.com/news/international/world-news/xi-kim-summit-could-bring-trump-kim-back-to-negotiating-table-north-korea-nuclear-talks/articleshow/136399539.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-03T03:40:48Z"
       },
       {
-        "title": "Kim meets Xi in Beijing as China and North Korea seek to strengthen ties, regional clout",
-        "url": "https://timesofindia.indiatimes.com/world/china/kim-meets-xi-in-beijing-as-china-and-north-korea-seek-to-strengthen-ties-and-regional-clout/articleshow/136324610.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-01T10:29:43Z"
+        "title": "North Korea and China pledged closer ties in Kim’s first state visit",
+        "url": "https://thechronicle.com.gh/north-korea-and-china-pledged-closer-ties-in-kims-first-state-visit/",
+        "source": "Thechronicle.com.gh",
+        "published_at": "2026-12-03T00:27:42Z"
       },
       {
-        "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
-        "url": "https://abcnews.com/Business/wireStory/north-korean-leader-kim-jong-meets-xi-begins-138556803",
+        "title": "China and North Korea hail growing ties during Beijing summit",
+        "url": "https://www.irishtimes.com/world/asia-pacific/2026/12/02/china-and-north-korea-hail-growing-ties-during-beijing-summit/",
+        "source": "The Irish Times",
+        "published_at": "2026-12-02T18:42:32Z"
+      },
+      {
+        "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
+        "url": "https://abcnews.com/International/wireStory/north-korean-leader-kims-summit-chinese-president-xi-138596389",
         "source": "Abcnews.com",
-        "published_at": "2026-12-01T10:00:12Z"
-      },
-      {
-        "title": "What to know about North Korean leader's latest visit to China",
-        "url": "https://abcnews.com/International/wireStory/north-korean-leaders-latest-visit-china-138552954",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-01T09:56:46Z"
+        "published_at": "2026-12-02T13:12:20Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
       {
-        "title": "Kashmiri man drowns while trying to ford Kishanganga river to cross LoC",
-        "url": "https://timesofindia.indiatimes.com/india/kashmiri-man-drowns-while-trying-to-ford-kishanganga-river-to-cross-loc/articleshow/136254724.cms",
+        "title": "1,200kg heroin, 380 weapons seized along Pak border in 2026: BSF",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/1200kg-heroin-380-weapons-seized-along-pak-border-in-2026-bsf/articleshow/136387438.cms",
         "source": "The Times of India",
-        "published_at": "2026-11-28T19:26:05Z"
+        "published_at": "2026-12-02T18:15:00Z"
       }
     ],
-    "ethiopia-northern-conflict": [
-      {
-        "title": "Amnesty seeks independent probe into possible war crimes in Tigray",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/amnesty-seeks-independent-probe-into-possible-war-crimes-in-tigray/articleshow/136162131.cms",
-        "source": "The Times of India",
-        "published_at": "2026-11-25T12:57:02Z"
-      }
-    ],
-    "nigeria-internal-security-crisis": [
-      {
-        "title": "A militant group in Nigeria ramps up homemade drones for attacks on the military",
-        "url": "https://abcnews.com/Technology/wireStory/militant-group-nigeria-ramps-homemade-drones-attacks-military-138537634",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-01T02:24:59Z"
-      }
-    ],
+    "ethiopia-northern-conflict": [],
+    "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": []
   }
