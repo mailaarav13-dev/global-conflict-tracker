@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:34:05.452Z",
+  "generated_at": "2026-12-06T00:15:13.707Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -191,6 +191,33 @@
     ],
     "israel-iran-confrontation": [
       {
+        "title": "Iran claims 5 oil tankers have exploded , and other Mideast news",
+        "url": "http://www.goskagit.com/news/nation/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/article_474813e0-8aac-5df3-81ae-61ad46bd504c.html",
+        "source": "goskagit.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+        "source": "theyeshivaworld.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "US F - 16 jet struck by a missile fired by another US jet , Iran top military command claims",
+        "url": "https://aa.com.tr/en/americas/us-f-16-jet-struck-by-a-missile-fired-by-another-us-jet-irans-top-military-command-claims/4148622",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T12:30:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
         "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
         "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war",
         "source": "Al Jazeera English",
@@ -341,6 +368,15 @@
         "published_at": "2026-12-04T06:50:37Z"
       },
       {
+        "title": "Robot gun dog sent into combat against gangs",
+        "url": "https://www.aol.com/articles/robot-gun-dogs-sent-combat-192500000.html",
+        "source": "aol.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T02:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
         "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
         "source": "Al Jazeera English",
@@ -354,9 +390,21 @@
       },
       {
         "title": "Haiti opens new public hospital in major triumph over violent gangs",
-        "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
-        "source": "NBC News",
-        "published_at": "2026-12-02T21:28:29Z"
+        "url": "https://www.manilatimes.net/2026/12/03/world/americas-emea/haiti-opens-new-public-hospital-in-major-triumph-over-violent-gangs/2482543",
+        "source": "manilatimes.net",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T01:30:00Z",
+        "language": "English",
+        "source_country": "Philippines"
+      },
+      {
+        "title": "Jamaica tightens border security over Haiti gang concerns",
+        "url": "https://haitiantimes.com/2026/12/01/jamaica-haiti-gangs-border-security/",
+        "source": "haitiantimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T03:30:00Z",
+        "language": "English",
+        "source_country": "Haiti"
       },
       {
         "title": "El Salvador president issues ultimatum to Haiti gangs",
@@ -440,10 +488,31 @@
         "published_at": "2026-12-04T11:47:03Z"
       },
       {
-        "title": "Suspected China-linked Threads accounts targeted Taiwan polls with thousands of posts, think-tank says",
+        "title": "Suspected China - linked Threads accounts targeted Taiwan polls with thousands of posts , think - tank says",
         "url": "https://www.channelnewsasia.com/asia/taiwan-elections-china-doublethink-lab-threads-6604446",
-        "source": "CNA",
-        "published_at": "2026-12-04T09:26:25Z"
+        "source": "channelnewsasia.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Chinese hackers target Taiwan major political parties",
+        "url": "http://www.russiaherald.com/news/279483291/chinese-hackers-target-taiwan-major-political-parties",
+        "source": "russiaherald.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Russia"
+      },
+      {
+        "title": "Germany ties with Taiwan not up to China , representative says",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868882",
+        "source": "taipeitimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T06:30:00Z",
+        "language": "English",
+        "source_country": "Taiwan"
       }
     ],
     "korean-armistice-standoff": [
@@ -482,6 +551,24 @@
         "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list",
         "source": "Al Jazeera English",
         "published_at": "2026-12-03T11:21:51Z"
+      },
+      {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
+        "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation",
+        "source": "asiaone.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T03:30:00Z",
+        "language": "English",
+        "source_country": "Singapore"
+      },
+      {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+        "url": "https://www.redandblack.com/international/china-and-north-korea-draw-closer-as-xi-and-kim-agree-to-deepen-cooperation/article_f4733931-504b-4445-87e8-286eb3c3fc44.html",
+        "source": "redandblack.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T00:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "india-pakistan-kashmir-conflict": [
@@ -492,7 +579,26 @@
         "published_at": "2026-12-04T20:06:54Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Tide shifts in Sudan war as commanders defect from a notorious militia – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/world/2026/11/30/tide-shifts-in-sudans-war-as-commanders-defect-from-a-notorious-militia",
+        "source": "winnipegfreepress.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T06:45:00Z",
+        "language": "English",
+        "source_country": "Canada"
+      },
+      {
+        "title": "Burhan Warns Neighboring Countries Will Pay the Price for Hostility Toward Sudan",
+        "url": "https://english.aawsat.com/arab-world/5346869-burhan-warns-neighboring-countries-will-%E2%80%98pay-price%E2%80%99-hostility-toward-sudan",
+        "source": "english.aawsat.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-29T12:15:00Z",
+        "language": "English",
+        "source_country": "Syria"
+      }
+    ],
     "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [
       {
@@ -502,6 +608,16 @@
         "published_at": "2026-12-04T18:45:42Z"
       }
     ],
-    "ecuador-organized-crime-crisis": []
+    "ecuador-organized-crime-crisis": [
+      {
+        "title": "Arab News | Mass trial of alleged gang members starts in El Salvador",
+        "url": "https://www.arabnews.com/world/mass-trial-of-alleged-gang-members-starts-in-el-salvador-3014822",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T21:30:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      }
+    ]
   }
 }
