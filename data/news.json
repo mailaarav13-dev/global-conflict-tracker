@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:15:13.707Z",
+  "generated_at": "2026-12-06T15:49:18.585Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -31,6 +31,24 @@
     ],
     "israel-gaza-war": [
       {
+        "title": "IDF , Shin Bet announce strike on senior Hamas terrorist in Gaza",
+        "url": "http://www.jpost.com/israel-news/defense-news/article-917222",
+        "source": "jpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-06T07:30:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "Leaders at Doha Forum voice frustration as US - Iran war and Gaza strikes drag on",
+        "url": "http://www.dailyadvance.com/news/world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/article_bf1aa528-5b5f-503d-aa97-9214ccb5f933.html",
+        "source": "dailyadvance.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T12:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza",
         "source": "Al Jazeera English",
@@ -47,6 +65,24 @@
         "url": "https://www.antiwar.com/blog/2026/12/04/us-general-admits-trump-plan-to-deploy-500-troops-to-gaza-is-incredibly-risky/",
         "source": "Antiwar.com",
         "published_at": "2026-12-04T12:53:59Z"
+      },
+      {
+        "title": "UN Urges Removal of Aid Barriers in Gaza Amid Floods",
+        "url": "https://www.miragenews.com/un-urges-removal-of-aid-barriers-in-gaza-amid-1788762/",
+        "source": "miragenews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Gaza winter emergency committee declares displacement sites disaster zones",
+        "url": "https://aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Turkey"
       }
     ],
     "sudan-civil-war": [
@@ -450,10 +486,45 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+        "url": "https://article.wn.com/view/2026/12/02/Trump_Removes_Longtime_Sanctions_on_Azerbaijan_r/",
+        "source": "article.wn.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T03:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Trump Lifts Long - Standing Restrictions on Providing Military Aid to Azerbaijan",
+        "url": "https://news.antiwar.com/2026/12/01/trump-lifts-long-standing-restrictions-on-providing-military-aid-to-azerbaijan/",
+        "source": "news.antiwar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T02:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "‘Defence sales chapter reopened’: Azerbaijan signals major reset in US ties",
         "url": "https://economictimes.indiatimes.com/news/short-videos/defence-sales-chapter-reopened-azerbaijan-signals-major-reset-in-us-ties/videoshow/136354100.cms",
         "source": "The Times of India",
         "published_at": "2026-12-02T01:42:03Z"
+      },
+      {
+        "title": "Azerbaijani civil society representatives say peace dialogue with Armenian counterparts has no taboos - Xinhua",
+        "url": "https://english.news.cn/europe/20261202/dd469938af21417586a1554a35885cd7/c.html",
+        "source": "english.news.cn",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T00:30:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Ends U . S . Restrictions On Cooperation With Azerbaijan",
+        "url": "https://newsradio967.iheart.com/content/2026-12-01-trump-ends-us-restrictions-on-cooperation-with-azerbaijan/",
+        "source": "newsradio967.iheart.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-01T22:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
@@ -577,6 +648,24 @@
         "url": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-bsf-detains-migrant-labourer-over-suspected-pakistan-links/articleshow/136465102.cms",
         "source": "The Times of India",
         "published_at": "2026-12-04T20:06:54Z"
+      },
+      {
+        "title": "PM Modi extends greetings on Navy Day 2026 ; hails courage of naval personnel in securing maritime borders",
+        "url": "http://www.mexicostar.com/news/279483128/pm-modi-extends-greetings-on-navy-day-2026-hails-courage-of-naval-personnel-in-securing-maritime-borders",
+        "source": "mexicostar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T11:00:00Z",
+        "language": "English",
+        "source_country": "Mexico"
+      },
+      {
+        "title": "Pakistan , Russia explore avenues to strengthen defence , military - to - military cooperation : armed forces",
+        "url": "https://asianews.network/pakistan-russia-explore-avenues-to-strengthen-defence-military-to-military-cooperation-armed-forces/",
+        "source": "asianews.network",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T02:30:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "ethiopia-northern-conflict": [
