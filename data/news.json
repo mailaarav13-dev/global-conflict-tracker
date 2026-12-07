@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:24:46.738Z",
+  "generated_at": "2026-12-07T19:48:12.331Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -328,10 +328,46 @@
     ],
     "drc-eastern-conflict": [
       {
+        "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
+        "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/",
+        "source": "chimpreports.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-06T04:15:00Z",
+        "language": "English",
+        "source_country": "Uganda"
+      },
+      {
         "title": "Congo's rebel violence rages on a year after Trump said he ended it",
         "url": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519",
         "source": "Abcnews.com",
         "published_at": "2026-12-04T15:47:41Z"
+      },
+      {
+        "title": "DRC Army Eyes Bukavu After Recapturing Bitale , Kalonge in Major Counteroffensive",
+        "url": "https://chimpreports.com/drc-army-eyes-bukavu-after-recapturing-bitale-kalonge-in-major-counteroffensive/",
+        "source": "chimpreports.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T01:30:00Z",
+        "language": "English",
+        "source_country": "Uganda"
+      },
+      {
+        "title": "Congo - Kinshasa : Islamist Armed Group Wave of Killings",
+        "url": "https://allafrica.com/stories/202612020039.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T06:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Islamist Group Deadly Wave of Killings in DR Congo",
+        "url": "https://www.miragenews.com/islamist-groups-deadly-wave-of-killings-in-dr-1786996/",
+        "source": "miragenews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T05:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "somalia-al-shabaab-insurgency": [
@@ -400,10 +436,37 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "U . S . military destroys alleged drug boat in Caribbean Sea , killing 2 people",
+        "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+        "source": "cbsnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "🎥US military kills 2 in strike on drug boat in Caribbean",
+        "url": "https://hayspost.com/posts/c71555b0-a65a-4580-8ea6-5e21c5816859",
+        "source": "hayspost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "How a ‘super violent’ crime cartel took over Mexico’s ‘Hamptons’",
         "url": "https://www.irishtimes.com/world/americas/2026/12/05/how-a-super-violent-cartel-took-over-mexicos-hamptons/",
         "source": "The Irish Times",
         "published_at": "2026-12-05T07:00:00Z"
+      },
+      {
+        "title": "Two agree to plead guilty in Amarillo gun - trafficking case tied to Sinaloa cartel",
+        "url": "https://abc7amarillo.com/news/local/two-agree-to-plead-guilty-in-amarillo-gun-trafficking-case-tied-to-sinaloa-cartel",
+        "source": "abc7amarillo.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T04:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "In the Dystopia of ‘Azul,’ a Boy and His Robot Dog Search for His Father in Cartel-Bloodied Mexico",
@@ -416,6 +479,15 @@
         "url": "https://timesofindia.indiatimes.com/world/rest-of-world/car-bombs-rock-mexico-as-cartel-turf-war-intensifies-one-injured/articleshow/136358000.cms",
         "source": "The Times of India",
         "published_at": "2026-12-02T04:24:14Z"
+      },
+      {
+        "title": "Two explosions rock Mexico Zacatecas state amid cartel turf war - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+        "url": "https://dominicanrepublicpost.com/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war/",
+        "source": "dominicanrepublicpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-02T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
