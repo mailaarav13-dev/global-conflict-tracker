@@ -1,32 +1,20 @@
 {
-  "generated_at": "2026-12-06T20:29:02.074Z",
-  "provider": "newsapi.org",
+  "generated_at": "2026-12-07T00:24:46.738Z",
+  "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
-      {
-        "title": "Russian drone strikes Ukrainians gathered at Christmas tree, injuring toddler and baby brother",
-        "url": "https://nypost.com/2026/12/05/world-news/russia-fires-drone-straight-into-crowd-gathered-at-zaporizhzhia-town-square-christmas-tree/",
-        "source": "New York Post",
-        "published_at": "2026-12-05T19:08:53Z"
-      },
-      {
-        "title": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids",
-        "url": "https://www.rferl.org/a/33913991.html",
-        "source": "Radio Free Europe/ Radio Liberty",
-        "published_at": "2026-12-05T17:05:52Z"
-      },
-      {
-        "title": "Russia ridiculed over repeating claim of call between Britain and France pushing for prolonged Ukraine war",
-        "url": "https://www.dailymail.com/news/article-16347275/Russia-ridiculed-call-claim-Britain-France-Ukraine.html",
-        "source": "Dailymail.com",
-        "published_at": "2026-12-05T16:28:07Z"
-      },
       {
         "title": "IAEA working with Russia, Ukraine on nuclear plant fuel",
         "url": "https://biztoc.com/x/1f1384688bb140f2",
         "source": "Biztoc.com",
         "published_at": "2026-12-05T19:57:46Z"
+      },
+      {
+        "title": "Russian drone strikes Ukrainians gathered at Christmas tree, injuring toddler and baby brother",
+        "url": "https://nypost.com/2026/12/05/world-news/russia-fires-drone-straight-into-crowd-gathered-at-zaporizhzhia-town-square-christmas-tree/",
+        "source": "New York Post",
+        "published_at": "2026-12-05T19:08:53Z"
       },
       {
         "title": "Over 600,000 Russian Troops Killed in Ukraine, UK Spy Chief Claims",
@@ -35,16 +23,28 @@
         "published_at": "2026-12-05T17:08:46Z"
       },
       {
-        "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
-        "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
-        "source": "NBC News",
-        "published_at": "2026-12-05T16:00:06Z"
+        "title": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids",
+        "url": "https://www.rferl.org/a/33913991.html",
+        "source": "Radio Free Europe/ Radio Liberty",
+        "published_at": "2026-12-05T17:05:52Z"
       },
       {
         "title": "Are critical minerals the hidden battleground of future warfare?",
         "url": "https://www.wnd.com/2026/12/are-critical-minerals-hidden-battleground-future-warfare/",
         "source": "Wnd.com",
         "published_at": "2026-12-05T16:38:23Z"
+      },
+      {
+        "title": "Russia ridiculed over repeating claim of call between Britain and France pushing for prolonged Ukraine war",
+        "url": "https://www.dailymail.com/news/article-16347275/Russia-ridiculed-call-claim-Britain-France-Ukraine.html",
+        "source": "Dailymail.com",
+        "published_at": "2026-12-05T16:28:07Z"
+      },
+      {
+        "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
+        "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
+        "source": "NBC News",
+        "published_at": "2026-12-05T16:00:06Z"
       }
     ],
     "israel-gaza-war": [
@@ -53,18 +53,6 @@
         "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base",
         "source": "Fox News",
         "published_at": "2026-12-05T20:18:25Z"
-      },
-      {
-        "title": "IDF says it killed two Hamas operatives in Gaza",
-        "url": "https://biztoc.com/x/0883f4c2b20e60cd",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-05T16:41:08Z"
-      },
-      {
-        "title": "Envoy says Palestinian police would help disarm Hamas",
-        "url": "https://biztoc.com/x/f6e1e69d19cadb08",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-05T17:11:16Z"
       },
       {
         "title": "Ed Miliband's Foreign Office 'airbrushes Hamas rape of Israeli women' from promo video for global summit on sexual violence",
@@ -79,6 +67,18 @@
         "published_at": "2026-12-05T17:11:55Z"
       },
       {
+        "title": "Envoy says Palestinian police would help disarm Hamas",
+        "url": "https://biztoc.com/x/f6e1e69d19cadb08",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-05T17:11:16Z"
+      },
+      {
+        "title": "IDF says it killed two Hamas operatives in Gaza",
+        "url": "https://biztoc.com/x/0883f4c2b20e60cd",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-05T16:41:08Z"
+      },
+      {
         "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza",
         "source": "Al Jazeera English",
@@ -87,16 +87,16 @@
     ],
     "sudan-civil-war": [
       {
-        "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-04T20:33:25Z"
-      },
-      {
         "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
         "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many",
         "source": "Al Jazeera English",
         "published_at": "2026-12-05T11:08:45Z"
+      },
+      {
+        "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-04T20:33:25Z"
       },
       {
         "title": "Video Shows Fighter Described as IS-linked on Burhan's Sudan Army's Blue Nile Front",
@@ -107,28 +107,16 @@
     ],
     "myanmar-civil-war": [
       {
-        "title": "Japan Should Resist Myanmar Junta’s Transnational Repression",
-        "url": "https://www.hrw.org/news/2026/12/03/japan-should-resist-myanmar-juntas-transnational-repression",
-        "source": "Human Rights Watch",
-        "published_at": "2026-12-03T22:01:04Z"
-      },
-      {
         "title": "Burma’s Junta Asks Thailand to Stop Drone Smuggling. Thai Police Say 10 Chinese Cargo Drones Were Bound for Resale to the Junta’s Military.",
         "url": "https://www.thegatewaypundit.com/2026/12/burmas-junta-asks-thailand-stop-drone-smuggling-thai/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-04T22:40:23Z"
       },
       {
-        "title": "Smuggled Jet Fuel Keeps Burma’s Junta Bombing as It Blows Up a Monastery School",
-        "url": "https://www.thegatewaypundit.com/2026/12/smuggled-jet-fuel-keeps-burmas-junta-bombing-as/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-02T15:15:23Z"
-      },
-      {
-        "title": "Days After World Court Genocide Ruling, Burma Junta Bombs Wedding and Rakhine Town",
-        "url": "https://www.thegatewaypundit.com/2026/12/days-after-world-court-genocide-ruling-burma-junta/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-02T13:30:55Z"
+        "title": "Japan Should Resist Myanmar Junta’s Transnational Repression",
+        "url": "https://www.hrw.org/news/2026/12/03/japan-should-resist-myanmar-juntas-transnational-repression",
+        "source": "Human Rights Watch",
+        "published_at": "2026-12-03T22:01:04Z"
       },
       {
         "title": "Lawngtlai bans ginger, chili illegal imports from Myanmar to protect local growers",
@@ -153,6 +141,18 @@
         "url": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
         "source": "The Conversation Africa",
         "published_at": "2026-12-03T00:47:32Z"
+      },
+      {
+        "title": "Smuggled Jet Fuel Keeps Burma’s Junta Bombing as It Blows Up a Monastery School",
+        "url": "https://www.thegatewaypundit.com/2026/12/smuggled-jet-fuel-keeps-burmas-junta-bombing-as/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-02T15:15:23Z"
+      },
+      {
+        "title": "Days After World Court Genocide Ruling, Burma Junta Bombs Wedding and Rakhine Town",
+        "url": "https://www.thegatewaypundit.com/2026/12/days-after-world-court-genocide-ruling-burma-junta/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-02T13:30:55Z"
       }
     ],
     "yemen-civil-war": [
@@ -169,16 +169,16 @@
         "published_at": "2026-12-05T18:17:00Z"
       },
       {
+        "title": "Trump’s New Press Secretary Once Leaked Yemen Airstrikes to a Journalist By Accident",
+        "url": "https://www.motherjones.com/politics/2026/12/trumps-new-press-secretary-once-leaked-yemen-airstrikes-to-a-journalist-by-accident/",
+        "source": "Mother Jones",
+        "published_at": "2026-12-05T16:41:27Z"
+      },
+      {
         "title": "Yemen’s Houthis threaten to hit Saudi skyscraper, Aramco HQ",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/05/yemen-s-houthis-threaten-to-hit-saudi-skyscraper-aramco-hq",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-05T15:57:50Z"
-      },
-      {
-        "title": "Yemen's Houthis threaten to hit Saudi Arabia's skyscraper Al Faisaliah Tower, Aramco HQ",
-        "url": "https://m.economictimes.com/news/defence/yemens-houthis-threaten-to-hit-saudi-arabia-skyscraper-aramco-hq-port-farasan-islands-attacks/articleshow/136484471.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-05T15:37:05Z"
       },
       {
         "title": "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'",
@@ -187,10 +187,10 @@
         "published_at": "2026-12-05T15:43:57Z"
       },
       {
-        "title": "Trump’s New Press Secretary Once Leaked Yemen Airstrikes to a Journalist By Accident",
-        "url": "https://www.motherjones.com/politics/2026/12/trumps-new-press-secretary-once-leaked-yemen-airstrikes-to-a-journalist-by-accident/",
-        "source": "Mother Jones",
-        "published_at": "2026-12-05T16:41:27Z"
+        "title": "Yemen's Houthis threaten to hit Saudi Arabia's skyscraper Al Faisaliah Tower, Aramco HQ",
+        "url": "https://m.economictimes.com/news/defence/yemens-houthis-threaten-to-hit-saudi-arabia-skyscraper-aramco-hq-port-farasan-islands-attacks/articleshow/136484471.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-05T15:37:05Z"
       }
     ],
     "south-china-sea-dispute": [
@@ -227,7 +227,35 @@
         "published_at": "2026-12-05T16:19:44Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Qatar , United Kingdom hold partnership meeting on conflict resolution",
+        "url": "http://thepeninsulaqatar.com/article/05/12/2026/qatar-united-kingdom-hold-partnership-meeting-on-conflict-resolution",
+        "source": "thepeninsulaqatar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:15:00Z",
+        "language": "English",
+        "source_country": "Qatar"
+      },
+      {
+        "title": "Rubio warns Russia - Ukraine conflict could metastasize into other nations amid NATO airspace threats",
+        "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats",
+        "source": "thenews.com.pk",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T02:30:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
+        "title": "Pipeline security key to Nigeria $50bn offshore oil goal",
+        "url": "https://punchng.com/oil-production-ambitions-raise-stakes-for-pipeline-security/",
+        "source": "punchng.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T01:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
     "syria-transition-crisis": [
       {
         "title": "Catholic Church in Syria calls for national unity amid concerns over sectarianism and exclusion",
@@ -280,6 +308,12 @@
     ],
     "sahel-jihadist-insurgency": [
       {
+        "title": "Russian-backed Malian forces eliminate 35 terrorists",
+        "url": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-04T16:08:47Z"
+      },
+      {
         "title": "Burkina Faso’s rival armed groups turn on each other as state loses ground",
         "url": "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground",
         "source": "Al Jazeera English",
@@ -290,12 +324,6 @@
         "url": "https://rt-english.com/africa/648749-russian-algeria-envoy-accuses-ukraine-training-sahel-militants/",
         "source": "Rt-english.com",
         "published_at": "2026-11-12T12:42:14Z"
-      },
-      {
-        "title": "Russian-backed Malian forces eliminate 35 terrorists",
-        "url": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-04T16:08:47Z"
       }
     ],
     "drc-eastern-conflict": [
@@ -334,12 +362,6 @@
         "published_at": "2026-12-04T22:42:20Z"
       },
       {
-        "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
-        "url": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-03T15:17:16Z"
-      },
-      {
         "title": "El Salvador’s War On Gangs Enters New Chapter In Haiti",
         "url": "https://dailycaller.com/2026/12/04/el-salvador-war-on-gangs-haiti-nayib-bukele/",
         "source": "The Daily Caller",
@@ -364,16 +386,16 @@
         "published_at": "2026-12-04T02:23:24Z"
       },
       {
+        "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+        "url": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-03T15:17:16Z"
+      },
+      {
         "title": "Haiti opens new public hospital in major triumph over violent gangs",
         "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
         "source": "NBC News",
         "published_at": "2026-12-02T21:28:29Z"
-      },
-      {
-        "title": "Haiti opens new public hospital in major triumph over violent gangs",
-        "url": "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-02T21:26:52Z"
       }
     ],
     "mexico-cartel-conflict": [
@@ -441,7 +463,17 @@
         "published_at": "2026-12-04T20:06:54Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Tide shifts in Sudan war as commanders defect from a notorious militia – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/world/2026/11/30/tide-shifts-in-sudans-war-as-commanders-defect-from-a-notorious-militia",
+        "source": "winnipegfreepress.com",
+        "provider": "GDELT",
+        "published_at": "2026-11-30T06:45:00Z",
+        "language": "English",
+        "source_country": "Canada"
+      }
+    ],
     "nigeria-internal-security-crisis": [
       {
         "title": "Armed men kill at least 30 in village attacks in central Nigeria",
