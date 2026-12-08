@@ -1,140 +1,117 @@
 {
-  "generated_at": "2026-12-08T18:40:27.119Z",
+  "generated_at": "2026-12-08T23:39:08.831Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Trump War on Friendly Fire Should Extend to Ukraine",
-        "url": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
-        "source": "newsweek.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Miliband vows to cut off funding for 'Russia's war'",
+        "url": "https://biztoc.com/x/7e5f6e5ee932266f",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-07T23:24:10Z"
       },
       {
-        "title": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says",
-        "url": "https://www.gulfcoastnewsnow.com/article/russia-plans-attacks-europe-zelenskyy-says/74627162",
-        "source": "gulfcoastnewsnow.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English"
-      },
-      {
-        "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
-        "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
-        "source": "livemint.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "Mattarella laments attacks on civilians , media at Humanity in War conference - Politics",
-        "url": "https://www.ansa.it/english/news/politics/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_8dbb6b50-ed74-4a4a-b3dc-6d765280a261.html",
-        "source": "ansa.it",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "Italy"
-      },
-      {
-        "title": "Russia Lost 2,000 Troops A Day This Fall, And Captured Just 6 Square Miles In Ukraine",
-        "url": "https://medium.com/war-is-boring/russia-lost-2-000-troops-a-day-this-fall-and-captured-just-6-square-miles-in-ukraine-ef4a86eee3c8",
+        "title": "Russia Is Losing In Ukraine. Three Numbers Explain Why.",
+        "url": "https://medium.com/war-is-boring/russia-is-losing-in-ukraine-three-numbers-explain-why-ef735385ad8e",
         "source": "Medium",
-        "published_at": "2026-12-06T22:36:57Z"
+        "published_at": "2026-12-07T23:14:03Z"
       },
       {
-        "title": "Putin misled about battlefield situation, says CIA director - CNN",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186985665",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-06T21:33:16Z"
+        "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+        "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+        "source": "NBC News",
+        "published_at": "2026-12-07T23:09:47Z"
       },
       {
-        "title": "EU foreign policy chief accuses Kushner of accepting Russian narratives",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/07/eu-foreign-policy-chief-says-kushner-buys-into-russian-narratives",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-06T21:33:16Z"
+        "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+        "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-07T22:59:50Z"
       },
       {
-        "title": "In ‘Ash And Crayons’, Director Evgeny Afineevsky Shows Resilience Of Ukrainian Children Wounded In Russia’s War – Contenders Documentary",
-        "url": "https://deadline.com/2026/12/ash-and-crayons-director-evgeny-afineevsky-interview-1237238544/",
-        "source": "Deadline",
-        "published_at": "2026-12-06T19:45:00Z"
+        "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+        "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+        "source": "Fox News",
+        "published_at": "2026-12-07T21:11:43Z"
+      },
+      {
+        "title": "UK pledges more long-range missiles for Ukraine",
+        "url": "https://rt-english.com/news/649794-uk-cruise-missiles-supplies-ukraine/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-07T21:06:21Z"
+      },
+      {
+        "title": "Russia urges UNSC to check reports of medical site attacks",
+        "url": "https://biztoc.com/x/0cc38846349be6c6",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-07T20:07:12Z"
+      },
+      {
+        "title": "US, UK intelligence report more than 600,000 Russian fatalities in Ukraine; Moscow rejects data",
+        "url": "https://www.voanews.com/a/us-uk-intelligence-report-more-than-600-000-russian-fatalities-in-ukraine-moscow-rejects-data/8232151.html",
+        "source": "VOA News",
+        "published_at": "2026-12-07T19:55:17Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Gaza documentary ‘NAZA’ becomes available online for free",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/gaza-documentary-naza-becomes-available-online-for-free",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-07T01:33:42Z"
-      },
-      {
-        "title": "Israeli soldier who lost half his face in Hamas blast finds hope at NYC hospital: ‘Thought my life was over’",
-        "url": "https://nypost.com/2026/12/06/us-news/israeli-soldier-who-lost-half-his-face-in-hamas-blast-finds-hope-in-nyc/",
-        "source": "New York Post",
-        "published_at": "2026-12-07T01:33:07Z"
-      },
-      {
-        "title": "Israel kills head of Hamas’ armed wing in Gaza strike",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-07T00:28:17Z"
-      },
-      {
-        "title": "Corporate Media Ignores Gaza Scholasticide",
-        "url": "https://original.antiwar.com/harrison_berger/2026/12/06/corporate-media-ignores-gaza-scholasticide/",
-        "source": "Antiwar.com",
-        "published_at": "2026-12-07T00:00:46Z"
-      },
-      {
-        "title": "Reports: Targeted strike against senior Hamas terrorist in Gaza",
-        "url": "https://www.israelnationalnews.com/news/438005",
+        "title": "Jerry Nadler accuses Israel of 'genocide' in Gaza, backs ending offensive arms transfers",
+        "url": "https://www.israelnationalnews.com/flashes/699715",
         "source": "Israelnationalnews.com",
-        "published_at": "2026-12-06T23:01:16Z"
+        "published_at": "2026-12-07T22:10:15Z"
       },
       {
-        "title": "Hamas armed wing leader killed in Israeli strike on Gaza",
-        "url": "https://www.abc.net.au/news/2026-12-07/israeli-military-kills-hamas-senior-leader-nafez-sbeih/107468408",
-        "source": "ABC News (AU)",
-        "published_at": "2026-12-06T20:13:20Z"
+        "title": "Palestinians in Gaza wary of new Israeli government - CBC",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifEFVX3lxTE8zeHNfS1EzRnUzM0FHbFp1RW1Mb3dWaktxb2Naa3ZSejYxWkxkUlVwSEVPM3dRMjNnNFhsYlJkM2Z3Z0VfcW1BOElTSlRacGItVWJhdmV0eGxzbFQtSllGYjFTUk9JTllwTWluM3lyVmFGWDIxS0RkU0otYUI?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jByhc2x96PkjbOy_uqGiqZTkR4eyvzs-8jQzbN8JQ4oI1RSHtni8Vc035YXodJknpJNQ2rjxT576XxXhYGZlXLGN0dyuV2R",
+        "source": "Google News",
+        "published_at": "2026-12-07T21:50:44Z"
+      },
+      {
+        "title": "Gadi Eisenkot, whose son died in Gaza, is poised to lead Israel after a dogged rise - The Washington Post",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUdqcll4TjFOcG9zSlhKYXhua2FTN0g2T05CbzdMdWh3XzQ1eWRTY1I4U0RBV2VBX0N4bWhub1NZUzU1Vnc1dFVOamQtWVhnWlF0VUFDcTlyX0s1SloyNDFObWtlSjdlRGlKV0xZU3A5Y204TzlDU0txUUVkM1RRU0hTZWRQTEw3NTExNkQxTDQwLUdLOFZJZEEtSGExSjdGQ3p1RTU4SS1yZjRjWXhjdzMxSQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDjdyfQX1rj0bH8xUW5Apygnln7-TdVEmhzjQhVR00zpJKSYAHcfK3r3gm5ocYPuh5l9_dfaZs_6Krnvg5E4AYA_0lmd00D",
+        "source": "Google News",
+        "published_at": "2026-12-07T21:09:07Z"
+      },
+      {
+        "title": "Rain turns Gaza displacement camps into disaster areas",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/07/rain-turns-gaza-displacement-camps-into-disaster-areas/",
+        "source": "The Irish Times",
+        "published_at": "2026-12-07T19:58:44Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
+        "url": "https://theconversation.com/drc-and-sudan-wars-whats-blocking-peace-and-what-might-make-progress-possible-298263",
+        "source": "The Conversation Africa",
+        "published_at": "2026-12-07T13:59:51Z"
+      },
+      {
+        "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+        "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-07T08:53:59Z"
+      },
+      {
+        "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters",
+        "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+        "source": "Human Rights Watch",
+        "published_at": "2026-12-07T05:00:00Z"
+      },
       {
         "title": "US Urges UAE, Egypt, Saudi Arabia To Help End Sudan War",
         "url": "https://thechronicle.com.gh/us-urges-uae-egypt-saudi-arabia-to-help-end-sudan-war/",
         "source": "Thechronicle.com.gh",
         "published_at": "2026-12-07T01:37:35Z"
-      },
-      {
-        "title": "Lana Nusseibeh Remains Candidate to Lead UN Despite Denial of UAE Role in Sudan",
-        "url": "https://www.juancole.com/2026/12/nusseibeh-remains-candidate.html",
-        "source": "Juancole.com",
-        "published_at": "2026-12-06T05:06:29Z"
-      },
-      {
-        "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-        "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-05T11:08:45Z"
-      },
-      {
-        "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-        "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-04T20:33:25Z"
-      },
-      {
-        "title": "Video Shows Fighter Described as IS-linked on Burhan's Sudan Army's Blue Nile Front",
-        "url": "https://www.ibtimes.com.au/alleged-islamic-state-fighter-sudan-blue-nile-video-1879805",
-        "source": "Ibtimes.com.au",
-        "published_at": "2026-12-04T16:44:53Z"
       }
     ],
     "myanmar-civil-war": [
+      {
+        "title": "Myanmar must now take responsibility for its actions and implement the ICJ's judgment: UK statement at the UN Security Council",
+        "url": "https://www.gov.uk/government/speeches/myanmar-must-now-take-responsibility-for-its-actions-and-implement-the-icjs-judgment-uk-statement-at-the-un-security-council",
+        "source": "Www.gov.uk",
+        "published_at": "2026-12-07T16:25:29Z"
+      },
       {
         "title": "Malaysia starts second round of repatriations to Myanmar",
         "url": "https://www.channelnewsasia.com/asia/malaysia-second-round-repatriations-myanmar-6608536",
@@ -176,59 +153,53 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/03/un-approved-carbon-credit-project-in-myanmar-under-fire",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-03T06:49:28Z"
-      },
-      {
-        "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-        "url": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
-        "source": "The Conversation Africa",
-        "published_at": "2026-12-03T00:47:32Z"
       }
     ],
     "yemen-civil-war": [
       {
-        "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh - The New York Times",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186987087",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-07T00:33:18Z"
+        "title": "Royal Air Force Typhoon Shot Down a Houthi Drone Approaching HMS Prince of Wales",
+        "url": "https://theaviationist.com/2026/12/08/raf-typhoon-downs-houthi-drone/",
+        "source": "Theaviationist.com",
+        "published_at": "2026-12-07T23:27:15Z"
       },
       {
-        "title": "Yemen reports strikes on Houthis across Marib",
-        "url": "https://biztoc.com/x/5f7bc35135ae5b1b",
+        "title": "Saudi-led coalition downs Houthi missile headed for Riyadh",
+        "url": "https://biztoc.com/x/b2cf4dcc1e2e96a5",
         "source": "Biztoc.com",
-        "published_at": "2026-12-07T00:10:21Z"
+        "published_at": "2026-12-07T21:24:57Z"
       },
       {
-        "title": "Saudi Arabia downs Houthi drone headed toward Riyadh",
-        "url": "https://biztoc.com/x/b3890cbcb5e7c7a5",
+        "title": "Royal Air Force Shot Down 'Houthi Attack Drone' Heading for Flagship Aircraft Carrier",
+        "url": "https://www.breitbart.com/europe/2026/12/07/uk-shot-down-houthi-attack-drone-heading-for-flagship-aircraft-carrier/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-07T18:28:31Z"
+      },
+      {
+        "title": "Houthis Attack Famed Saudi Skyscraper",
+        "url": "https://www.newser.com/story/401230/houthis-attack-famed-saudi-skyscraper.html",
+        "source": "Newser",
+        "published_at": "2026-12-07T18:19:00Z"
+      },
+      {
+        "title": "Arab League: Houthis must not target civilian sites",
+        "url": "https://biztoc.com/x/b3a22265b95905c8",
         "source": "Biztoc.com",
-        "published_at": "2026-12-06T20:38:51Z"
+        "published_at": "2026-12-07T15:48:52Z"
       },
       {
-        "title": "Houthi drone hits landmark Saudi skyscraper (VIDEO)",
-        "url": "https://rt-english.com/news/649755-houthi-drone-hits-saudi-skyscraper/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-06T19:57:55Z"
-      },
-      {
-        "title": "Yemeni army claims 767 strikes on Houthis",
-        "url": "https://biztoc.com/x/59fc3a28f1ce1efa",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-06T19:38:21Z"
-      },
-      {
-        "title": "A skyscraper in Saudi Arabia’s capital hit by Yemen’s Houthi rebels - AP News",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186983965",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-06T17:53:42Z"
-      },
-      {
-        "title": "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-        "url": "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
-        "source": "Haaretz",
-        "published_at": "2026-12-06T17:47:51Z"
+        "title": "What’s up with… Verizon, Vodafone, Yemen",
+        "url": "https://www.telecomtv.com/content/access-evolution/what-s-up-with-verizon-vodafone-yemen-56820/",
+        "source": "TelecomTV",
+        "published_at": "2026-12-07T15:35:04Z"
       }
     ],
     "south-china-sea-dispute": [
+      {
+        "title": "Indonesia insists South China Sea Code of Conduct must be enforceable",
+        "url": "https://en.antaranews.com/news/448171/indonesia-insists-south-china-sea-code-of-conduct-must-be-enforceable",
+        "source": "Antaranews.com",
+        "published_at": "2026-12-07T11:58:21Z"
+      },
       {
         "title": "China fires water cannon at Philippine vessel in South China Sea",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea",
@@ -244,10 +215,10 @@
     ],
     "israel-iran-confrontation": [
       {
-        "title": "Iran's Public Mood Darkens Amid War and Unrest",
-        "url": "https://news.gallup.com/poll/717155/iran-public-mood-darkens-amid-war-unrest.aspx",
-        "source": "Gallup.com",
-        "published_at": "2026-12-07T01:00:00Z"
+        "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy - CNN",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=186996691",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-07T22:53:33Z"
       }
     ],
     "libya-fragmentation": [
@@ -272,40 +243,46 @@
     ],
     "syria-transition-crisis": [
       {
+        "title": "Pro-Iran Militia Hints It Sent Gunmen Israel Killed on Syrian Border",
+        "url": "https://www.thegatewaypundit.com/2026/12/pro-iran-militia-hints-it-sent-gunmen-israel/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-07T16:45:11Z"
+      },
+      {
+        "title": "Report: Syria Adds Extra Screening for UK Visitors of ‘Non-British’ Origin",
+        "url": "https://www.breitbart.com/middle-east/2026/12/07/report-syria-adds-extra-screening-uk-visitors-non-british-origin/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-07T14:50:53Z"
+      },
+      {
+        "title": "Two years after Assad’s ouster, Syria pushes for refugee returns",
+        "url": "https://www.hurriyetdailynews.com/two-years-after-assads-ouster-syria-pushes-for-refugee-returns-230265",
+        "source": "Hurriyet Daily News",
+        "published_at": "2026-12-07T11:35:27Z"
+      },
+      {
+        "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
+        "url": "https://www.dw.com/en/syria-2-years-after-assads-ouster-progress-but-obstacles-remain/a-80143413",
+        "source": "DW (English)",
+        "published_at": "2026-12-07T11:07:00Z"
+      },
+      {
+        "title": "Born in Syria, revived by gold medal-winning doctor: Who is the group behind Pakistan mine attack and what does it want",
+        "url": "https://timesofindia.indiatimes.com/world/pakistan/born-in-syria-who-is-the-group-behind-pakistan-mine-attack-and-what-does-it-want/articleshow/136513710.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-07T07:23:45Z"
+      },
+      {
+        "title": "Türkiye opens 500-megawatt power link to Syria",
+        "url": "https://www.hurriyetdailynews.com/turkiye-opens-500-megawatt-power-link-to-syria-230231",
+        "source": "Hurriyet Daily News",
+        "published_at": "2026-12-07T06:07:40Z"
+      },
+      {
         "title": "Most Syrians Optimistic About Country's Future",
         "url": "https://news.gallup.com/poll/717332/syrians-optimistic-country-future.aspx",
         "source": "Gallup.com",
         "published_at": "2026-12-07T01:00:00Z"
-      },
-      {
-        "title": "After Years in a Syrian Detention Camp, They’re Finally Out. What Now?",
-        "url": "https://newrepublic.com/article/217895/years-syrian-detention-camp-theyre-finally-out-now",
-        "source": "The New Republic",
-        "published_at": "2026-12-06T11:00:00Z"
-      },
-      {
-        "title": "Israel stopped six gunmen. That doesn't settle the case for staying in Syria",
-        "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-06/ty-article/.premium/the-golan-clash-is-a-poor-case-for-staying-in-southern-syria/000001a2-47fd-deb1-adee-ffff79680000",
-        "source": "Haaretz",
-        "published_at": "2026-12-06T04:00:00Z"
-      },
-      {
-        "title": "Catholic Church in Syria calls for national unity amid concerns over sectarianism and exclusion",
-        "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
-        "source": "Ewtnnews.com",
-        "published_at": "2026-12-05T18:15:00Z"
-      },
-      {
-        "title": "Al-Sharaa: Syria emerging as alternative energy transit hub",
-        "url": "https://biztoc.com/x/52379571a108c2a1",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-05T12:39:29Z"
-      },
-      {
-        "title": "Trump Clears Military Aid for Syria’s Ex-Al-Qaeda Leader After U.S. Drops Its Kurdish Allies",
-        "url": "https://www.thegatewaypundit.com/2026/12/trump-clears-military-aid-syrias-ex-al-qaeda/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-05T01:40:35Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -394,6 +371,15 @@
         "published_at": "2026-12-04T06:50:37Z"
       },
       {
+        "title": "Robot gun dog sent into combat against gangs",
+        "url": "https://www.aol.com/articles/robot-gun-dogs-sent-combat-192500000.html",
+        "source": "aol.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-04T02:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
         "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
         "source": "Al Jazeera English",
@@ -404,12 +390,6 @@
         "url": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
         "source": "Abcnews.com",
         "published_at": "2026-12-03T15:17:16Z"
-      },
-      {
-        "title": "Haiti opens new public hospital in major triumph over violent gangs",
-        "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
-        "source": "NBC News",
-        "published_at": "2026-12-02T21:28:29Z"
       }
     ],
     "mexico-cartel-conflict": [
@@ -418,16 +398,16 @@
         "url": "https://www.irishtimes.com/world/americas/2026/12/05/how-a-super-violent-cartel-took-over-mexicos-hamptons/",
         "source": "The Irish Times",
         "published_at": "2026-12-05T07:00:00Z"
-      },
-      {
-        "title": "In the Dystopia of ‘Azul,’ a Boy and His Robot Dog Search for His Father in Cartel-Bloodied Mexico",
-        "url": "https://variety.com/2026/film/features/azul-young-man-robot-dog-1236962832/",
-        "source": "Variety",
-        "published_at": "2026-12-02T22:51:22Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [],
     "colombia-armed-groups-transition": [
+      {
+        "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
+        "url": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-07T10:11:09Z"
+      },
       {
         "title": "Colombian president blames ex-FARC rebels for car bomb blast",
         "url": "https://www.aljazeera.com/news/2026/11/24/colombian-president-blames-ex-farc-rebels-for-car-bomb-blast",
@@ -445,61 +425,65 @@
     ],
     "taiwan-strait-tension": [
       {
-        "title": "Chinese gamers, state media melt down over Taiwanese flag in ‘GTA 6’",
-        "url": "https://nypost.com/2026/12/06/entertainment/chinese-gamers-state-media-melt-down-over-taiwanese-flag-in-gta-6/",
-        "source": "New York Post",
-        "published_at": "2026-12-06T23:42:57Z"
+        "title": "GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6'",
+        "url": "https://www.foxnews.com/outkick-sports/gta-6-chinese-state-media-demands-removal-taiwanese-flag",
+        "source": "Fox News",
+        "published_at": "2026-12-07T19:30:23Z"
       },
       {
-        "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=186981399",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-06T11:12:35Z"
+        "title": "Taiwan Teams Up With Uncle Sam To Crack Down On China’s Chip Smuggling",
+        "url": "https://dailycaller.com/2026/12/07/taiwan-jensen-huang-alice-chips-china-nvidia/",
+        "source": "The Daily Caller",
+        "published_at": "2026-12-07T16:55:37Z"
       },
       {
-        "title": "Taiwan spots Chinese military aircraft, vessels as president vows to protect island",
-        "url": "https://timesofindia.indiatimes.com/world/china/taiwan-spots-chinese-military-aircraft-vessels-as-president-vows-to-protect-island/articleshow/136498520.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-06T11:10:22Z"
+        "title": "Los Alamos On The Taiwan Strait",
+        "url": "https://biztoc.com/x/fb830a8e77202982",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-07T15:48:15Z"
       },
       {
-        "title": "Taiwan detects 2 Chinese military aircraft, 8 vessels around island in 24 hours",
-        "url": "https://timesofindia.indiatimes.com/world/china/taiwan-detects-2-chinese-military-aircraft-8-vessels-around-island-in-24-hours/articleshow/136497555.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-06T10:09:12Z"
-      },
-      {
-        "title": "Taiwan detects 2 Chinese military aircraft, 8 ships around island over 24 hours",
-        "url": "https://m.economictimes.com/news/defence/taiwan-detects-2-chinese-military-aircraft-8-ships-around-island-over-24-hours/articleshow/136496884.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-06T09:28:46Z"
-      },
-      {
-        "title": "GTA VI Faces Criticism in China Over Taiwan Flag",
-        "url": "https://news.sankakucomplex.com/n/XviExiDkX_5D_vpIrN9HXw",
-        "source": "Sankakucomplex.com",
-        "published_at": "2026-12-06T09:00:14Z"
+        "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who’s Exposed",
+        "url": "https://biztoc.com/x/5aa41afb3e0f060b",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-07T13:00:55Z"
       }
     ],
     "korean-armistice-standoff": [
       {
-        "title": "Beijing's 'North Korea Card' Risks Tougher US-Led Military Pushback, Analyst Says",
-        "url": "https://biztoc.com/x/df0231c01d4171c9",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-06T04:30:57Z"
-      }
-    ],
-    "india-pakistan-kashmir-conflict": [
+        "title": "The army of North Korea (33 photos)",
+        "url": "https://izismile.com/2026/12/08/the_army_of_north_korea_33_photos.html",
+        "source": "Izismile.com",
+        "published_at": "2026-12-07T23:00:24Z"
+      },
       {
-        "title": "Jammu and Kashmir: BSF detains migrant labourer over suspected Pakistan links",
-        "url": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-bsf-detains-migrant-labourer-over-suspected-pakistan-links/articleshow/136465102.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-04T20:06:54Z"
+        "title": "He Took a Fiverr Gig Hosting Work Laptops for 20% — Then 12 RCMP Officers Raided His Home Over a North Korean Laptop Farm",
+        "url": "https://lockergnome.com/fiverr-laptop-farm-rcmp-raid-north-korea/",
+        "source": "Lockergnome.com",
+        "published_at": "2026-12-07T05:36:06Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
+    "india-pakistan-kashmir-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Nasir County : Only 35 learners sit P . 8 and S . 4 exams after years of conflict",
+        "url": "https://eyeradio.org/nasir-county-only-35-learners-sit-p-8-and-s-4-exams-after-years-of-conflict/",
+        "source": "eyeradio.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "South Sudan"
+      }
+    ],
     "nigeria-internal-security-crisis": [],
-    "afghanistan-governance-security-crisis": [],
+    "afghanistan-governance-security-crisis": [
+      {
+        "title": "Taliban crackdown forces Afghan women into informal jobs",
+        "url": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131",
+        "source": "DW (English)",
+        "published_at": "2026-12-07T13:15:00Z"
+      }
+    ],
     "ecuador-organized-crime-crisis": []
   }
 }
