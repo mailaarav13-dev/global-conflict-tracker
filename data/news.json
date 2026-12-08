@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:04:18.536Z",
+  "generated_at": "2026-12-08T18:40:27.119Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -250,7 +250,26 @@
         "published_at": "2026-12-07T01:00:00Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Qatar , United Kingdom hold partnership meeting on conflict resolution",
+        "url": "http://thepeninsulaqatar.com/article/05/12/2026/qatar-united-kingdom-hold-partnership-meeting-on-conflict-resolution",
+        "source": "thepeninsulaqatar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:15:00Z",
+        "language": "English",
+        "source_country": "Qatar"
+      },
+      {
+        "title": "Rubio warns Russia - Ukraine conflict could metastasize into other nations amid NATO airspace threats",
+        "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats",
+        "source": "thenews.com.pk",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T02:30:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      }
+    ],
     "syria-transition-crisis": [
       {
         "title": "Most Syrians Optimistic About Country's Future",
