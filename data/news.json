@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:24:47.963Z",
+  "generated_at": "2026-12-09T21:14:00.283Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -203,13 +203,68 @@
     ],
     "israel-iran-confrontation": [
       {
+        "title": "An economic reckoning ? US Treasury Bessent announces new Iran sanctions | US - Israel war on Iran News",
+        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Bessent Updates Operation Outcast Against Iran | News Radio 101 . 9 Big WAAX",
+        "url": "https://1019bigwaax.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/",
+        "source": "1019bigwaax.iheart.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-08T17:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Bessent Updates Operation Outcast Against Iran",
+        "url": "https://wiod.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/",
+        "source": "wiod.iheart.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-08T17:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions : sources",
+        "url": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-08T17:15:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
         "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle - Axios",
         "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmYzMllONHlQc2xjWHkwc2xSdDRYNEZYbUtaN1MwekpzNzFMSEZuV3VSdnZUNWtJZEkwQWNjX2VnQkdOMTA4ZlFDLVgwQzFzV2JUMnd1XzIwTlRGd3QzR0hVb3hpQmZxZFdkbU9ieDJBV2txVnFyc3dkTUlXUEUxZkVwN3I3akRYVnlBZUk5cw?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jD45JhabnaR5NCKZxKqxYHRYS8BrdPFatEEJZUwTUHaskmvbd-sw_rcZhdJE_W01tKo-qcPr7Y7lB2FVQavDopiBexcUpmY",
         "source": "Google News",
         "published_at": "2026-12-08T08:52:58Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Qatar , United Kingdom hold partnership meeting on conflict resolution",
+        "url": "http://thepeninsulaqatar.com/article/05/12/2026/qatar-united-kingdom-hold-partnership-meeting-on-conflict-resolution",
+        "source": "thepeninsulaqatar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:15:00Z",
+        "language": "English",
+        "source_country": "Qatar"
+      },
+      {
+        "title": "Rubio warns Russia - Ukraine conflict could metastasize into other nations amid NATO airspace threats",
+        "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats",
+        "source": "thenews.com.pk",
+        "provider": "GDELT",
+        "published_at": "2026-12-03T02:30:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      }
+    ],
     "syria-transition-crisis": [
       {
         "title": "Syria president vows to rebuild country, two years after Assad's fall",
