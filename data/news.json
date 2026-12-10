@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:05:22.138Z",
+  "generated_at": "2026-12-10T22:57:38.979Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -183,7 +183,35 @@
         "published_at": "2026-12-06T05:21:49Z"
       }
     ],
-    "israel-iran-confrontation": [],
+    "israel-iran-confrontation": [
+      {
+        "title": "What to know about Israel new government",
+        "url": "https://www.kenw.org/npr-news/2026-12-10/what-to-know-about-israels-new-government",
+        "source": "kenw.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Arab News | Israeli forces pull back from Syrian Daraa position after overnight shelling and gunfire",
+        "url": "https://www.arabnews.com/middle-east/israeli-forces-pull-back-from-syrian-daraa-position-after-overnight-shelling-and-gunfire-3015979",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
+        "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
+        "url": "https://www.wxxinews.org/npr-news/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
+        "source": "wxxinews.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ],
     "libya-fragmentation": [],
     "syria-transition-crisis": [
       {
@@ -218,6 +246,15 @@
       }
     ],
     "sahel-jihadist-insurgency": [
+      {
+        "title": "2027 Elections : NDI Warns of Credibility Crisis in Nigeria",
+        "url": "https://www.opinionnigeria.com/2027-elections-international-observers-raise-alarm-over-nigerias-credibility-crisis/",
+        "source": "opinionnigeria.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
       {
         "title": "Russian-backed Malian forces eliminate 35 terrorists",
         "url": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/",
@@ -378,6 +415,33 @@
     ],
     "taiwan-strait-tension": [
       {
+        "title": "Taiwan visitors get up close with Y - 20B at Airshow China",
+        "url": "http://www.taiwansun.com/news/279495343/taiwan-visitors-get-up-close-with-y-20b-at-airshow-china",
+        "source": "taiwansun.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
+        "title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
+        "url": "http://www.taiwansun.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
+        "source": "taiwansun.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
+        "title": "Tibetan , Uyghur and Taiwanese communities hold human rights march in Tokyo , slam China ethnic unity law and demand global action",
+        "url": "http://www.chinanationalnews.com/news/279495064/tibetan-uyghur-and-taiwanese-communities-hold-human-rights-march-in-tokyo-slam-china-ethnic-unity-law-and-demand-global-action",
+        "source": "chinanationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
         "title": "不是中國！這國海關申報竟列「Taiwan, China」 林佳龍強硬回擊",
         "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de24423e-1583-4c7d-86df-f085ac287860",
         "source": "Yahoo Entertainment",
@@ -464,6 +528,25 @@
         "published_at": "2026-12-08T09:00:58Z"
       }
     ],
-    "ecuador-organized-crime-crisis": []
+    "ecuador-organized-crime-crisis": [
+      {
+        "title": "Ecuador troops find crocodiles at drug gang torture centre",
+        "url": "https://www.euronews.com/2026/12/10/ecuador-troops-find-crocodiles-at-drug-gang-torture-centre",
+        "source": "euronews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Security Policies Cannot Be Successful Without Indigenous Peoples | Opinion",
+        "url": "https://www.newsweek.com/security-policies-cannot-be-successful-without-indigenous-peoples-opinion-12794501",
+        "source": "newsweek.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ]
   }
 }
