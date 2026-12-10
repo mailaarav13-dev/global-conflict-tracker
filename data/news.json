@@ -1,79 +1,40 @@
 {
-  "generated_at": "2026-12-09T21:14:00.283Z",
+  "generated_at": "2026-12-10T03:05:22.138Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Ukraine Invasion Day 1 , 749 :",
-        "url": "https://www.dailykos.com/stories/2026/12/8/800139215/community/1749/",
-        "source": "dailykos.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T06:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Senators from both parties slam Hegseth over memo that would suspend funding for war in Ukraine : Disgusting , dangerous and deadly",
-        "url": "https://www.dailymail.com/news/article-16355745/Senators-slam-Hegseth-memo-Ukraine.html",
-        "source": "dailymail.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T06:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Trump Says Putin Started Ukraine War – Then Corrects Himself",
-        "url": "https://www.huffingtonpost.co.uk/entry/donald-trump-vladimir-putin-ukraine-war_uk_6b18208de4b0e476b2345c4c",
-        "source": "huffingtonpost.co.uk",
-        "provider": "GDELT",
-        "published_at": "2026-12-08T17:15:00Z",
-        "language": "English",
-        "source_country": "United Kingdom"
-      },
-      {
-        "title": "Russia is targeting London global finance hub , experts say , and it could impact ordinary American citizens",
-        "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-        "source": "cbsnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-08T17:15:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Peskov: War would've ended sooner without aid to Kyiv",
-        "url": "https://biztoc.com/x/23a203153040a068",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-08T11:00:35Z"
-      },
-      {
-        "title": "Trump threatens overseas troops pullback, Ukraine aid cutoff",
-        "url": "https://rt-english.com/news/649799-trump-govt-shutdown-threat/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-08T10:39:56Z"
-      },
-      {
-        "title": "Zelensky urges US pressure on Russia",
-        "url": "https://www.hurriyetdailynews.com/zelensky-urges-us-pressure-on-russia-230312",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-08T10:30:30Z"
-      },
-      {
-        "title": "EU member flip-flops on terms for Russia talks",
-        "url": "https://rt-english.com/news/649801-eu-france-talks-russia/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-08T10:22:39Z"
+        "title": "NATO Bait To Prevent the Ukraine Proxy War From Ending",
+        "url": "https://original.antiwar.com/andi_olluri/2026/12/08/nato-bait-to-prevent-the-ukraine-proxy-war-from-ending/",
+        "source": "Antiwar.com",
+        "published_at": "2026-12-09T00:00:05Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
-        "url": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008",
-        "source": "CBC News",
-        "published_at": "2026-12-08T09:00:00Z"
+        "title": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
+        "url": "https://www.foxnews.com/world/us-israel-question-un-official-urging-gaza-rebuilding-without-saying-hamas-must-disarm",
+        "source": "Fox News",
+        "published_at": "2026-12-08T19:49:49Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "US warns foreign backing fuels Sudan conflict",
+        "url": "https://www.radiotamazuj.org/en/news/article/us-warns-foreign-backing-fuels-sudan-conflict",
+        "source": "radiotamazuj.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T23:45:00Z",
+        "language": "English",
+        "source_country": "South Sudan"
+      },
+      {
+        "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+        "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-08T14:11:31Z"
+      },
       {
         "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters, say new Documents",
         "url": "https://www.juancole.com/2026/12/instructed-colombian-documents.html",
@@ -81,19 +42,46 @@
         "published_at": "2026-12-08T05:06:45Z"
       },
       {
-        "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
-        "url": "https://theconversation.com/drc-and-sudan-wars-whats-blocking-peace-and-what-might-make-progress-possible-298263",
-        "source": "The Conversation Africa",
-        "published_at": "2026-12-07T13:59:51Z"
+        "title": "UAE trained Colombian mercenaries to fight in Sudan in support of paramilitaries , report says – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/07/uae-trained-colombian-mercenaries-to-fight-in-sudan-in-support-of-paramilitaries-report-says",
+        "source": "winnipegfreepress.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "Canada"
       },
       {
-        "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-        "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-07T08:53:59Z"
+        "title": "Costs are high for Sudan voluntary food kitchens , but a lifeline for many | Humanitarian Crises News",
+        "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T12:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "RSF drone targets civilian sites in Sudan Blue Nile State , rights group says",
+        "url": "https://aa.com.tr/en/africa/rsf-drone-targets-civilian-sites-in-sudans-blue-nile-state-rights-group-says/4148827",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T12:30:00Z",
+        "language": "English",
+        "source_country": "Turkey"
       }
     ],
     "myanmar-civil-war": [
+      {
+        "title": "Anti-junta People’s Defence Force kills 6 Meitei PLA cadres near Myanmar border",
+        "url": "https://timesofindia.indiatimes.com/city/guwahati/anti-junta-peoples-defence-force-kills-6-meitei-pla-cadres-near-myanmar-border/articleshow/136571862.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-09T00:01:08Z"
+      },
+      {
+        "title": "Can Fashion Brands Still Source From Myanmar After Genocide Ruling?",
+        "url": "https://wwd.com/sourcing-journal/sustainability/myanmar-fashion-brands-sourcing-genocide-united-nations-1239484778/",
+        "source": "WWD",
+        "published_at": "2026-12-08T13:00:00Z"
+      },
       {
         "title": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy",
         "url": "https://abcnews.com/International/wireStory/world-bank-downgrades-forecast-war-inflation-drag-myanmars-138748053",
@@ -129,56 +117,56 @@
         "url": "https://opiniojuris.org/2026/12/06/aseans-legal-obligations-after-the-gambia-v-myanmar-why-the-manila-review-must-change/",
         "source": "Opiniojuris.org",
         "published_at": "2026-12-06T13:00:00Z"
-      },
-      {
-        "title": "Burma’s Junta Asks Thailand to Stop Drone Smuggling. Thai Police Say 10 Chinese Cargo Drones Were Bound for Resale to the Junta’s Military.",
-        "url": "https://www.thegatewaypundit.com/2026/12/burmas-junta-asks-thailand-stop-drone-smuggling-thai/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-04T22:40:23Z"
-      },
-      {
-        "title": "Japan Should Resist Myanmar Junta’s Transnational Repression",
-        "url": "https://www.hrw.org/news/2026/12/03/japan-should-resist-myanmar-juntas-transnational-repression",
-        "source": "Human Rights Watch",
-        "published_at": "2026-12-03T22:01:04Z"
       }
     ],
     "yemen-civil-war": [
       {
-        "title": "UK: Boat opens fire at cargo ship near Yemen",
-        "url": "https://biztoc.com/x/b929201298e3b8b0",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-08T09:14:46Z"
+        "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+        "source": "BBC News",
+        "published_at": "2026-12-09T02:56:05Z"
       },
       {
-        "title": "Saudi airstrikes hit Yemen gas plant, coastal city",
-        "url": "https://biztoc.com/x/e15b8b4b7bee6511",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-08T09:14:24Z"
+        "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+        "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+        "source": "CNA",
+        "published_at": "2026-12-09T02:52:19Z"
       },
       {
-        "title": "How Cheap Drones Changed Maritime War in Yemen, Iran and Ukraine",
-        "url": "https://www.juancole.com/2026/12/changed-maritime-ukraine.html",
-        "source": "Juancole.com",
-        "published_at": "2026-12-08T05:04:04Z"
+        "title": "Houthi attack on landmark Saudi skyscraper leaves 13 people injured",
+        "url": "https://www.yahoo.com/news/world/articles/houthis-hit-saudi-landmark-warning-014651416.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-09T02:24:49Z"
       },
       {
-        "title": "Saudi airstrike kills 1, injures 10 in Yemen",
-        "url": "https://biztoc.com/x/becf6dfa408b3731",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-08T00:40:01Z"
+        "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+        "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+        "source": "Fox News",
+        "published_at": "2026-12-09T02:22:21Z"
       },
       {
-        "title": "Royal Air Force Typhoon Shot Down a Houthi Drone Approaching HMS Prince of Wales",
-        "url": "https://theaviationist.com/2026/12/08/raf-typhoon-downs-houthi-drone/",
-        "source": "Theaviationist.com",
-        "published_at": "2026-12-07T23:27:15Z"
+        "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+        "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-09T02:02:32Z"
       },
       {
-        "title": "Saudi-led coalition downs Houthi missile headed for Riyadh",
-        "url": "https://biztoc.com/x/b2cf4dcc1e2e96a5",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-07T21:24:57Z"
+        "title": "Houthis hit Saudi landmark after warning",
+        "url": "https://m.economictimes.com/news/defence/houthis-hit-saudi-landmark-after-warning/articleshow/136577398.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-09T01:50:51Z"
+      },
+      {
+        "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack | CNN",
+        "url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+        "source": "CNN",
+        "published_at": "2026-12-09T01:16:56Z"
+      },
+      {
+        "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-09T01:16:30Z"
       }
     ],
     "south-china-sea-dispute": [
@@ -193,126 +181,40 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/06/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-06T05:21:49Z"
-      },
-      {
-        "title": "Prabowo renews South China Sea joint development proposal to China",
-        "url": "https://en.antaranews.com/news/447143/prabowo-renews-south-china-sea-joint-development-proposal-to-china",
-        "source": "Antaranews.com",
-        "published_at": "2026-12-03T10:01:53Z"
       }
     ],
-    "israel-iran-confrontation": [
-      {
-        "title": "An economic reckoning ? US Treasury Bessent announces new Iran sanctions | US - Israel war on Iran News",
-        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
-        "source": "aljazeera.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T06:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Bessent Updates Operation Outcast Against Iran | News Radio 101 . 9 Big WAAX",
-        "url": "https://1019bigwaax.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/",
-        "source": "1019bigwaax.iheart.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-08T17:15:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Bessent Updates Operation Outcast Against Iran",
-        "url": "https://wiod.iheart.com/content/2026-12-08-bessent-updates-operation-outcast-against-iran/",
-        "source": "wiod.iheart.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-08T17:15:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions : sources",
-        "url": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-08T17:15:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
-      },
-      {
-        "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle - Axios",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmYzMllONHlQc2xjWHkwc2xSdDRYNEZYbUtaN1MwekpzNzFMSEZuV3VSdnZUNWtJZEkwQWNjX2VnQkdOMTA4ZlFDLVgwQzFzV2JUMnd1XzIwTlRGd3QzR0hVb3hpQmZxZFdkbU9ieDJBV2txVnFyc3dkTUlXUEUxZkVwN3I3akRYVnlBZUk5cw?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jD45JhabnaR5NCKZxKqxYHRYS8BrdPFatEEJZUwTUHaskmvbd-sw_rcZhdJE_W01tKo-qcPr7Y7lB2FVQavDopiBexcUpmY",
-        "source": "Google News",
-        "published_at": "2026-12-08T08:52:58Z"
-      }
-    ],
-    "libya-fragmentation": [
-      {
-        "title": "Qatar , United Kingdom hold partnership meeting on conflict resolution",
-        "url": "http://thepeninsulaqatar.com/article/05/12/2026/qatar-united-kingdom-hold-partnership-meeting-on-conflict-resolution",
-        "source": "thepeninsulaqatar.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-05T21:15:00Z",
-        "language": "English",
-        "source_country": "Qatar"
-      },
-      {
-        "title": "Rubio warns Russia - Ukraine conflict could metastasize into other nations amid NATO airspace threats",
-        "url": "https://www.thenews.com.pk/latest/1426153-rubio-warns-russia-ukraine-conflict-could-metastasize-into-other-nations-amid-nato-airspace-threats",
-        "source": "thenews.com.pk",
-        "provider": "GDELT",
-        "published_at": "2026-12-03T02:30:00Z",
-        "language": "English",
-        "source_country": "Pakistan"
-      }
-    ],
+    "israel-iran-confrontation": [],
+    "libya-fragmentation": [],
     "syria-transition-crisis": [
       {
-        "title": "Syria president vows to rebuild country, two years after Assad's fall",
-        "url": "https://www.channelnewsasia.com/world/syria-president-vows-rebuild-country-two-years-after-assads-fall-6634986",
-        "source": "CNA",
-        "published_at": "2026-12-08T09:12:38Z"
+        "title": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187008788",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-08T23:33:16Z"
       },
       {
-        "title": "Report: Syrian security personnel among terrorists killed near Israeli border",
-        "url": "https://www.israelnationalnews.com/news/438120",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-08T06:40:00Z"
+        "title": "Masses rally in Syria to celebrate two years since Assad’s fall - The Times of Israel",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWxEWHZWbEYySFhjR2F1aF9qMGZhQUV6T0ZVQXhqNUpmVnVkdjlpUFZjeU1sTmw1RnhpcTJWUGMxNEdrODdfX0lRYmJzbGozSFdGak1KQ3dJb21qY0hLTHZrdUh0ZGhWMHdTWENCNUp6R2M5ZWIySXlnMGFYS0JXZ3N0azFvWW1BSHFOTVdMZm92N0RUQmNsc9IBngFBVV95cUxOYVFISkcxUXRRcC1QMlNzei14Q2RybkIwcmU0V0d0M0xWZHBtdzl6bWVwWDRvTFNlWEV3VmRJenNNeXBPWXdwMmJrMmp4d0lnWXNYbkY2N1UtQzktWThHYnVIZGJaU0NPWVFRZ3FQTnhzcnVaemFlaEhHT1hhT2duRldvbFFOcXpONFozWHpPdEllcXlzTk1XQnhRdkUwdw?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jAAtae_uQIvIb3frl7QZ1tkRFiaDUI5IUFmJugCanH8spD8C_d_1ZRf5TkDZvKGYCVTtBhrx1Mlq_jDa_D6c_-uXOAIJfog",
+        "source": "Google News",
+        "published_at": "2026-12-08T23:26:24Z"
       },
       {
-        "title": "Thousands are returning home to Syria – but daunting challenges await",
-        "url": "https://www.irishtimes.com/world/middle-east/2026/12/08/thousands-are-returning-home-to-syria-but-daunting-challenges-await/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-08T06:00:00Z"
+        "title": "In Syria, joyful crowds mark 2 years since Assad’s fall amid a stubborn economic reality",
+        "url": "https://www.nbcnews.com/world/syria/syria-joyful-crowds-mark-2-years-assads-fall-stubborn-economic-reality-rcna613580",
+        "source": "NBC News",
+        "published_at": "2026-12-08T21:29:47Z"
       },
       {
-        "title": "Two years after Assad, optimism gives way to realism in Syria",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
-        "source": "BBC News",
-        "published_at": "2026-12-08T05:53:15Z"
+        "title": "Syrians celebrate two years since ouster of Assad dynasty",
+        "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-08T19:08:48Z"
       },
       {
-        "title": "Why Is Israel Humiliating Syria? The Politics of the Searing of Consciousness",
-        "url": "https://original.antiwar.com/ramzy-baroud/2026/12/07/why-is-israel-humiliating-syria-the-politics-of-the-searing-of-consciousness/",
-        "source": "Antiwar.com",
-        "published_at": "2026-12-08T00:00:17Z"
-      },
-      {
-        "title": "Pro-Iran Militia Hints It Sent Gunmen Israel Killed on Syrian Border",
-        "url": "https://www.thegatewaypundit.com/2026/12/pro-iran-militia-hints-it-sent-gunmen-israel/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-07T16:45:11Z"
-      },
-      {
-        "title": "Report: Syria Adds Extra Screening for UK Visitors of ‘Non-British’ Origin",
-        "url": "https://www.breitbart.com/middle-east/2026/12/07/report-syria-adds-extra-screening-uk-visitors-non-british-origin/",
+        "title": "Syria Fights to Avoid Payment of Assad-Era ‘Odious Debts’ to Iran and Russia",
+        "url": "https://www.breitbart.com/middle-east/2026/12/08/syria-fights-to-avoid-payment-of-assad-era-odious-debts-to-iran-and-russia/",
         "source": "Breitbart News",
-        "published_at": "2026-12-07T14:50:53Z"
-      },
-      {
-        "title": "Two years after Assad’s ouster, Syria pushes for refugee returns",
-        "url": "https://www.hurriyetdailynews.com/two-years-after-assads-ouster-syria-pushes-for-refugee-returns-230265",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-07T11:35:27Z"
+        "published_at": "2026-12-08T15:04:21Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -337,6 +239,12 @@
     ],
     "drc-eastern-conflict": [
       {
+        "title": "World Health Organization: Guerrillas in Congo Are Killing Ebola Workers",
+        "url": "https://www.breitbart.com/health/2026/12/08/world-health-organization-guerrillas-in-congo-are-killing-ebola-workers/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-08T19:15:16Z"
+      },
+      {
         "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
         "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
         "source": "Al Jazeera English",
@@ -350,6 +258,12 @@
       }
     ],
     "somalia-al-shabaab-insurgency": [
+      {
+        "title": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
+        "url": "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/",
+        "source": "Fair Observer",
+        "published_at": "2026-12-08T13:42:59Z"
+      },
       {
         "title": "Security Council Extends Al-Shabaab Sanctions Measures concerning Somalia, Renews Panel of Experts’ Mandate, Adopting Resolution 2839 (2026)",
         "url": "https://press.un.org/en/2026/sc16521.doc.htm",
@@ -370,6 +284,12 @@
       }
     ],
     "haiti-gang-crisis": [
+      {
+        "title": "The manager of famed Haiti hotel that gangs destroyed ponders its future",
+        "url": "https://abcnews.com/International/wireStory/manager-famed-haiti-hotel-gangs-destroyed-ponders-future-138764341",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-08T20:45:11Z"
+      },
       {
         "title": "Haitians dare to dream of new life as forces sharpen attacks on gangs",
         "url": "https://abcnews.com/International/wireStory/haitians-dare-dream-new-life-forces-sharpen-attacks-138700301",
@@ -411,12 +331,6 @@
         "url": "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005",
         "source": "Abcnews.com",
         "published_at": "2026-12-03T15:17:16Z"
-      },
-      {
-        "title": "Haiti opens new public hospital in major triumph over violent gangs",
-        "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479",
-        "source": "NBC News",
-        "published_at": "2026-12-02T21:28:29Z"
       }
     ],
     "mexico-cartel-conflict": [
@@ -431,24 +345,15 @@
         "url": "https://www.cbsnews.com/news/new-mexico-dea-walking-fentanyl-hearings/",
         "source": "CBS News",
         "published_at": "2026-12-08T01:31:07Z"
-      },
-      {
-        "title": "How a ‘super violent’ crime cartel took over Mexico’s ‘Hamptons’",
-        "url": "https://www.irishtimes.com/world/americas/2026/12/05/how-a-super-violent-cartel-took-over-mexicos-hamptons/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-05T07:00:00Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [],
     "colombia-armed-groups-transition": [
       {
         "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
-        "url": "https://www.the-messenger.com/news/world/article_4bbe3542-1ad2-5cdf-8b40-878d1abf0039.html",
-        "source": "the-messenger.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "url": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-07T10:11:09Z"
       },
       {
         "title": "Colombian president blames ex-FARC rebels for car bomb blast",
@@ -459,6 +364,12 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Pashinyan says Armenia in talks with Azerbaijan, Türkiye on energy routes",
+        "url": "https://www.hurriyetdailynews.com/pashinyan-says-armenia-in-talks-with-azerbaijan-turkiye-on-energy-routes-230318",
+        "source": "Hurriyet Daily News",
+        "published_at": "2026-12-08T11:58:08Z"
+      },
+      {
         "title": "In Award-Winning ‘There’s No Place Like Home,’ Ethnic Armenians Forced Out Of Artsakh Begin To Rebuild Their Lives – Contenders Documentary",
         "url": "https://deadline.com/2026/12/theres-no-place-like-home-director-interview-1237240698/",
         "source": "Deadline",
@@ -467,25 +378,49 @@
     ],
     "taiwan-strait-tension": [
       {
-        "title": "Senate duo calls for release of Taiwan funds",
-        "url": "https://biztoc.com/x/088789a7b0873417",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-08T10:30:38Z"
+        "title": "不是中國！這國海關申報竟列「Taiwan, China」 林佳龍強硬回擊",
+        "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_de24423e-1583-4c7d-86df-f085ac287860",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-09T01:50:29Z"
       },
       {
-        "title": "Walking towards China or towards the world? Taiwan’s international space under Ma Ying-jeou and Tsai Ing-wen",
-        "url": "https://researchonline.lse.ac.uk/id/eprint/142477/",
-        "source": "Lse.ac.uk",
-        "published_at": "2026-12-08T09:42:04Z"
+        "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
+        "url": "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/",
+        "source": "Foreign Policy",
+        "published_at": "2026-12-08T22:36:34Z"
       },
       {
-        "title": "Taiwan weighs tighter AI chip controls after Nvidia transshipment concerns",
-        "url": "https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html",
-        "source": "Digitimes",
-        "published_at": "2026-12-08T03:17:22Z"
+        "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187007836",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-08T21:13:33Z"
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "Crowdfunding warships? North Korea seeks public donations for Kim’s naval expansion",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/crowdfunding-warships-north-korea-seeks-public-donations-for-kims-naval-expansion/articleshow/136566493.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-08T15:41:08Z"
+      },
+      {
+        "title": "Is the North Korea-Russia alliance on the rocks?",
+        "url": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149",
+        "source": "DW (English)",
+        "published_at": "2026-12-08T15:31:00Z"
+      },
+      {
+        "title": "Is the Russia-North Korea alliance on the rocks?",
+        "url": "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149",
+        "source": "DW (English)",
+        "published_at": "2026-12-08T15:31:00Z"
+      },
+      {
+        "title": "Are Russia and North Korea no longer partners?",
+        "url": "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149",
+        "source": "DW (English)",
+        "published_at": "2026-12-08T15:31:00Z"
+      },
       {
         "title": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
         "url": "https://www.foxnews.com/opinion/north-koreas-nuclear-weapons-danger-to-the-usa",
@@ -497,62 +432,36 @@
         "url": "https://sports.yahoo.com/soccer/articles/china-north-korea-back-infantino-082036060.html",
         "source": "Yahoo Entertainment",
         "published_at": "2026-12-08T08:20:36Z"
-      },
-      {
-        "title": "The army of North Korea (33 photos)",
-        "url": "https://izismile.com/2026/12/08/the_army_of_north_korea_33_photos.html",
-        "source": "Izismile.com",
-        "published_at": "2026-12-07T23:00:24Z"
-      },
-      {
-        "title": "Kim Jong - un humiliated as desperate North Korea crowdfunds for new warships",
-        "url": "https://www.aol.co.uk/articles/kim-jong-un-humiliated-desperate-110100000.html",
-        "source": "aol.co.uk",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "United Kingdom"
-      },
-      {
-        "title": "He Took a Fiverr Gig Hosting Work Laptops for 20% — Then 12 RCMP Officers Raided His Home Over a North Korean Laptop Farm",
-        "url": "https://lockergnome.com/fiverr-laptop-farm-rcmp-raid-north-korea/",
-        "source": "Lockergnome.com",
-        "published_at": "2026-12-07T05:36:06Z"
-      },
-      {
-        "title": "China and North Korea draw closer as Xi and Kim agree to deepen co - operation",
-        "url": "https://www.asiaone.com/china/china-and-north-korea-draw-closer-xi-and-kim-agree-deepen-co-operation",
-        "source": "asiaone.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-03T03:30:00Z",
-        "language": "English",
-        "source_country": "Singapore"
-      },
-      {
-        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-        "url": "https://www.redandblack.com/international/china-and-north-korea-draw-closer-as-xi-and-kim-agree-to-deepen-cooperation/article_f4733931-504b-4445-87e8-286eb3c3fc44.html",
-        "source": "redandblack.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-03T00:30:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "india-pakistan-kashmir-conflict": [],
-    "ethiopia-northern-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+        "url": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+        "source": "The Conversation Africa",
+        "published_at": "2026-12-08T13:58:58Z"
+      }
+    ],
     "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [
+      {
+        "title": "Pakistan launches airstrikes in Afghanistan after attack on mining project",
+        "url": "https://www.voanews.com/a/pakistan-launches-airstrikes-in-afghanistan-after-attack-on-mining-project/8232614.html",
+        "source": "VOA News",
+        "published_at": "2026-12-08T20:33:11Z"
+      },
+      {
+        "title": "Pakistan claims it killed dozens in Afghanistan after Barrick mine attack",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/08/pakistan-says-it-killed-dozens-in-afghanistan-after-barrick-mine-attack",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-08T11:48:13Z"
+      },
       {
         "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
         "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
         "source": "Abcnews.com",
         "published_at": "2026-12-08T09:00:58Z"
-      },
-      {
-        "title": "Taliban crackdown forces Afghan women into informal jobs",
-        "url": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131",
-        "source": "DW (English)",
-        "published_at": "2026-12-07T13:15:00Z"
       }
     ],
     "ecuador-organized-crime-crisis": []
