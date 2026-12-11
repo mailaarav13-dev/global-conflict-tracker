@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:58:15.988Z",
+  "generated_at": "2026-12-11T23:42:48.270Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -177,6 +177,15 @@
     ],
     "south-china-sea-dispute": [
       {
+        "title": "Baker Hughes wins subsea pipe contract for South China Sea project",
+        "url": "https://www.upstreamonline.com/field-development/baker-hughes-wins-subsea-pipe-contract-for-south-china-sea-project/2-1-2086942",
+        "source": "upstreamonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Indonesia insists South China Sea Code of Conduct must be enforceable",
         "url": "https://en.antaranews.com/news/448171/indonesia-insists-south-china-sea-code-of-conduct-must-be-enforceable",
         "source": "Antaranews.com",
@@ -256,6 +265,15 @@
         "published_at": "2026-12-10T05:00:01Z"
       },
       {
+        "title": "2027 Elections : NDI Warns of Credibility Crisis in Nigeria",
+        "url": "https://www.opinionnigeria.com/2027-elections-international-observers-raise-alarm-over-nigerias-credibility-crisis/",
+        "source": "opinionnigeria.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-05T21:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
         "title": "Russian-backed Malian forces eliminate 35 terrorists",
         "url": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/",
         "source": "Rt-english.com",
@@ -269,6 +287,15 @@
       }
     ],
     "drc-eastern-conflict": [
+      {
+        "title": "Kabila rebels ask Burundi to stay out of DR Congo conflict",
+        "url": "https://www.myjoyonline.com/kabilas-rebels-ask-burundi-to-stay-out-of-dr-congo-conflict/",
+        "source": "myjoyonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
       {
         "title": "'No more dresses from Dubai', Goma finds glamour amid DR Congo war",
         "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
@@ -292,6 +319,15 @@
         "url": "https://www.breitbart.com/health/2026/12/08/world-health-organization-guerrillas-in-congo-are-killing-ebola-workers/",
         "source": "Breitbart News",
         "published_at": "2026-12-08T19:15:16Z"
+      },
+      {
+        "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
+        "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/",
+        "source": "chimpreports.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-06T04:15:00Z",
+        "language": "English",
+        "source_country": "Uganda"
       }
     ],
     "somalia-al-shabaab-insurgency": [
@@ -404,10 +440,37 @@
     ],
     "armenia-azerbaijan-peace-process": [
       {
+        "title": "Iran Warns of Border Action Despite Yerevan Assurances - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/iran-warns-of-border-action-despite-yerevans-assurances/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
+        "title": "Aliyev Again Demands Mass Influx of Azeris to Armenia - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/aliyev-again-demands-mass-influx-of-azeris-to-armenia/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
         "title": "Pashinyan says Armenia in talks with Azerbaijan, Türkiye on energy routes",
         "url": "https://www.hurriyetdailynews.com/pashinyan-says-armenia-in-talks-with-azerbaijan-turkiye-on-energy-routes-230318",
         "source": "Hurriyet Daily News",
         "published_at": "2026-12-08T11:58:08Z"
+      },
+      {
+        "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+        "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+        "source": "jpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-06T16:00:00Z",
+        "language": "English",
+        "source_country": "Israel"
       }
     ],
     "taiwan-strait-tension": [
