@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:58:26.846Z",
+  "generated_at": "2026-12-12T22:23:07.974Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -117,6 +117,15 @@
         "url": "https://timesofindia.indiatimes.com/city/guwahati/anti-junta-peoples-defence-force-kills-6-meitei-pla-cadres-near-myanmar-border/articleshow/136571862.cms",
         "source": "The Times of India",
         "published_at": "2026-12-09T00:01:08Z"
+      },
+      {
+        "title": "Malaysia deports 1 , 450 Myanmar nationals , including children , despite safety fears",
+        "url": "http://www.goskagit.com/news/world/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears/article_b1a6288a-d904-57f2-b40a-cc400f4c64b8.html",
+        "source": "goskagit.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "yemen-civil-war": [
