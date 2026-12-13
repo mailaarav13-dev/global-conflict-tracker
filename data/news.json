@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:30:39.712Z",
+  "generated_at": "2026-12-13T21:49:35.064Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -125,6 +125,15 @@
     ],
     "myanmar-civil-war": [
       {
+        "title": "Who Benefits From China Routes Through Myanmar ? - Analysis",
+        "url": "https://www.eurasiareview.com/13122026-who-benefits-from-chinas-routes-through-myanmar-analysis/",
+        "source": "eurasiareview.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T03:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "1,500 migrants sent back by Malaysia arrive in Myanmar: Navy officer",
         "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626",
         "source": "CNA",
@@ -165,12 +174,6 @@
         "url": "https://www.thegatewaypundit.com/2026/12/u-s-sanctioned-russian-tank-chief-says-burmas/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-09T23:00:07Z"
-      },
-      {
-        "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-        "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444",
-        "source": "DW (English)",
-        "published_at": "2026-12-09T14:31:00Z"
       }
     ],
     "yemen-civil-war": [
@@ -336,9 +339,12 @@
     "mexico-cartel-conflict": [
       {
         "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
-        "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-11T22:58:58Z"
+        "url": "https://www.citizensvoice.com/2026/12/11/dea-unseized-fentanyl-democrats/",
+        "source": "citizensvoice.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-12T01:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "USAID Helped The Cartels Move Millions Of Illegals To The U.S. Border. I Saw It In Action",
@@ -347,10 +353,37 @@
         "published_at": "2026-12-10T12:24:17Z"
       },
       {
+        "title": "Man Convicted of Fentanyl Murder Headed to State Prison",
+        "url": "https://mynewsla.com/crime/2026/12/09/man-convicted-of-fentanyl-murder-headed-to-state-prison/",
+        "source": "mynewsla.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T23:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "U.S. claims record 468-ton seizure of Chinese meth precursors bound for Sinaloa Cartel and CJNG; Mexico's Navy says there's no proof",
         "url": "https://www.borderlandbeat.com/2026/12/us-claims-record-468-ton-seizure-of.html",
         "source": "Borderlandbeat.com",
         "published_at": "2026-12-09T21:48:02Z"
+      },
+      {
+        "title": "U . S . military destroys alleged drug boat in Caribbean Sea , killing 2 people",
+        "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/",
+        "source": "cbsnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "🎥US military kills 2 in strike on drug boat in Caribbean",
+        "url": "https://hayspost.com/posts/c71555b0-a65a-4580-8ea6-5e21c5816859",
+        "source": "hayspost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [],
