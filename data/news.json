@@ -1,73 +1,115 @@
 {
-  "generated_at": "2026-12-12T22:23:07.974Z",
+  "generated_at": "2026-12-13T04:30:39.712Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Key moments from Putin's 4-hour Q&A session with the Russian people",
-        "url": "https://biztoc.com/x/cc93f28d5644ac46",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-11T05:07:36Z"
-      },
-      {
-        "title": "Zelensky vows response to Kyiv car bombing, says suspect has 'ties to Russia' - France 24",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxNendmdGVLdkltRnBXbldXcWFqbWQ5c2lEQk9qS2F4T3RERnFOSDRZM254ZE9qUURHdzBWRzJ3Q09wZVFzamJjUWtTMU1kVHdZenBtZENDVUdlcEJFR0E4cGRkeEJELWloaDdjSUtNWGQwY3hZUU80UVVoYUpjQmtIVnpjQWEzc210cUU5b0wtR2hvMVVla3JfTjFaRWJINENBdHY1dHBWZ1dwQXFaVWo4?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCX0gIIzxE_C3zIhM0I9RII9nsHzAxydVmY1bcg7zGb_easPJt7cziKIVxGersQBvEoi7ri7I6gq3lP6GS0o-1olLv1Oaoc",
-        "source": "Google News",
-        "published_at": "2026-12-11T03:57:03Z"
-      },
-      {
-        "title": "Putin’s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy - The Independent",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnFQRmhTVUl0Z2NXR2p4ZDRrX2RpMGxPNmcyZDdzZXFoMERkOFQyOEZCUnI2Mm5CekdTd0ZkZFdBWjREY3Brd2JyZGxXaHpDUlhCNGlMUHVnc2JsVTVlcEIyR0tkSlo0ZnhCczZxWlJneFJYeGhDZlRiVVFueUM0cWExQk9yR2JsTFNoRkQ2YXVkNHVLaHZyZkpvTlRpUHNZblhRZDNzdVJNZUFkRVQxelFaVjVnWnNnVzd2dUVB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDXQyamteGkNj8vhgf30AGfE3U0vXgErfxdu3QhssyC5W84wRzM_-1rVIrgO7NJDifXmh7EeaWOAZvWBEu4dLy05jMtOO7L",
-        "source": "Google News",
-        "published_at": "2026-12-11T03:50:00Z"
-      },
-      {
-        "title": "'I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'starstruck' to beating the Premier League's best",
-        "url": "https://www.dailymail.com/sport/football/article-16359231/Yehor-Yarmoliuk-Brentford-Ukraine-bombs.html",
-        "source": "Dailymail.com",
-        "published_at": "2026-12-11T02:00:46Z"
-      }
-    ],
-    "israel-gaza-war": [
-      {
-        "title": "IDF : Hamas deliberately stages flooding in Gaza – The American Israelite Newspaper",
-        "url": "https://americanisraelite.com/idf-hamas-deliberately-stages-flooding-in-gaza/",
-        "source": "americanisraelite.com",
+        "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+        "url": "https://www.durangoherald.com/articles/associated-press/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+        "source": "durangoherald.com",
         "provider": "GDELT",
-        "published_at": "2026-12-10T15:00:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Israel has turned aid into a system of control in Gaza , says new report",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-has-turned-aid-system-control-gaza-says-new-report",
-        "source": "middleeasteye.net",
-        "provider": "GDELT",
-        "published_at": "2026-12-10T15:00:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Senator - elect Scott Colom sparks debate over reluctance to call Israel strikes in Gaza a genocide",
-        "url": "https://thegrio.com/2026/12/09/scott-colom-gaza-genocide-remarks/",
-        "source": "thegrio.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T23:45:00Z",
+        "published_at": "2026-12-13T03:00:00Z",
         "language": "English",
         "source_country": "United States"
       },
       {
-        "title": "Inside NAZA : Israeli Officials Reveal Guilt Over AI - Driven Gaza Warfare",
-        "url": "https://openthemagazine.com/columns/where-israeli-military-intel-officials-are-shown-talking-of-guilt-shame",
-        "source": "openthemagazine.com",
+        "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+        "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+        "source": "israelherald.com",
         "provider": "GDELT",
-        "published_at": "2026-12-09T06:30:00Z",
+        "published_at": "2026-12-12T08:30:00Z",
         "language": "English",
-        "source_country": "India"
+        "source_country": "Israel"
+      },
+      {
+        "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-12T04:05:40Z"
+      },
+      {
+        "title": "Moscow and Kyiv consider ceasefire during festive holiday period",
+        "url": "https://english.khabarhub.com/2026/12/578992/",
+        "source": "Khabarhub.com",
+        "published_at": "2026-12-12T02:31:58Z"
+      },
+      {
+        "title": "Putin, Zelenskyy signal support for Trump's Christmas and New Year ceasefire proposal",
+        "url": "https://timesofindia.indiatimes.com/world/europe/putin-zelenskyy-signal-support-for-trumps-christmas-and-new-year-ceasefire-proposal/articleshow/136670887.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-12T02:22:11Z"
+      },
+      {
+        "title": "Russian Offensive Campaign Assessment, December 11, 2026 - Institute for the Study of War",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1Fxdm15WGRvbzlQTkYwT28yR2lvZVJ4RkwyX0c2b29hSHNxU0FOVWFTVTN5ZXc1WHp3MWRFQkxZV19naXJCNHhCM2Nqa182XzBnTWp1U0M3ZFQzY1JIcTJhalhjdkQ0dWs1SHl1UlFaZ3pEVG9jcHE1YW8zNzh2OG5qMW9SMkFwV0tvRW9BQWdOelNuZnZYRlFVdzkxalgzcV9pSGo0dzZySk5r?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAyDf0GOiI_A22iFopisWjOdXISy7elXtx2PrOil7LvoB3gd89Ox8dDsFivl2w0l_wDGBhWMZa3TeCYDJKqDhmDD8jFP6Uk",
+        "source": "Google News",
+        "published_at": "2026-12-12T02:09:13Z"
+      },
+      {
+        "title": "EU quotas hit Ukrainian steel harder than Russian strikes – CEO",
+        "url": "https://rt-english.com/business/650042-eu-quotas-ukrainian-steel-metinvest/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-12T01:51:31Z"
+      },
+      {
+        "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+        "url": "https://m.economictimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-12T01:44:08Z"
+      }
+    ],
+    "israel-gaza-war": [
+      {
+        "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power - Al Jazeera",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jANmhDP28oJGLqYxwMN5HyOhf7AeKjSWvpaxGQJaa5OAW1LFL13VU9NjTs8EMSSQJO6rCjxb9N3pfAV1301RH4qSp4kgMZi",
+        "source": "Google News",
+        "published_at": "2026-12-11T22:14:27Z"
+      },
+      {
+        "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9y0oSUwJ1lvsb65e15yNJti1u_TzRARcwiy5l7djLykKzEO74BH7ImTvKkwuso9vRzekV1znDzo23S1O5BjwGkEZYyEaD7_",
+        "source": "Google News",
+        "published_at": "2026-12-11T22:09:11Z"
+      },
+      {
+        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM - The Guardian",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDhIb0g2SjFrY1hSbUxvYVVKMW5mSl9aMXNKLTVLTmRHVGlSSlN0X1Nkc3JzbzRmUXpoak1hMjFFM2lfa0RPQjVZUkhfY0YzWWRrNHpkSjN4X3drQ1UwTHVLOUNhbmtWZEJRVVFQTWNYbll6VFlOcXEzRmJQUWZHT2ZaTksyQVk2bTRFcjh3QkhjTHFRV2VhdzNfRUZnNHcwS1RPMWExeWVSZw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBRvS26hxOBkJzklFgq-MCMuy-FVZZv7KCAcwQVJbmoVp2WWyHYmhRHUK83wjWgMSv6_JHwb_Gi1VACxs7Ver5hCfqntGLw",
+        "source": "Google News",
+        "published_at": "2026-12-11T21:41:00Z"
+      },
+      {
+        "title": "‘I loved the beepers’: Fetterman affirms it’s ‘great’ to kill Hamas leadership, Hezbollah",
+        "url": "https://www.wnd.com/2026/12/i-loved-beepers-fetterman-affirms-its-great-kill/",
+        "source": "Wnd.com",
+        "published_at": "2026-12-11T20:15:22Z"
+      },
+      {
+        "title": "Israeli strikes kill 10 in Gaza, emergency workers say",
+        "url": "https://www.rte.ie/news/middle-east/2026/1211/1602651-israeli-strikes-kill-10-in-gaza-emergency-workers-say/",
+        "source": "RTE",
+        "published_at": "2026-12-11T19:47:25Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Sudan’s War Strains Chad as Armed Groups Step Up Attacks in Lake Chad Basin, Security Council Hears",
+        "url": "https://press.un.org/en/2026/sc16537.doc.htm",
+        "source": "UN News",
+        "published_at": "2026-12-11T22:54:45Z"
+      },
+      {
+        "title": "Sections of huge medieval church are unearthed in Sudan",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-11T11:11:03Z"
+      },
+      {
+        "title": "Defense bill includes Sudan penalties",
+        "url": "https://biztoc.com/x/342645d9ebecc5dc",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-11T10:10:10Z"
+      },
       {
         "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
         "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur",
@@ -79,15 +121,33 @@
         "url": "https://abcnews.com/Health/wireStory/87-million-south-sudan-face-hunger-famine-risk-138818226",
         "source": "Abcnews.com",
         "published_at": "2026-12-10T16:11:37Z"
-      },
-      {
-        "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-        "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-10T02:00:56Z"
       }
     ],
     "myanmar-civil-war": [
+      {
+        "title": "1,500 migrants sent back by Malaysia arrive in Myanmar: Navy officer",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626",
+        "source": "CNA",
+        "published_at": "2026-12-12T01:54:22Z"
+      },
+      {
+        "title": "A Historic Verdict, An Unchanged Myanmar",
+        "url": "https://www.fairobserver.com/region/central_south_asia/a-historic-verdict-an-unchanged-myanmar/",
+        "source": "Fair Observer",
+        "published_at": "2026-12-11T13:44:01Z"
+      },
+      {
+        "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Beyond State Responsibility – What the ICJ Myanmar Judgment Means for Business and Human Rights",
+        "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-state-responsibility-what-the-icj-myanmar-judgment-means-for-business-and-human-rights/",
+        "source": "Opiniojuris.org",
+        "published_at": "2026-12-11T13:00:00Z"
+      },
+      {
+        "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Who is Myanmar? The Gambia v. Myanmar and the Judgment all States Must Implement",
+        "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-who-is-myanmar-the-gambia-v-myanmar-and-the-judgment-all-states-must-implement/",
+        "source": "Opiniojuris.org",
+        "published_at": "2026-12-11T11:00:00Z"
+      },
       {
         "title": "Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN",
         "url": "https://abcnews.com/International/wireStory/myanmar-opium-poppy-cultivation-hits-21-year-high-138827174",
@@ -111,149 +171,74 @@
         "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444",
         "source": "DW (English)",
         "published_at": "2026-12-09T14:31:00Z"
-      },
-      {
-        "title": "Anti-junta People’s Defence Force kills 6 Meitei PLA cadres near Myanmar border",
-        "url": "https://timesofindia.indiatimes.com/city/guwahati/anti-junta-peoples-defence-force-kills-6-meitei-pla-cadres-near-myanmar-border/articleshow/136571862.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-09T00:01:08Z"
-      },
-      {
-        "title": "Malaysia deports 1 , 450 Myanmar nationals , including children , despite safety fears",
-        "url": "http://www.goskagit.com/news/world/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears/article_b1a6288a-d904-57f2-b40a-cc400f4c64b8.html",
-        "source": "goskagit.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "yemen-civil-war": [
       {
-        "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-        "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-11T05:04:56Z"
-      },
-      {
-        "title": "Saudi Crown Prince To Skip G20 Summit Amid Houthi Conflict - NDTV",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXpiLTgzNElKa3RlYXRndnlWUE1oUW93S1o4Q1NzamlHeGY3NGdVREdTcGlSdWpkUElwSjB1THhlaXpmYW9BMzRsUzR3bDA2UHRUWFBJVTY2UWRsLThaSFdUd2Jvc1hyN3Y3OWlYbW9UZFJ1YkROY0xvOWswZEpDZmZ1dnlXY25Gb1d0OUVscjdQSnpuYWRkRlF5LTJNd3hsM2pJVG04X3dURGFHODc5cXNPQWFTOGN5UXZv0gHDAUFVX3lxTFBSVmlrTkFISFVNZXpkN2EzaUpFQlZIUXdsSEwtczktSlZCUUZGLWFsZkEzZWF0ZjB6Zzh5RDVQbVExS3dqWEVpTGcwWU9DM3JQSkZ6dXpKZlg2X3gxeThucjJ5ZGpVb21WNG5zUTZGZk5oUHhoN3RoUE03YzlrUmc2RDZfd0JySVIya0d0c3VybGJxZUtGWUdibWpFYmlVR2N3eFNFUWJ6dWpHR3ZpaXE3Zl80azhoRE10Ml96aWdXektfcw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAjFoi5bTfQ4cV0eRDz8ss9D0EJpxYAy1ZZDpuAvhiGi491zH1xtEz3QYuOQe0kKyl7Qry3GR5WHXKzZcwciFNorFWbPr84",
-        "source": "Google News",
-        "published_at": "2026-12-11T04:07:17Z"
-      },
-      {
         "title": "Saudi-led coalition intercepts 2 Houthi drones",
-        "url": "https://biztoc.com/x/848eafda11c680f8",
+        "url": "https://biztoc.com/x/c46e994eee9339f9",
         "source": "Biztoc.com",
-        "published_at": "2026-12-11T03:51:22Z"
+        "published_at": "2026-12-12T04:12:27Z"
       },
       {
-        "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
-        "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
-        "source": "Fox News",
-        "published_at": "2026-12-11T03:23:06Z"
+        "title": "How Saudi Arabia's Houthi threat is creating an ammo crisis for Ukraine",
+        "url": "https://timesofindia.indiatimes.com/defence/international/how-saudi-arabias-houthi-threat-is-creating-an-ammo-crisis-for-ukraine/articleshow/136671668.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-12T03:43:35Z"
       },
       {
-        "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
-        "url": "https://m.economictimes.com/news/defence/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-on-kingdom-escalate/articleshow/136640827.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-11T02:33:10Z"
+        "title": "Saudi-led coalition intercepts 2 Houthi missiles fired at Riyadh",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/saudi-led-coalition-intercepts-2-houthi-missiles-fired-at-riyadh",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-12T00:39:27Z"
       },
       {
-        "title": "Saudi crown prince will skip G20 summit as Houthi attacks on kingdom escalate",
-        "url": "https://abcnews.com/US/wireStory/saudi-crown-prince-skip-g20-summit-florida-houthi-138832083",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-10T23:47:09Z"
+        "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jACuOH2SF0UqZVrNNDi24C9RCxaHpWpy3mcQjgLnIaBC6edBPSoDhhqGxQD8QAOWxsK-wj6huGnC50ILOec5w6uQjvPenmt",
+        "source": "Google News",
+        "published_at": "2026-12-11T21:35:59Z"
       },
       {
-        "title": "Women in Yemen face growing hardship as war rages on",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-10T20:12:28Z"
+        "title": "Saudi Crown Prince Withdraws from Miami G20 Summit amid Houthi Terror Attacks",
+        "url": "https://www.breitbart.com/national-security/2026/12/11/saudi-crown-prince-withdraws-from-miami-g20-summit-amid-houthi-terror-attacks/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-11T20:17:58Z"
+      },
+      {
+        "title": "MBS to Skip G20 as Houthi Threat Escalates",
+        "url": "https://www.rigzone.com/news/wire/mbs_to_skip_g20_as_houthi_threat_escalates-11-dec-2026-185297-article/",
+        "source": "Rigzone",
+        "published_at": "2026-12-11T20:00:00Z"
+      },
+      {
+        "title": "Saudi Crown Prince MBS to Skip G20 Over Houthi Threat",
+        "url": "https://biztoc.com/x/5ee26f411e5157af",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-11T19:26:10Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-        "url": "https://biztoc.com/x/be34a0b79af99944",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-11T04:52:14Z"
-      },
-      {
-        "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
-        "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
-        "source": "CNBC",
-        "published_at": "2026-12-11T04:49:14Z"
-      },
-      {
-        "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure",
-        "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
-        "source": "BusinessLine",
-        "published_at": "2026-12-11T04:28:18Z"
-      },
-      {
-        "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC_75Myj8CrQBEr53LekBZQEMrkGvItDGrLKp-UlCP2nqvUuIOqktAIWTKObFAgZM6utl2muH1U9KGIBtm9sEj2wiEsLfsr",
-        "source": "Google News",
-        "published_at": "2026-12-11T04:22:00Z"
-      },
-      {
-        "title": "Israel's new PM Gadi Eisenkot: What his government means for West Asia",
-        "url": "https://www.business-standard.com/world-news/gadi-eisenkot-israel-new-prime-minister-benjamin-netanyahu-loses-power-126121100187_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-11T04:16:11Z"
-      },
-      {
-        "title": "Europe seeks ‘reset’ with Israel after Netanyahu’s ouster",
-        "url": "https://rt-english.com/news/649998-eu-seeks-reset-israel/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-11T03:47:53Z"
+        "title": "Oil: Brent crude falls below $85 as prices post weekly losses of more than 6% amid Iran developments",
+        "url": "https://en.protothema.gr/2026/12/12/oil-brent-crude-falls-below-85-as-prices-post-weekly-losses-of-more-than-6-amid-iran-developments/",
+        "source": "Protothema.gr",
+        "published_at": "2026-12-12T00:17:22Z"
       }
     ],
     "libya-fragmentation": [],
     "syria-transition-crisis": [
       {
-        "title": "Gunfire Kills 15-Year-Old at Arab Tribal Celebration in Syria’s Kurdish Region, Alawite Family Gunned Down in Separate Attack",
-        "url": "https://www.thegatewaypundit.com/2026/12/gunfire-kills-15-year-old-arab-tribal-celebration/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-10T23:20:34Z"
+        "title": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prosperous and peaceful future for all Syrians: UK statement at the UN Security Council",
+        "url": "https://www.gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-",
+        "source": "Www.gov.uk",
+        "published_at": "2026-12-11T22:00:22Z"
       },
       {
-        "title": "Arab News | Israeli forces pull back from Syrian Daraa position after overnight shelling and gunfire",
-        "url": "https://www.arabnews.com/middle-east/israeli-forces-pull-back-from-syrian-daraa-position-after-overnight-shelling-and-gunfire-3015979",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-10T15:00:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
-      },
-      {
-        "title": "IDF raises alert level along Syrian border , reinforces troops over security concerns",
-        "url": "https://www.ynetnews.com/article/skokr8peme",
-        "source": "ynetnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T23:45:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Syrians celebrate the anniversary of the fall of a dictator",
-        "url": "https://www.wuft.org/2026-12-09/syrians-celebrate-the-anniversary-of-the-fall-of-a-dictator",
-        "source": "wuft.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T15:15:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "4 Million Syrians Return Home With Security Improving , UN Says",
-        "url": "https://www.rttnews.com/story.aspx?Id=3721755",
-        "source": "rttnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-09T15:15:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Two years after Assad’s fall, Syria’s minorities seek guarantees of their rights",
+        "url": "https://www.voanews.com/a/two-years-after-assad-s-fall-syria-s-minorities-seek-guarantees-of-their-rights/8233606.html",
+        "source": "VOA News",
+        "published_at": "2026-12-11T17:09:45Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -262,15 +247,6 @@
         "url": "https://www.hrw.org/news/2026/12/10/eus-engagement-with-sahel-juntas-should-prioritize-human-rights",
         "source": "Human Rights Watch",
         "published_at": "2026-12-10T05:00:01Z"
-      },
-      {
-        "title": "2027 Elections : NDI Warns of Credibility Crisis in Nigeria",
-        "url": "https://www.opinionnigeria.com/2027-elections-international-observers-raise-alarm-over-nigerias-credibility-crisis/",
-        "source": "opinionnigeria.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-05T21:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
       },
       {
         "title": "Russian-backed Malian forces eliminate 35 terrorists",
@@ -293,15 +269,6 @@
         "published_at": "2026-12-11T05:00:00Z"
       },
       {
-        "title": "Kabila rebels ask Burundi to stay out of DR Congo conflict",
-        "url": "https://www.myjoyonline.com/kabilas-rebels-ask-burundi-to-stay-out-of-dr-congo-conflict/",
-        "source": "myjoyonline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-10T15:00:00Z",
-        "language": "English",
-        "source_country": "Ghana"
-      },
-      {
         "title": "'No more dresses from Dubai', Goma finds glamour amid DR Congo war",
         "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
         "source": "BBC News",
@@ -318,21 +285,6 @@
         "url": "https://www.gov.uk/government/speeches/the-people-of-eastern-drc-need-to-see-the-benefits-of-diplomacy-reflected-in-their-daily-lives-uk-statement-at-the-un-security-council",
         "source": "Www.gov.uk",
         "published_at": "2026-12-09T18:42:56Z"
-      },
-      {
-        "title": "World Health Organization: Guerrillas in Congo Are Killing Ebola Workers",
-        "url": "https://www.breitbart.com/health/2026/12/08/world-health-organization-guerrillas-in-congo-are-killing-ebola-workers/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-08T19:15:16Z"
-      },
-      {
-        "title": "DRC Warplanes Strike Rebel - Held Kamanyola Near Rwanda Border as Battle for Uvira Intensifies",
-        "url": "https://chimpreports.com/drc-warplanes-strike-rebel-held-kamanyola-near-rwanda-border-as-battle-for-uvira-intensifies/",
-        "source": "chimpreports.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-06T04:15:00Z",
-        "language": "English",
-        "source_country": "Uganda"
       }
     ],
     "somalia-al-shabaab-insurgency": [
@@ -363,6 +315,12 @@
     ],
     "haiti-gang-crisis": [
       {
+        "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+        "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-11T08:27:52Z"
+      },
+      {
         "title": "Haiti gang violence drives families from their homes in Carrefour",
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour",
         "source": "Al Jazeera English",
@@ -373,21 +331,15 @@
         "url": "https://www.cbc.ca/news/world/haiti-carrefour-civilians-flee-carrefour-9.7454786",
         "source": "CBC News",
         "published_at": "2026-12-09T21:52:04Z"
-      },
-      {
-        "title": "Hundreds flee critical crossroads as forces intensify attack on gangs",
-        "url": "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-09T19:14:28Z"
-      },
-      {
-        "title": "The manager of famed Haiti hotel that gangs destroyed ponders its future",
-        "url": "https://abcnews.com/International/wireStory/manager-famed-haiti-hotel-gangs-destroyed-ponders-future-138764341",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-08T20:45:11Z"
       }
     ],
     "mexico-cartel-conflict": [
+      {
+        "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
+        "url": "https://abcnews.com/Politics/wireStory/democrats-seek-hearings-after-agents-dea-fentanyl-shipments-138862181",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-11T22:58:58Z"
+      },
       {
         "title": "USAID Helped The Cartels Move Millions Of Illegals To The U.S. Border. I Saw It In Action",
         "url": "https://thefederalist.com/2026/12/10/usaid-helped-the-cartels-move-millions-of-illegals-to-the-u-s-border-i-saw-it-in-action/",
@@ -404,10 +356,10 @@
     "venezuela-guyana-essequibo-dispute": [],
     "colombia-armed-groups-transition": [
       {
-        "title": "Colombia races to counter a surge in drone bomb attacks by armed groups",
-        "url": "https://abcnews.com/International/wireStory/colombia-races-counter-surge-drone-bomb-attacks-armed-138716684",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-07T10:11:09Z"
+        "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+        "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-11T09:57:12Z"
       }
     ],
     "armenia-azerbaijan-peace-process": [
@@ -418,96 +370,79 @@
         "published_at": "2026-12-10T14:34:29Z"
       },
       {
+        "title": "Iran Warns of Border Action Despite Yerevan Assurances - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/iran-warns-of-border-action-despite-yerevans-assurances/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
+        "title": "Aliyev Again Demands Mass Influx of Azeris to Armenia - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/aliyev-again-demands-mass-influx-of-azeris-to-armenia/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
         "title": "Pashinyan says Armenia in talks with Azerbaijan, Türkiye on energy routes",
         "url": "https://www.hurriyetdailynews.com/pashinyan-says-armenia-in-talks-with-azerbaijan-turkiye-on-energy-routes-230318",
         "source": "Hurriyet Daily News",
         "published_at": "2026-12-08T11:58:08Z"
-      }
-    ],
-    "taiwan-strait-tension": [
-      {
-        "title": "One Mystery Taiwan Buyer May Have Landed Nvidia In Hot Water With Feds",
-        "url": "https://dailycaller.com/2026/12/10/nvidia-taiwan-buyer-export-controls-china-sec-filing/",
-        "source": "The Daily Caller",
-        "published_at": "2026-12-10T22:01:55Z"
       },
       {
-        "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
-        "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material",
-        "source": "Tom's Hardware UK",
-        "published_at": "2026-12-10T16:19:17Z"
+        "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+        "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+        "source": "jpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-06T16:00:00Z",
+        "language": "English",
+        "source_country": "Israel"
       }
     ],
+    "taiwan-strait-tension": [],
     "korean-armistice-standoff": [
       {
-        "title": "North Korea slams US-South Korea nuclear talks",
-        "url": "https://biztoc.com/x/b33f63c7051fed77",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-11T03:36:18Z"
-      },
-      {
-        "title": "Looks Like a Double Whammy of Missiles Out of North Korea",
-        "url": "https://www.newser.com/story/401450/looks-like-a-double-whammy-of-missiles-out-of-north-korea.html",
-        "source": "Newser",
-        "published_at": "2026-12-10T17:17:00Z"
-      },
-      {
-        "title": "North Korea Fires Ballistic Missiles Into Sea for Second Straight Day",
-        "url": "https://www.military.com/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-        "source": "Military.com",
-        "published_at": "2026-12-10T14:25:20Z"
-      },
-      {
-        "title": "North Korea performs ballistic missile tests for second consecutive day",
-        "url": "https://nypost.com/2026/12/10/world-news/north-korea-performs-ballistic-missile-tests-for-second-consecutive-day/",
-        "source": "New York Post",
-        "published_at": "2026-12-10T11:07:36Z"
-      },
-      {
-        "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions",
-        "url": "https://time.com/article/2026/12/10/north-korea-kim-jong-un-military-navy-warship-construction-app-donation/",
-        "source": "Time",
-        "published_at": "2026-12-10T11:00:00Z"
-      },
-      {
-        "title": "North Korea spends second day launching ballistic missiles",
-        "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-10T09:20:20Z"
-      },
-      {
-        "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
-        "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-10T09:11:33Z"
-      },
-      {
-        "title": "North Korea launches fresh ballistic missile as Japan sounds alarm over second straight day of tests",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-launches-fresh-ballistic-missile-as-japan-sounds-alarm-over-second-straight-day-of-tests/articleshow/136616263.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-10T08:46:30Z"
-      }
-    ],
-    "india-pakistan-kashmir-conflict": [
-      {
-        "title": "Pakistani Senator brutally exposes military - terror nexus in Parliament : Did we not use Mujahideen in Kashmir ?",
-        "url": "https://www.moneycontrol.com/world/pakistani-senator-brutally-exposes-military-terror-nexus-in-parliament-did-we-not-use-mujahids-in-kashmir-article-14099494.html",
-        "source": "moneycontrol.com",
+        "title": "North Korea fires suspected ballistic missile : Japan",
+        "url": "http://www.chinanationalnews.com/news/279495155/north-korea-fires-suspected-ballistic-missile-japan",
+        "source": "chinanationalnews.com",
         "provider": "GDELT",
-        "published_at": "2026-12-09T06:30:00Z",
+        "published_at": "2026-12-10T15:00:00Z",
         "language": "English",
-        "source_country": "India"
-      }
-    ],
-    "ethiopia-northern-conflict": [],
-    "nigeria-internal-security-crisis": [
+        "source_country": "China"
+      },
       {
-        "title": "Immigration confirms 2025 border system cyberattack, says security strengthened",
-        "url": "https://punchng.com/immigration-confirms-2025-border-system-cyberattack-says-security-strengthened/",
-        "source": "The Punch",
-        "published_at": "2026-12-10T23:22:21Z"
+        "title": "North Korea fires multiple short - range missiles toward Sea of Japan",
+        "url": "https://www.azernews.az/region/268988.html",
+        "source": "azernews.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Kim Jong - un humiliated as desperate North Korea crowdfunds for new warships",
+        "url": "https://www.aol.co.uk/articles/kim-jong-un-humiliated-desperate-110100000.html",
+        "source": "aol.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-12-07T11:45:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
       }
     ],
+    "india-pakistan-kashmir-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+        "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-11T17:20:13Z"
+      }
+    ],
+    "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [
       {
         "title": "Terrorist Attack on Mine Ignites Conflict Between Taliban and Pakistan",
@@ -524,19 +459,16 @@
     ],
     "ecuador-organized-crime-crisis": [
       {
+        "title": "Latin America’s Prison Fever Is a Security Risk",
+        "url": "https://foreignpolicy.com/2026/12/11/latin-america-prisons-crime-ecuador-el-salvador-cecot/",
+        "source": "Foreign Policy",
+        "published_at": "2026-12-11T17:50:40Z"
+      },
+      {
         "title": "VIDEO -- Officials: Ten Crocodiles Discovered at Ecuadorean Gang's Alleged 'Torture Center' Were Used to 'Dispose of Their Victims' Remains'",
         "url": "https://www.breitbart.com/latin-america/2026/12/10/video-officials-ten-crocodiles-discovered-at-ecuadorean-gangs-alleged-torture-center-were-used-to-dispose-of-their-victims-remains/",
         "source": "Breitbart News",
         "published_at": "2026-12-10T15:59:53Z"
-      },
-      {
-        "title": "Ecuador troops find crocodiles at drug gang torture centre",
-        "url": "https://www.euronews.com/2026/12/10/ecuador-troops-find-crocodiles-at-drug-gang-torture-centre",
-        "source": "euronews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-10T15:00:00Z",
-        "language": "English",
-        "source_country": "United States"
       },
       {
         "title": "Crocodiles used to disappear gang victims found in \"torture center\"",
@@ -561,15 +493,6 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/ecuador-recovers-crocodiles-used-to-disappear-gang-s-victims",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-10T03:29:42Z"
-      },
-      {
-        "title": "Security Policies Cannot Be Successful Without Indigenous Peoples | Opinion",
-        "url": "https://www.newsweek.com/security-policies-cannot-be-successful-without-indigenous-peoples-opinion-12794501",
-        "source": "newsweek.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-07T11:45:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ]
   }
