@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:53:46.817Z",
+  "generated_at": "2026-12-15T01:59:09.718Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -275,6 +275,15 @@
         "published_at": "2026-12-11T05:00:00Z"
       },
       {
+        "title": "Kabila rebels ask Burundi to stay out of DR Congo conflict",
+        "url": "https://www.myjoyonline.com/kabilas-rebels-ask-burundi-to-stay-out-of-dr-congo-conflict/",
+        "source": "myjoyonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
         "title": "'No more dresses from Dubai', Goma finds glamour amid DR Congo war",
         "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
         "source": "BBC News",
@@ -424,6 +433,33 @@
         "url": "https://biztoc.com/x/55c86f45ee940534",
         "source": "Biztoc.com",
         "published_at": "2026-12-13T01:36:19Z"
+      },
+      {
+        "title": "Taiwan Mainland Affairs Council opposes foreign agent registration plan , warns it could legitimise Chinese agents",
+        "url": "http://www.chinanationalnews.com/news/279495144/taiwan-mainland-affairs-council-opposes-foreign-agent-registration-plan-warns-it-could-legitimise-chinese-agents",
+        "source": "chinanationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
+        "title": "Tibetan , Uyghur and Taiwanese communities hold human rights march in Tokyo , slam China ethnic unity law and demand global action",
+        "url": "http://www.chinanationalnews.com/news/279495064/tibetan-uyghur-and-taiwanese-communities-hold-human-rights-march-in-tokyo-slam-china-ethnic-unity-law-and-demand-global-action",
+        "source": "chinanationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
+        "title": "TSMC to keep core operations in Taiwan despite expanding manufacturing footprint in US",
+        "url": "http://www.chinanationalnews.com/news/279495167/tsmc-to-keep-core-operations-in-taiwan-despite-expanding-manufacturing-footprint-in-us",
+        "source": "chinanationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
