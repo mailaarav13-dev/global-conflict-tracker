@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:02:49.617Z",
+  "generated_at": "2026-12-16T17:24:36.119Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -229,6 +229,15 @@
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
+        "title": "Israel new government launches inquiry into Oct . 7 security failures",
+        "url": "https://www.wsbradio.com/news/world/israels-new/VLETWOWOJM2ODMEDY3VPT6VTXY/",
+        "source": "wsbradio.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T04:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Appeasers are winning the Iran argument in Washington",
         "url": "https://www.israelnationalnews.com/news/438667",
         "source": "Israelnationalnews.com",
@@ -245,6 +254,33 @@
         "url": "https://wwd.com/sourcing-journal/logistics/hapag-lloyd-zim-acquisition-iran-israel-strait-of-hormuz-ban-ocean-carriers-1239497426/",
         "source": "WWD",
         "published_at": "2026-12-14T19:29:15Z"
+      },
+      {
+        "title": "Iran will never yield to US economic pressure , sanctions or blockade : Araghchi",
+        "url": "https://news.webindia123.com/news/Articles/World/20261214/4532340.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
+        "url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+        "source": "wtop.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+        "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+        "source": "whec.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T16:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "libya-fragmentation": [
@@ -513,10 +549,28 @@
     "india-pakistan-kashmir-conflict": [],
     "ethiopia-northern-conflict": [
       {
+        "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
+        "url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+        "source": "wtop.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
         "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray",
         "source": "Al Jazeera English",
         "published_at": "2026-12-11T17:20:13Z"
+      },
+      {
+        "title": "Leaders call for practical action to address Kenya - Ethiopia border conflict",
+        "url": "https://www.standardmedia.co.ke/nairobi/article/2001563966/leaders-call-for-practical-action-to-address-kenya-ethiopia-border-conflict",
+        "source": "standardmedia.co.ke",
+        "provider": "GDELT",
+        "published_at": "2026-12-10T15:00:00Z",
+        "language": "English",
+        "source_country": "Kenya"
       }
     ],
     "nigeria-internal-security-crisis": [
