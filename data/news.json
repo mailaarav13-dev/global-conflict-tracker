@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:59:09.718Z",
+  "generated_at": "2026-12-16T02:30:05.719Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -425,6 +425,24 @@
         "url": "https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html",
         "source": "Radio Free Europe/ Radio Liberty",
         "published_at": "2026-12-10T14:34:29Z"
+      },
+      {
+        "title": "Iran Warns of Border Action Despite Yerevan Assurances - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/iran-warns-of-border-action-despite-yerevans-assurances/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
+        "title": "Aliyev Again Demands Mass Influx of Azeris to Armenia - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/08/aliyev-again-demands-mass-influx-of-azeris-to-armenia/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T06:30:00Z",
+        "language": "English",
+        "source_country": "Armenia"
       }
     ],
     "taiwan-strait-tension": [
@@ -485,7 +503,43 @@
         "published_at": "2026-12-11T17:20:13Z"
       }
     ],
-    "nigeria-internal-security-crisis": [],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "Rivers Police Say No Evidence of Attack on Atiku , Explain Roadblocks During ADC Rally",
+        "url": "https://www.africanexaminer.com/rivers-police-say-no-evidence-of-attack-on-atiku-explain-roadblocks-during-adc-rally/",
+        "source": "africanexaminer.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T04:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "2027 : Tinubu warns military against partisan politics , orders crackdown on terrorists , bandits",
+        "url": "https://thesun.ng/2027-tinubu-warns-military-against-partisan-politics-orders-crackdown-on-terrorists-bandits/",
+        "source": "thesun.ng",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Check Point Research finds Africa Most Attacked Region in November 2026 as AI - Driven Extortion ...",
+        "url": "http://www.businessghana.com/site/news/technology/361192/Check-Point-Research-finds-Africa-Most-Attacked-Region-in-November-2026-as-AI-Driven-Extortion-...",
+        "source": "businessghana.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T23:45:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
+        "title": "Gunmen in Nigeria kidnap 25 students , kill teacher",
+        "url": "https://www.canberratimes.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher/",
+        "source": "canberratimes.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-09T23:45:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      }
+    ],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
       {
