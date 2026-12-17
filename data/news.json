@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:57:02.104Z",
+  "generated_at": "2026-12-17T13:17:50.263Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -74,6 +74,33 @@
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+        "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
+        "source": "khqa.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+        "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+        "source": "kdhnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T07:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Could regional rivalries widen Sudan’s war?",
         "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
@@ -400,10 +427,28 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+        "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+        "source": "naturalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
         "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
         "source": "CNA",
         "published_at": "2026-12-16T03:00:24Z"
+      },
+      {
+        "title": "Lukashenko explains his choice of ex - military official as Belaru Ambassador to North Korea",
+        "url": "https://www.sb.by/en/lukashenko-explains-his-choice-of-ex-military-official-as-belarus-ambassador-to-north-korea.html",
+        "source": "sb.by",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T15:30:00Z",
+        "language": "English",
+        "source_country": "Belarus"
       },
       {
         "title": "North Korea says will bolster nuclear posture due to threats",
@@ -430,22 +475,13 @@
         "published_at": "2026-12-15T08:37:40Z"
       },
       {
-        "title": "North Korea to revise nuclear buildup plans, names Japan as target - Reuters",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xLwpYaZvlK4QeR3YXR9NDMstzQ0HwzHsTVGZU3RWeNNMp4EncrkkXIjNXJLfXLOxNuFw5p0yjBvmlxJO4A1pF5r2qWEoDH",
-        "source": "Google News",
-        "published_at": "2026-12-15T04:06:40Z"
-      },
-      {
-        "title": "North Korea says US, South Korea, Japan threats prompt nuclear posture reset",
-        "url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-us-seoul-threat-nuclear-posture-reset-6716361",
-        "source": "CNA",
-        "published_at": "2026-12-15T01:46:29Z"
-      },
-      {
-        "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-        "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-15T01:00:39Z"
+        "title": "North Korea to strengthen nuclear program plans",
+        "url": "https://www.dailyliberal.com.au/story/9409534/north-korea-to-strengthen-nuclear-program-plans/",
+        "source": "dailyliberal.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T04:30:00Z",
+        "language": "English",
+        "source_country": "Australia"
       }
     ],
     "india-pakistan-kashmir-conflict": [
