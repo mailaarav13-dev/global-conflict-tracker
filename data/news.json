@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:02:08.139Z",
+  "generated_at": "2026-12-17T22:15:40.078Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -87,6 +87,24 @@
     ],
     "sudan-civil-war": [
       {
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+        "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
+        "source": "khqa.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "DHS to end temporary protected status for Sudan after 29 years",
         "url": "https://www.foxnews.com/politics/dhs-end-temporary-protected-status-sudan-29-years",
         "source": "Fox News",
@@ -97,6 +115,15 @@
         "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
         "source": "War on the Rocks",
         "published_at": "2026-12-16T08:30:46Z"
+      },
+      {
+        "title": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+        "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+        "source": "kdhnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T07:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
@@ -115,12 +142,6 @@
         "url": "https://www.thegatewaypundit.com/2026/12/christian-women-forced-sexual-slavery-sudans-rsf-militia/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-15T22:40:02Z"
-      },
-      {
-        "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-        "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-15T21:24:55Z"
       }
     ],
     "myanmar-civil-war": [
@@ -204,6 +225,42 @@
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
+      {
+        "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+        "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+        "source": "nbcbayarea.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Much work remains in Israel - The Mining Journal",
+        "url": "https://www.miningjournal.net/opinion/letters-to-the-editor/2026/12/much-work-remains-in-israel/",
+        "source": "miningjournal.net",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
+        "url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+        "source": "kvia.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Pope voices Gaza , W Bank concerns to Israel president",
+        "url": "https://www.illawarramercury.com.au/story/9410807/pope-voices-gaza-w-bank-concerns-to-israel-president/",
+        "source": "illawarramercury.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      },
       {
         "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
         "url": "https://biztoc.com/x/de88d674309eb06e",
@@ -338,6 +395,15 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+        "url": "https://allafrica.com/stories/202612160099.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
         "url": "https://rt-english.com/african-legacy/650188-somalia-terrorist-finance-chief-killed/",
         "source": "Rt-english.com",
@@ -408,10 +474,28 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "Cartel violence targets another Mexican social media star",
+        "url": "http://www.texasguardian.com/news/279505625/cartel-violence-targets-another-mexican-social-media-star",
+        "source": "texasguardian.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "How Mexico’s 20-Year-Old War on Drugs Has Made Cartels Stronger",
         "url": "https://www.military.com/how-mexicos-20-year-old-war-on-drugs-has-made-cartels-stronger",
         "source": "Military.com",
         "published_at": "2026-12-14T19:50:15Z"
+      },
+      {
+        "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
+        "url": "https://www.citizensvoice.com/2026/12/11/dea-unseized-fentanyl-democrats/",
+        "source": "citizensvoice.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-12T01:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -425,6 +509,15 @@
     "colombia-armed-groups-transition": [],
     "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
+      {
+        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
       {
         "title": "Lawmakers Call for Gwangju Biennale CEO to Resign Over Taiwan Pavilion Row",
         "url": "https://www.artnews.com/art-news/news/gwangju-biennale-2026-china-taiwain-ceo-resignation-1234810884/",
@@ -442,6 +535,15 @@
         "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
         "source": "NBC News",
         "published_at": "2026-12-16T14:19:19Z"
+      },
+      {
+        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+        "source": "nextbigfuture.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
