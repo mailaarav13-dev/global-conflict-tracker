@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:10:03.903Z",
+  "generated_at": "2026-12-17T00:15:20.752Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -238,6 +238,15 @@
       }
     ],
     "somalia-al-shabaab-insurgency": [
+      {
+        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+        "url": "https://allafrica.com/stories/202612160099.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
       {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
         "url": "https://rt-english.com/african-legacy/650188-somalia-terrorist-finance-chief-killed/",
