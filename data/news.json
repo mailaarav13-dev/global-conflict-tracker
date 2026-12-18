@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T17:42:36.916Z",
-  "provider": "newsapi.org",
+  "generated_at": "2026-12-18T22:08:27.371Z",
+  "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [],
@@ -46,12 +46,6 @@
     ],
     "myanmar-civil-war": [
       {
-        "title": "China- and Russia-Armed Junta Bombs Village With No Starlink as Service Cutoffs Spread Across Burma",
-        "url": "https://www.thegatewaypundit.com/2026/12/china-russia-armed-junta-bombs-village-no-starlink/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-15T13:15:31Z"
-      },
-      {
         "title": "Manipur CM inspects Indo-Myanmar border fencing amid protests during Churachandpur visit",
         "url": "https://m.economictimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms",
         "source": "Economictimes.com",
@@ -64,6 +58,12 @@
         "published_at": "2026-12-15T16:51:07Z"
       },
       {
+        "title": "China- and Russia-Armed Junta Bombs Village With No Starlink as Service Cutoffs Spread Across Burma",
+        "url": "https://www.thegatewaypundit.com/2026/12/china-russia-armed-junta-bombs-village-no-starlink/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-15T13:15:31Z"
+      },
+      {
         "title": "Myanmar’s Buddhist far right is mobilising – what you need to know",
         "url": "https://theconversation.com/myanmars-buddhist-far-right-is-mobilising-what-you-need-to-know-298519",
         "source": "The Conversation Africa",
@@ -72,16 +72,16 @@
     ],
     "yemen-civil-war": [
       {
-        "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-        "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-17T10:20:38Z"
-      },
-      {
         "title": "China and Houthis Traded Red Sea Safe Passage for Arms Parts",
         "url": "https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/",
         "source": "gcaptain.com",
         "published_at": "2026-12-17T13:41:15Z"
+      },
+      {
+        "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+        "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-17T10:20:38Z"
       },
       {
         "title": "Saudi-linked tanker sunk in suspected Houthi attack",
@@ -111,15 +111,18 @@
         "url": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
         "source": "Www.gov.uk",
         "published_at": "2026-12-15T16:32:13Z"
+      },
+      {
+        "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+        "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+        "source": "whec.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T16:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "syria-transition-crisis": [
-      {
-        "title": "Germany news: Government seeks to revoke protections for Syrians",
-        "url": "https://www.dw.com/en/germany-news-government-seeks-to-revoke-protections-for-syrians/live-80247041",
-        "source": "DW (English)",
-        "published_at": "2026-12-17T07:57:00Z"
-      },
       {
         "title": "Israel can – and must – get out of Syria now",
         "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-17/ty-article-magazine/.premium/israel-can-and-must-get-out-of-syria-now/000001a2-844c-de8a-abe2-9c5cba9e0000",
@@ -155,6 +158,12 @@
         "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
         "source": "Al Jazeera English",
         "published_at": "2026-12-17T08:35:06Z"
+      },
+      {
+        "title": "Germany news: Government seeks to revoke protections for Syrians",
+        "url": "https://www.dw.com/en/germany-news-government-seeks-to-revoke-protections-for-syrians/live-80247041",
+        "source": "DW (English)",
+        "published_at": "2026-12-17T07:57:00Z"
       },
       {
         "title": "Israel kills four UN peacekeepers in Syria",
@@ -269,37 +278,43 @@
         "published_at": "2026-12-17T17:13:32Z"
       },
       {
-        "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-        "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
-        "source": "NBC News",
-        "published_at": "2026-12-17T13:03:17Z"
-      },
-      {
         "title": "US House China panel calls for interchangeable drone production across US, Taiwan, Japan and Ukraine",
         "url": "https://www.digitimes.com/news/a20261217VL223/taiwan-production-ukraine-manufacturing-capacity.html",
         "source": "Digitimes",
         "published_at": "2026-12-17T16:05:00Z"
       },
       {
+        "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
+        "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+        "source": "NBC News",
+        "published_at": "2026-12-17T13:03:17Z"
+      },
+      {
         "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
         "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
         "source": "Tom's Hardware UK",
         "published_at": "2026-12-17T12:10:37Z"
+      },
+      {
+        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
+      {
+        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+        "source": "nextbigfuture.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
-      {
-        "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
-        "url": "https://www.thehindubusinessline.com/news/world/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says/article71821914.ece",
-        "source": "BusinessLine",
-        "published_at": "2026-12-16T09:35:12Z"
-      },
-      {
-        "title": "Japanâs new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert",
-        "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-        "source": "Naturalnews.com",
-        "published_at": "2026-12-16T06:00:00Z"
-      },
       {
         "title": "North Korea’s Kim calls for expanding weapons production capacity",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/north-korea-s-kim-calls-for-expanding-weapons-production-capacity",
@@ -307,10 +322,10 @@
         "published_at": "2026-12-17T05:31:55Z"
       },
       {
-        "title": "North Korea fires at least one unidentified projectile, says Seoul’s military",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-says-seoul-s-military",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-16T08:22:34Z"
+        "title": "Missiles flying, weapons rolling out: Kim Jong Un's big military push",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-17T05:16:26Z"
       },
       {
         "title": "North Korea launches unidentified projectile toward sea, South Korea says",
@@ -319,22 +334,34 @@
         "published_at": "2026-12-16T09:51:01Z"
       },
       {
+        "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
+        "url": "https://www.thehindubusinessline.com/news/world/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says/article71821914.ece",
+        "source": "BusinessLine",
+        "published_at": "2026-12-16T09:35:12Z"
+      },
+      {
+        "title": "North Korea fires at least one unidentified projectile, says Seoul’s military",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-says-seoul-s-military",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-16T08:22:34Z"
+      },
+      {
         "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
         "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
         "source": "Abcnews.com",
         "published_at": "2026-12-16T08:16:28Z"
       },
       {
+        "title": "Japanâs new $50 Billion long range missile deal puts North Korea, China, and Russia on high alert",
+        "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+        "source": "Naturalnews.com",
+        "published_at": "2026-12-16T06:00:00Z"
+      },
+      {
         "title": "South Korea turns to AI, robots to guard border with North Korea as troop numbers shrink",
         "url": "https://www.channelnewsasia.com/east-asia/south-korea-ai-robots-guard-border-6719201",
         "source": "CNA",
         "published_at": "2026-12-16T03:00:24Z"
-      },
-      {
-        "title": "Missiles flying, weapons rolling out: Kim Jong Un's big military push",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-17T05:16:26Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
@@ -357,16 +384,16 @@
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
       {
-        "title": "Latin America’s Prison Fever Is a Security Risk",
-        "url": "https://foreignpolicy.com/2026/12/11/latin-america-prisons-crime-ecuador-el-salvador-cecot/",
-        "source": "Foreign Policy",
-        "published_at": "2026-12-11T17:50:40Z"
-      },
-      {
         "title": "Ten Crocodiles Discovered at Suspected Gang 'Torture Center' — as Officials Fear They Were Used to Make Victims 'Disappear'",
         "url": "https://radaronline.com/p/ten-crocodiles-discovered-suspected-gang-torture-center-ecuador-los-aguilas/",
         "source": "Radaronline.com",
         "published_at": "2026-12-14T21:00:00Z"
+      },
+      {
+        "title": "Latin America’s Prison Fever Is a Security Risk",
+        "url": "https://foreignpolicy.com/2026/12/11/latin-america-prisons-crime-ecuador-el-salvador-cecot/",
+        "source": "Foreign Policy",
+        "published_at": "2026-12-11T17:50:40Z"
       },
       {
         "title": "VIDEO -- Officials: Ten Crocodiles Discovered at Ecuadorean Gang's Alleged 'Torture Center' Were Used to 'Dispose of Their Victims' Remains'",
