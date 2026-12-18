@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:26:35.387Z",
+  "generated_at": "2026-12-18T12:57:56.769Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -269,6 +269,15 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+        "url": "https://allafrica.com/stories/202612160099.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
         "url": "https://rt-english.com/african-legacy/650188-somalia-terrorist-finance-chief-killed/",
         "source": "Rt-english.com",
@@ -317,14 +326,41 @@
         "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive",
         "source": "Al Jazeera English",
         "published_at": "2026-12-15T16:54:51Z"
+      },
+      {
+        "title": "Thousands evacuated from a city near Haiti capital as international forces battle local gangs",
+        "url": "http://www.goskagit.com/news/world/thousands-evacuated-from-a-city-near-haitis-capital-as-international-forces-battle-local-gangs/article_9f088de2-9f74-545e-b75c-a836a7d84f38.html",
+        "source": "goskagit.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T16:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "mexico-cartel-conflict": [
+      {
+        "title": "Cartel violence targets another Mexican social media star",
+        "url": "http://www.texasguardian.com/news/279505625/cartel-violence-targets-another-mexican-social-media-star",
+        "source": "texasguardian.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Argentina Designates More Mexican Cartels as Terrorist Groups, Mexico Still Doesn’t",
         "url": "https://www.breitbart.com/border/2026/12/16/argentina-designates-more-mexican-cartels-as-terrorist-groups-mexico-still-doesnt/",
         "source": "Breitbart News",
         "published_at": "2026-12-16T18:24:05Z"
+      },
+      {
+        "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
+        "url": "https://www.citizensvoice.com/2026/12/11/dea-unseized-fentanyl-democrats/",
+        "source": "citizensvoice.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-12T01:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
