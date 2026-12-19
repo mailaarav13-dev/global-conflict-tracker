@@ -1,9 +1,36 @@
 {
-  "generated_at": "2026-12-19T17:09:05.130Z",
+  "generated_at": "2026-12-19T21:29:42.733Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
+      {
+        "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
+        "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
+        "source": "wsau.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T08:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Ukrainian Attack Kills Three in Luhansk , Russian Officials Report New Crimean Bridge Strike - Novinite . com",
+        "url": "https://www.novinite.com/view_news.php?id=242144",
+        "source": "novinite.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T01:00:00Z",
+        "language": "English",
+        "source_country": "Bulgaria"
+      },
+      {
+        "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+        "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+        "source": "channelnewsasia.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T01:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Zelenskyy calls US key strategic partner, vows to seek more defence aid",
         "url": "https://www.business-standard.com/world-news/zelenskyy-calls-us-key-strategic-partner-vows-to-seek-more-defence-aid-126121801406_1.html",
@@ -79,6 +106,33 @@
         "url": "https://www.juancole.com/2026/12/impasse-candidate-questions.html",
         "source": "Juancole.com",
         "published_at": "2026-12-18T05:04:54Z"
+      },
+      {
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+        "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
+        "source": "khqa.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
+        "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
+        "source": "kdhnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T07:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "myanmar-civil-war": [
@@ -364,6 +418,24 @@
         "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
         "source": "Abcnews.com",
         "published_at": "2026-12-18T07:19:19Z"
+      },
+      {
+        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
+      {
+        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+        "source": "nextbigfuture.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
@@ -413,6 +485,23 @@
         "url": "https://punchng.com/full-list-netherlands-embassy-flags-22-states-over-election-violence-risk/",
         "source": "The Punch",
         "published_at": "2026-12-18T08:52:20Z"
+      },
+      {
+        "title": "Rivers Police Say No Evidence of Attack on Atiku , Explain Roadblocks During ADC Rally",
+        "url": "https://www.africanexaminer.com/rivers-police-say-no-evidence-of-attack-on-atiku-explain-roadblocks-during-adc-rally/",
+        "source": "africanexaminer.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T04:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "2027 : Tinubu warns military against partisan politics , orders crackdown on terrorists , bandits",
+        "url": "https://thesun.ng/2027-tinubu-warns-military-against-partisan-politics-orders-crackdown-on-terrorists-bandits/",
+        "source": "thesun.ng",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English"
       }
     ],
     "afghanistan-governance-security-crisis": [],
