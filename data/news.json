@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:03:53.351Z",
+  "generated_at": "2026-12-20T12:30:44.298Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -142,7 +142,17 @@
         "published_at": "2026-12-18T21:30:00Z"
       }
     ],
-    "south-china-sea-dispute": [],
+    "south-china-sea-dispute": [
+      {
+        "title": "Cliffhanger vote set to oust Philippines VP Duterte",
+        "url": "https://www.westernadvocate.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/",
+        "source": "westernadvocate.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      }
+    ],
     "israel-iran-confrontation": [
       {
         "title": "Hard Truths on Iran and Ukraine",
@@ -232,6 +242,15 @@
         "url": "https://www.rollingstone.com/culture/culture-features/ufc-tim-kennedy-congo-mission-1235675740/",
         "source": "Rolling Stone",
         "published_at": "2026-12-18T14:00:00Z"
+      },
+      {
+        "title": "Rwanda : Kagame Questions Selective Blame Over DR Congo Minerals",
+        "url": "https://allafrica.com/stories/202612160134.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
       }
     ],
     "somalia-al-shabaab-insurgency": [
@@ -278,6 +297,15 @@
         "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
         "source": "Al Jazeera English",
         "published_at": "2026-12-16T04:49:01Z"
+      },
+      {
+        "title": "Thousands evacuated from a city near Haiti capital as international forces battle local gangs",
+        "url": "http://www.goskagit.com/news/world/thousands-evacuated-from-a-city-near-haitis-capital-as-international-forces-battle-local-gangs/article_9f088de2-9f74-545e-b75c-a836a7d84f38.html",
+        "source": "goskagit.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T16:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "mexico-cartel-conflict": [
@@ -352,6 +380,24 @@
         "url": "https://www.voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html",
         "source": "VOA News",
         "published_at": "2026-12-18T19:45:19Z"
+      },
+      {
+        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
+      {
+        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
+        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+        "source": "nextbigfuture.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
@@ -400,7 +446,26 @@
         "published_at": "2026-12-18T08:38:24Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
+        "url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+        "source": "wtop.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-14T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ],
     "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
