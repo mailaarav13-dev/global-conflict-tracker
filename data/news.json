@@ -1,30 +1,44 @@
 {
-  "generated_at": "2026-12-19T21:29:42.733Z",
+  "generated_at": "2026-12-20T05:03:53.351Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
-        "url": "https://wsau.com/2026/12/19/russian-state-backed-blockbuster-glorifies-tsar-praised-by-putin-for-war-of-conquest/",
-        "source": "wsau.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T08:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "\"Absolutely Unacceptable\": Putin's Warning Meets Report That Six NATO States Already Have Special Forces In Ukraine",
+        "url": "https://www.zerohedge.com/geopolitical/absolutely-unacceptable-putins-warning-meets-report-six-nato-states-already-have",
+        "source": "Zerohedge.com",
+        "published_at": "2026-12-19T04:40:00Z"
       },
       {
-        "title": "Ukrainian Attack Kills Three in Luhansk , Russian Officials Report New Crimean Bridge Strike - Novinite . com",
-        "url": "https://www.novinite.com/view_news.php?id=242144",
-        "source": "novinite.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T01:00:00Z",
-        "language": "English",
-        "source_country": "Bulgaria"
+        "title": "After Trump talks, Zelenskyy pushes to extend 'holiday truce' with Russia beyond Jan 8; what's the 3-phase plan?",
+        "url": "https://timesofindia.indiatimes.com/world/europe/after-trump-talks-zelenskyy-pushes-to-extend-holiday-truce-with-russia-beyond-jan-8-whats-the-3-phase-plan/articleshow/136866906.cms",
+        "source": "The Times of India",
+        "published_at": "2026-12-19T02:28:07Z"
       },
       {
-        "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-        "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+        "title": "At school in a warzone",
+        "url": "https://www.bbc.co.uk/programmes/p0pv30js",
+        "source": "BBC News",
+        "published_at": "2026-12-19T01:30:00Z"
+      },
+      {
+        "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
+        "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
+        "source": "PBS",
+        "published_at": "2026-12-19T00:30:28Z"
+      },
+      {
+        "title": "Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation",
+        "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html",
+        "source": "Radio Free Europe/ Radio Liberty",
+        "published_at": "2026-12-18T23:16:37Z"
+      }
+    ],
+    "israel-gaza-war": [
+      {
+        "title": "Eisenkot says Israel wont leave Gaza for foreseeable future",
+        "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
         "source": "channelnewsasia.com",
         "provider": "GDELT",
         "published_at": "2026-12-19T01:00:00Z",
@@ -32,107 +46,66 @@
         "source_country": "United States"
       },
       {
-        "title": "Zelenskyy calls US key strategic partner, vows to seek more defence aid",
-        "url": "https://www.business-standard.com/world-news/zelenskyy-calls-us-key-strategic-partner-vows-to-seek-more-defence-aid-126121801406_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-18T16:44:43Z"
+        "title": "Trump Board of Peace Signs Egypt to Train Gaza Police",
+        "url": "https://www.breitbart.com/middle-east/2026/12/18/trump-board-of-peace-signs-egypt-to-train-gaza-police/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-18T22:41:54Z"
       },
       {
-        "title": "Ukraine launches fresh attack on Putin’s bridge linking annexed Crimea to Russia",
-        "url": "https://www.irishtimes.com/world/europe/2026/12/18/ukraine-launches-fresh-attack-on-putins-bridge-linking-annexed-crimea-to-russia/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-18T16:23:56Z"
+        "title": "Vatican's Top Holy Land Authority Begins Christmas Visit to Gaza",
+        "url": "https://www.breitbart.com/faith/2026/12/18/vaticans-top-holy-land-authority-begins-christmas-visit-to-gaza/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-18T21:39:16Z"
       },
       {
-        "title": "The Trump Administration Only Wants to Believe Russia’s Version of History",
-        "url": "https://www.rollingstone.com/politics/political-commentary/trump-kushner-russia-ukraine-war-1235679034/",
-        "source": "Rolling Stone",
-        "published_at": "2026-12-18T15:05:29Z"
-      },
-      {
-        "title": "The Top 5 Military Tech Stories of 2026",
-        "url": "https://spectrum.ieee.org/top-military-tech-news-2026",
-        "source": "Ieee.org",
-        "published_at": "2026-12-18T15:00:02Z"
-      }
-    ],
-    "israel-gaza-war": [
-      {
-        "title": "Gaza aid curbs persist under new Israeli government",
-        "url": "https://www.rte.ie/news/2026/1218/1603438-gaza-aid/",
-        "source": "RTE",
-        "published_at": "2026-12-18T16:59:25Z"
-      },
-      {
-        "title": "Eisenkot says Israel won’t leave Gaza for ‘foreseeable future’",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-18T15:20:45Z"
-      },
-      {
-        "title": "Eisenkot says Israel to stay in Gaza for 'very long time'",
-        "url": "https://www.rte.ie/news/middle-east/2026/1218/1603414-israel-gaza/",
-        "source": "RTE",
-        "published_at": "2026-12-18T14:42:22Z"
-      },
-      {
-        "title": "State commission of inquiry into Gaza? Most Israelis don't want to know",
-        "url": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/state-commission-of-inquiry-into-gaza-most-israelis-dont-want-to-know/000001a2-88f4-d92c-a9e3-daf778190000",
+        "title": "The law won't call Gaza a genocide. But the radical left won't accept that",
+        "url": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/the-law-wont-call-gaza-a-genocide-but-the-radical-left-wont-accept-that/000001a2-898f-dbce-a3e2-fbef502a0000",
         "source": "Haaretz",
-        "published_at": "2026-12-18T14:38:38Z"
+        "published_at": "2026-12-18T21:04:36Z"
       },
       {
-        "title": "Don't Let Eisenkot Rebrand the Gaza Genocide for the International Community",
-        "url": "https://www.commondreams.org/opinion/eisenkot-rebrand-genocide",
-        "source": "Common Dreams",
-        "published_at": "2026-12-18T12:49:01Z"
+        "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
+        "url": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761",
+        "source": "CBC News",
+        "published_at": "2026-12-18T20:36:16Z"
       },
       {
-        "title": "Eisenkot vows to disarm Hamas within 18 months, condemns violence against Arabs",
-        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
-        "source": "Haaretz",
-        "published_at": "2026-12-18T12:31:08Z"
+        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-18T20:06:49Z"
       },
       {
-        "title": "Eisenkot vows to dismantle Hamas within 18 months: ‘We will not leave the Yellow Line’",
-        "url": "https://www.israelnationalnews.com/news/438994",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-18T12:03:17Z"
+        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-18T18:23:18Z"
+      },
+      {
+        "title": "Trump Was Reportedly ‘Energized’ When His Own Advisors Told Him of Hillary Clinton’s ‘Approval’ on Gaza Plan",
+        "url": "https://www.mediaite.com/media/news/trump-was-reportedly-energized-when-his-own-advisors-told-him-of-hillary-clintons-approval-on-gaza-plan/",
+        "source": "Mediaite",
+        "published_at": "2026-12-18T17:08:32Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
+        "url": "https://www.channelnewsasia.com/sport/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-6726391",
+        "source": "CNA",
+        "published_at": "2026-12-18T21:35:31Z"
+      },
+      {
+        "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+        "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-18T20:47:38Z"
+      },
       {
         "title": "Impasse over UN chief Candidate centers on Questions over UAE’s role in Sudan that won’t go away",
         "url": "https://www.juancole.com/2026/12/impasse-candidate-questions.html",
         "source": "Juancole.com",
         "published_at": "2026-12-18T05:04:54Z"
-      },
-      {
-        "title": "UN chief voices concern over possible spillover of Sudan war",
-        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
-        "source": "news.webindia123.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-        "url": "https://www.khqa.com/news/nation-world/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/article_73a85da4-8c64-5e66-b175-20978b97d38b.html",
-        "source": "khqa.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T21:15:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Children are dying of hunger in Sudan as war , drought and cuts to aid inflict toll",
-        "url": "https://kdhnews.com/news/world/children-are-dying-of-hunger-in-sudan-as-war-drought-and-cuts-to-aid-inflict/article_6efe3dfe-f99b-5fd8-b903-7ab74a5d4d3d.html",
-        "source": "kdhnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T07:30:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "myanmar-civil-war": [
@@ -163,35 +136,45 @@
     ],
     "yemen-civil-war": [
       {
-        "title": "Watch: Suspected Houthi attack sets tanker ablaze off Djibouti; 2 Indians missing",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/watch-suspected-houthi-attack-sets-tanker-ablaze-off-djibouti-2-indians-missing/articleshow/136838715.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-18T03:46:21Z"
+        "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+        "source": "OilPrice.com",
+        "published_at": "2026-12-18T21:30:00Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-        "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-18T13:38:16Z"
+        "title": "Hard Truths on Iran and Ukraine",
+        "url": "https://activistpost.com/hard-truths-on-iran-and-ukraine/",
+        "source": "Activistpost.com",
+        "published_at": "2026-12-19T02:30:00Z"
       },
       {
-        "title": "After Iran war began, Americans sought transportation options less dependent on costly gas",
-        "url": "https://theconversation.com/after-iran-war-began-americans-sought-transportation-options-less-dependent-on-costly-gas-294004",
-        "source": "The Conversation Africa",
-        "published_at": "2026-12-18T13:32:35Z"
-      },
-      {
-        "title": "Putin Warns Iran Conflict Has Shattered Regional Security Architecture, Raising Global Conflict Risks",
-        "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
-        "source": "Naturalnews.com",
-        "published_at": "2026-12-18T06:00:00Z"
+        "title": "US expands Iran sanctions with new targets in seven countries",
+        "url": "https://www.israelnationalnews.com/flashes/700841",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-18T20:58:13Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+        "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+        "source": "whec.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-13T16:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ],
     "syria-transition-crisis": [
+      {
+        "title": "Israeli artillery fire kills four in Syria",
+        "url": "https://punchng.com/israeli-artillery-fire-kills-four-in-syria/",
+        "source": "The Punch",
+        "published_at": "2026-12-18T23:39:52Z"
+      },
       {
         "title": "Peacekeeper deaths: Nepal Foreign Minister to visit Syria, Israel",
         "url": "https://www.business-standard.com/world-news/peacekeeper-deaths-nepal-foreign-minister-to-visit-syria-israel-126121800376_1.html",
@@ -215,36 +198,6 @@
         "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
         "source": "Abcnews.com",
         "published_at": "2026-12-18T07:27:03Z"
-      },
-      {
-        "title": "Indonesia condemns Israeli strike on UN peacekeepers in Syria",
-        "url": "https://en.antaranews.com/news/450542/indonesia-condemns-israeli-strike-on-un-peacekeepers-in-syria",
-        "source": "Antaranews.com",
-        "published_at": "2026-12-18T06:06:21Z"
-      },
-      {
-        "title": "India condemns attack on UN peacekeepers in Syria, seeks accountability",
-        "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-condemns-attack-on-un-peacekeepers-in-syria-seeks-accountability-126121800042_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-18T02:02:52Z"
-      },
-      {
-        "title": "Katz warns : Withdrawal from Syrian security zone will endanger northern Israel",
-        "url": "https://www.israelnationalnews.com/flashes/700568",
-        "source": "israelnationalnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T07:30:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Syria arrests ISIS figure linked to killing of US personnel",
-        "url": "https://www.wjcl.com/article/syria-arrests-isis-figure-linked-killing-us-personnel-jordanian-pilot-burned/74702187",
-        "source": "wjcl.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-15T04:30:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -362,115 +315,84 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [
-      {
-        "title": "Azerbaijan - Armenia trade turnover surpasses $24 million",
-        "url": "https://en.apa.az/infrastructure/azerbaijan-armenia-trade-turnover-surpasses-24-million-542809",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Azerbaijan sharply increases oil product exports",
-        "url": "https://en.apa.az/energy-and-industry/azerbaijan-sharply-increases-oil-product-exports-542813",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Georgian FM : Peace between Azerbaijan and Armenia is a clear example of Trump success",
-        "url": "https://en.apa.az/foreign-policy/georgian-fm-peace-between-azerbaijan-and-armenia-is-a-clear-example-of-trumps-success-542759",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T21:15:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Letters Delivered by Alen Simonyan Reach Armenian Prisoners Held in Baku • MassisPost",
-        "url": "https://massispost.com/2026/12/letters-delivered-by-alen-simonyan-reach-armenian-prisoners-held-in-baku/",
-        "source": "massispost.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T21:15:00Z",
-        "language": "English",
-        "source_country": "Armenia"
-      }
-    ],
+    "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
-        "title": "'Won't disclose private talks, but quote inaccurate': US rejects China's account of Trump remark on Taiwan during Xi meet",
-        "url": "https://timesofindia.indiatimes.com/world/us/wont-disclose-private-talks-but-quote-inaccurate-us-rejects-chinas-account-of-trump-remark-on-taiwan-during-xi-meet/articleshow/136856736.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-18T15:21:40Z"
+        "title": "Trump calls China 'global centre of chipmaking' in slight to Taiwan",
+        "url": "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-19T03:51:40Z"
       },
       {
-        "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-        "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
+        "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
+        "url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
+        "source": "Digitimes",
+        "published_at": "2026-12-19T03:25:09Z"
+      },
+      {
+        "title": "Trump calls Taiwan-made chips 'made in China'",
+        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
         "source": "DW (English)",
-        "published_at": "2026-12-18T14:51:00Z"
+        "published_at": "2026-12-19T00:08:00Z"
       },
       {
-        "title": "Taiwan receives 3 more delayed US fighter jets",
-        "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-18T07:19:19Z"
+        "title": "Trump: \"Taiwan already is part of China, so what's the big deal?\" [Dumbass]",
+        "url": "https://www.fark.com/comments/14297468/Trump-Taiwan-already-is-part-of-China-so-whats-big-deal",
+        "source": "Fark.com",
+        "published_at": "2026-12-18T22:42:08Z"
       },
       {
-        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
-        "source": "freemalaysiatoday.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Malaysia"
+        "title": "Trump labels Taiwan-made chips as ‘made in China’",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-18T22:21:27Z"
       },
       {
-        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
-        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
-        "source": "nextbigfuture.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T05:30:00Z",
-        "language": "English",
-        "source_country": "China"
+        "title": "US official tells VOA Beijing inaccurately quoted Trump on Taiwan",
+        "url": "https://www.voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html",
+        "source": "VOA News",
+        "published_at": "2026-12-18T19:45:19Z"
       }
     ],
     "korean-armistice-standoff": [
       {
-        "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
-        "url": "https://www.channelnewsasia.com/east-asia/north-korea-japan-war-state-nuclear-6725266",
+        "title": "North Korea Accuses Japan Of Becoming 'War State' Over Ambitious New Defense Doctrine",
+        "url": "https://www.zerohedge.com/geopolitical/north-korea-accuses-japan-becoming-war-state-over-ambitious-new-defense-doctrine",
+        "source": "Zerohedge.com",
+        "published_at": "2026-12-19T04:00:00Z"
+      },
+      {
+        "title": "Trump, In Meeting with South Korea’s Lee, Threatens to Pull Troops From Korean Peninsula Unless Seoul Reaches Trade Deal with US (VIDEO)",
+        "url": "https://www.thegatewaypundit.com/2026/12/trump-meeting-south-koreas-lee-threatens-pull-troops/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-19T02:20:58Z"
+      },
+      {
+        "title": "Trump says a meeting with North Korean leader Kim will be arranged next year",
+        "url": "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571",
         "source": "CNA",
-        "published_at": "2026-12-18T10:08:00Z"
+        "published_at": "2026-12-19T01:30:18Z"
       },
       {
-        "title": "North Korea slams Japan's military modernisation, warns of growing regional threat",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-slams-japans-military-modernisation-warns-of-growing-regional-threat/articleshow/136846784.cms",
+        "title": "Trump Says A Meeting Will Be Scheduled ‘Sometime Next Year’ With North Korea’s Kim Jong Un",
+        "url": "https://www.huffpost.com/entry/trump-north-korea-kim-jong-un_n_6b25a837e4b0df74abc37515",
+        "source": "HuffPost",
+        "published_at": "2026-12-18T21:43:04Z"
+      },
+      {
+        "title": "MrBeast introduces North Korean contestant Charles Ryu in Beast Games after his two escapes from the country",
+        "url": "https://timesofindia.indiatimes.com/world/us-streamers/mrbeast-introduces-north-korean-contestant-charles-ryu-in-beast-games-after-his-two-escapes-from-the-country/articleshow/136863298.cms",
         "source": "The Times of India",
-        "published_at": "2026-12-18T09:37:34Z"
-      },
-      {
-        "title": "North Korea’s Emerging Drone-Enabled Way of War",
-        "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
-        "source": "War on the Rocks",
-        "published_at": "2026-12-18T08:30:12Z"
-      },
-      {
-        "title": "North Korea’s Kim calls for expanding weapons production capacity",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/north-korea-s-kim-calls-for-expanding-weapons-production-capacity",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-17T05:31:55Z"
-      },
-      {
-        "title": "Missiles flying, weapons rolling out: Kim Jong Un's big military push",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-17T05:16:26Z"
+        "published_at": "2026-12-18T21:04:53Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
+      {
+        "title": "India needs military strength to prevent Pak-backed terror, preserve peace",
+        "url": "https://www.business-standard.com/opinion/columns/india-needs-military-strength-to-prevent-pak-backed-terror-preserve-peace-126121801486_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-19T04:00:55Z"
+      },
       {
         "title": "TOI Defence HQ Conclave: Lt Gen DS Hooda on how 2016 surgical strikes changed India's response to cross-border terrorism",
         "url": "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-lt-gen-ds-hooda-on-how-2016-surgical-strikes-changed-indias-response-to-cross-border-terrorism/articleshow/136844665.cms",
@@ -479,31 +401,7 @@
       }
     ],
     "ethiopia-northern-conflict": [],
-    "nigeria-internal-security-crisis": [
-      {
-        "title": "FULL LIST: Netherlands embassy flags 22 states over election violence risk",
-        "url": "https://punchng.com/full-list-netherlands-embassy-flags-22-states-over-election-violence-risk/",
-        "source": "The Punch",
-        "published_at": "2026-12-18T08:52:20Z"
-      },
-      {
-        "title": "Rivers Police Say No Evidence of Attack on Atiku , Explain Roadblocks During ADC Rally",
-        "url": "https://www.africanexaminer.com/rivers-police-say-no-evidence-of-attack-on-atiku-explain-roadblocks-during-adc-rally/",
-        "source": "africanexaminer.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-15T04:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "2027 : Tinubu warns military against partisan politics , orders crackdown on terrorists , bandits",
-        "url": "https://thesun.ng/2027-tinubu-warns-military-against-partisan-politics-orders-crackdown-on-terrorists-bandits/",
-        "source": "thesun.ng",
-        "provider": "GDELT",
-        "published_at": "2026-12-14T17:45:00Z",
-        "language": "English"
-      }
-    ],
+    "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
       {
