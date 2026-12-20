@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:26:38.979Z",
+  "generated_at": "2026-12-20T21:46:07.265Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -12,6 +12,42 @@
       }
     ],
     "israel-gaza-war": [
+      {
+        "title": "OIC condemns continued Israeli violations of Gaza ceasefire",
+        "url": "https://sana.sy/en/middle-east/2370091/",
+        "source": "sana.sy",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "Syria"
+      },
+      {
+        "title": "Latin Patriarch of Jerusalem leads pre - Christmas Mass in Gaza",
+        "url": "https://aa.com.tr/en/middle-east/latin-patriarch-of-jerusalem-leads-pre-christmas-mass-in-gaza/4165240",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "Israeli attacks kill 5 Palestinians , injure others in Gaza despite ceasefire",
+        "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
+      {
+        "title": "QATARI FUNDS : Netanyahu Reportedly Kept Gaza Payments Flowing Despite Warnings Hamas Was Diverting Money",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2639204/qatari-funds-netanyahu-reportedly-kept-gaza-payments-flowing-despite-warnings-hamas-was-diverting-money.html",
+        "source": "theyeshivaworld.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Hamas says Eisenkot has 'blatant disregard' for ceasefire",
         "url": "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
@@ -35,18 +71,6 @@
         "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
         "source": "NBC News",
         "published_at": "2026-12-19T13:17:43Z"
-      },
-      {
-        "title": "Gaza Is Trying To Survive The Winter. Decimated Infrastructure Makes It Nearly Impossible.",
-        "url": "https://www.huffpost.com/entry/gaza-survive-winter-decimated-infrastructure_n_6b16fb2ae4b0c02cc4ebd964",
-        "source": "HuffPost",
-        "published_at": "2026-12-19T13:00:17Z"
-      },
-      {
-        "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-        "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-        "source": "CNA",
-        "published_at": "2026-12-19T12:16:16Z"
       }
     ],
     "sudan-civil-war": [
