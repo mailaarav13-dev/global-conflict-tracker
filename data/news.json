@@ -1,94 +1,73 @@
 {
-  "generated_at": "2026-12-20T12:30:44.298Z",
+  "generated_at": "2026-12-20T17:26:38.979Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "\"Absolutely Unacceptable\": Putin's Warning Meets Report That Six NATO States Already Have Special Forces In Ukraine",
-        "url": "https://www.zerohedge.com/geopolitical/absolutely-unacceptable-putins-warning-meets-report-six-nato-states-already-have",
-        "source": "Zerohedge.com",
-        "published_at": "2026-12-19T04:40:00Z"
-      },
-      {
-        "title": "After Trump talks, Zelenskyy pushes to extend 'holiday truce' with Russia beyond Jan 8; what's the 3-phase plan?",
-        "url": "https://timesofindia.indiatimes.com/world/europe/after-trump-talks-zelenskyy-pushes-to-extend-holiday-truce-with-russia-beyond-jan-8-whats-the-3-phase-plan/articleshow/136866906.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-19T02:28:07Z"
-      },
-      {
-        "title": "At school in a warzone",
-        "url": "https://www.bbc.co.uk/programmes/p0pv30js",
-        "source": "BBC News",
-        "published_at": "2026-12-19T01:30:00Z"
-      },
-      {
-        "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
-        "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
-        "source": "PBS",
-        "published_at": "2026-12-19T00:30:28Z"
-      },
-      {
-        "title": "Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation",
-        "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html",
-        "source": "Radio Free Europe/ Radio Liberty",
-        "published_at": "2026-12-18T23:16:37Z"
+        "title": "Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander",
+        "url": "https://www.breitbart.com/europe/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-military-commander/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-19T16:52:39Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Eisenkot says Israel wont leave Gaza for foreseeable future",
-        "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
-        "source": "channelnewsasia.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T01:00:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Hamas says Eisenkot has 'blatant disregard' for ceasefire",
+        "url": "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
+        "source": "RTE",
+        "published_at": "2026-12-19T15:36:16Z"
       },
       {
-        "title": "Trump Board of Peace Signs Egypt to Train Gaza Police",
-        "url": "https://www.breitbart.com/middle-east/2026/12/18/trump-board-of-peace-signs-egypt-to-train-gaza-police/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-18T22:41:54Z"
-      },
-      {
-        "title": "Vatican's Top Holy Land Authority Begins Christmas Visit to Gaza",
-        "url": "https://www.breitbart.com/faith/2026/12/18/vaticans-top-holy-land-authority-begins-christmas-visit-to-gaza/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-18T21:39:16Z"
-      },
-      {
-        "title": "The law won't call Gaza a genocide. But the radical left won't accept that",
-        "url": "https://www.haaretz.com/opinion/2026-12-18/ty-article-opinion/.premium/the-law-wont-call-gaza-a-genocide-but-the-radical-left-wont-accept-that/000001a2-898f-dbce-a3e2-fbef502a0000",
-        "source": "Haaretz",
-        "published_at": "2026-12-18T21:04:36Z"
-      },
-      {
-        "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
-        "url": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761",
-        "source": "CBC News",
-        "published_at": "2026-12-18T20:36:16Z"
-      },
-      {
-        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas",
+        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+        "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
         "source": "Al Jazeera English",
-        "published_at": "2026-12-18T20:06:49Z"
+        "published_at": "2026-12-19T13:33:31Z"
       },
       {
-        "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-        "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-18T18:23:18Z"
+        "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-19T13:29:41Z"
       },
       {
-        "title": "Trump Was Reportedly ‘Energized’ When His Own Advisors Told Him of Hillary Clinton’s ‘Approval’ on Gaza Plan",
-        "url": "https://www.mediaite.com/media/news/trump-was-reportedly-energized-when-his-own-advisors-told-him-of-hillary-clintons-approval-on-gaza-plan/",
-        "source": "Mediaite",
-        "published_at": "2026-12-18T17:08:32Z"
+        "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
+        "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
+        "source": "NBC News",
+        "published_at": "2026-12-19T13:17:43Z"
+      },
+      {
+        "title": "Gaza Is Trying To Survive The Winter. Decimated Infrastructure Makes It Nearly Impossible.",
+        "url": "https://www.huffpost.com/entry/gaza-survive-winter-decimated-infrastructure_n_6b16fb2ae4b0c02cc4ebd964",
+        "source": "HuffPost",
+        "published_at": "2026-12-19T13:00:17Z"
+      },
+      {
+        "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+        "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
+        "source": "CNA",
+        "published_at": "2026-12-19T12:16:16Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Sudan war still world's largest humanitarian crisis",
+        "url": "https://www.dw.com/en/sudan-war-still-worlds-largest-humanitarian-crisis/a-80263413",
+        "source": "DW (English)",
+        "published_at": "2026-12-19T16:49:00Z"
+      },
+      {
+        "title": "'A bridge for peace!' - Sudan formally ask FIFA for automatic 2030 World Cup spot on humanitarian grounds amid civil war",
+        "url": "https://www.goal.com/en-us/news/sudan-ask-fifa-automatic-2030-world-cup-spot-humanitarian-grounds/blt7c610d25663b5acd",
+        "source": "Goal.com",
+        "published_at": "2026-12-19T09:50:03Z"
+      },
+      {
+        "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+        "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T06:52:02Z"
+      },
       {
         "title": "Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
         "url": "https://www.channelnewsasia.com/sport/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-6726391",
@@ -136,6 +115,36 @@
     ],
     "yemen-civil-war": [
       {
+        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T17:19:35Z"
+      },
+      {
+        "title": "Qatar slams Houthi attack on Saudi power station",
+        "url": "https://biztoc.com/x/2e1d53209e2bd554",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-19T17:04:48Z"
+      },
+      {
+        "title": "Yemen’s Houthis say Saudi strikes kill 7 in Sanaa",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/yemen-s-houthis-say-saudi-strikes-kill-7-in-sanaa",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-19T15:55:01Z"
+      },
+      {
+        "title": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
+        "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
+        "source": "Naturalnews.com",
+        "published_at": "2026-12-19T06:00:00Z"
+      },
+      {
+        "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+        "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T05:22:54Z"
+      },
+      {
         "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
         "source": "OilPrice.com",
@@ -153,32 +162,39 @@
         "source_country": "Australia"
       }
     ],
-    "israel-iran-confrontation": [
+    "israel-iran-confrontation": [],
+    "libya-fragmentation": [],
+    "syria-transition-crisis": [
       {
-        "title": "Hard Truths on Iran and Ukraine",
-        "url": "https://activistpost.com/hard-truths-on-iran-and-ukraine/",
-        "source": "Activistpost.com",
-        "published_at": "2026-12-19T02:30:00Z"
+        "title": "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
+        "url": "https://english.khabarhub.com/2026/19/580051/",
+        "source": "Khabarhub.com",
+        "published_at": "2026-12-19T15:48:31Z"
       },
       {
-        "title": "US expands Iran sanctions with new targets in seven countries",
-        "url": "https://www.israelnationalnews.com/flashes/700841",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-18T20:58:13Z"
-      }
-    ],
-    "libya-fragmentation": [
+        "title": "Nepal urges Syria to cooperate in UN-led investigation",
+        "url": "https://english.khabarhub.com/2026/19/580044/",
+        "source": "Khabarhub.com",
+        "published_at": "2026-12-19T15:32:11Z"
+      },
       {
-        "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-        "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-        "source": "whec.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-13T16:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      }
-    ],
-    "syria-transition-crisis": [
+        "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers | CNN",
+        "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl",
+        "source": "CNN",
+        "published_at": "2026-12-19T14:51:20Z"
+      },
+      {
+        "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+        "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T12:27:30Z"
+      },
+      {
+        "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+        "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T08:53:59Z"
+      },
       {
         "title": "Israeli artillery fire kills four in Syria",
         "url": "https://punchng.com/israeli-artillery-fire-kills-four-in-syria/",
@@ -190,24 +206,6 @@
         "url": "https://www.business-standard.com/world-news/peacekeeper-deaths-nepal-foreign-minister-to-visit-syria-israel-126121800376_1.html",
         "source": "Business Standard",
         "published_at": "2026-12-18T16:49:54Z"
-      },
-      {
-        "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-        "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-18T13:45:57Z"
-      },
-      {
-        "title": "Foreign Minister Khanal leaves for Syria and Israel",
-        "url": "https://english.khabarhub.com/2026/18/579926/",
-        "source": "Khabarhub.com",
-        "published_at": "2026-12-18T13:45:57Z"
-      },
-      {
-        "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
-        "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-18T07:27:03Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -238,27 +236,51 @@
     ],
     "drc-eastern-conflict": [
       {
+        "title": "UN extends peacekeeping mission in DR Congo for a year",
+        "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-19T07:17:08Z"
+      },
+      {
         "title": "UFC Fighter Tim Kennedy’s Near-Deadly Path to Congo",
         "url": "https://www.rollingstone.com/culture/culture-features/ufc-tim-kennedy-congo-mission-1235675740/",
         "source": "Rolling Stone",
         "published_at": "2026-12-18T14:00:00Z"
-      },
-      {
-        "title": "Rwanda : Kagame Questions Selective Blame Over DR Congo Minerals",
-        "url": "https://allafrica.com/stories/202612160134.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T05:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
       }
     ],
     "somalia-al-shabaab-insurgency": [
+      {
+        "title": "Rubio lays groundwork to deport Somali refugees from US",
+        "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
+        "source": "businessday.co.za",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T08:30:00Z",
+        "language": "English",
+        "source_country": "South Africa"
+      },
+      {
+        "title": "Somalia Parliament Speaker Accuses Kenya NIS Chief of Sheltering Al Shabaab",
+        "url": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
+        "source": "kenya-today.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T01:00:00Z",
+        "language": "English",
+        "source_country": "Kenya"
+      },
       {
         "title": "Somalia strikes kill Al-Shabaab commanders",
         "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
         "source": "Rt-english.com",
         "published_at": "2026-12-18T14:05:46Z"
+      },
+      {
+        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+        "url": "https://allafrica.com/stories/202612160099.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
       },
       {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
@@ -291,24 +313,21 @@
         "url": "https://www.breitbart.com/latin-america/2026/12/16/three-salvadoran-soldiers-die-in-clashes-with-haitian-gangs/",
         "source": "Breitbart News",
         "published_at": "2026-12-16T18:46:06Z"
-      },
-      {
-        "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-        "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-16T04:49:01Z"
-      },
-      {
-        "title": "Thousands evacuated from a city near Haiti capital as international forces battle local gangs",
-        "url": "http://www.goskagit.com/news/world/thousands-evacuated-from-a-city-near-haitis-capital-as-international-forces-battle-local-gangs/article_9f088de2-9f74-545e-b75c-a836a7d84f38.html",
-        "source": "goskagit.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-13T16:45:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "mexico-cartel-conflict": [
+      {
+        "title": "Brave priest targeted by cartel assassins and ignored by his bishop begs Pope for help",
+        "url": "https://nypost.com/2026/12/19/world-news/brave-priest-targeted-by-cartel-assassins-and-ignored-by-his-bishop-begs-pope-for-help/",
+        "source": "New York Post",
+        "published_at": "2026-12-19T12:14:08Z"
+      },
+      {
+        "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
+        "url": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
+        "source": "CBC News",
+        "published_at": "2026-12-19T09:00:00Z"
+      },
       {
         "title": "Why cartels are gunning down social media influencers in Mexico",
         "url": "https://abcnews.com/Technology/wireStory/cartels-gunning-social-media-influencers-mexico-139031195",
@@ -328,10 +347,13 @@
         "published_at": "2026-12-17T11:46:31Z"
       },
       {
-        "title": "Argentina Designates More Mexican Cartels as Terrorist Groups, Mexico Still Doesn’t",
-        "url": "https://www.breitbart.com/border/2026/12/16/argentina-designates-more-mexican-cartels-as-terrorist-groups-mexico-still-doesnt/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-16T18:24:05Z"
+        "title": "Cartel violence targets another Mexican social media star",
+        "url": "http://www.texasguardian.com/news/279505625/cartel-violence-targets-another-mexican-social-media-star",
+        "source": "texasguardian.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -368,39 +390,21 @@
         "url": "https://www.fark.com/comments/14297468/Trump-Taiwan-already-is-part-of-China-so-whats-big-deal",
         "source": "Fark.com",
         "published_at": "2026-12-18T22:42:08Z"
-      },
-      {
-        "title": "Trump labels Taiwan-made chips as ‘made in China’",
-        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/trump-labels-taiwan-made-chips-as-made-in-china",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-18T22:21:27Z"
-      },
-      {
-        "title": "US official tells VOA Beijing inaccurately quoted Trump on Taiwan",
-        "url": "https://www.voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html",
-        "source": "VOA News",
-        "published_at": "2026-12-18T19:45:19Z"
-      },
-      {
-        "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
-        "source": "freemalaysiatoday.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Malaysia"
-      },
-      {
-        "title": "TSMC , Taiwan Bull Case For 2032 – NextBigFuture . com",
-        "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
-        "source": "nextbigfuture.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T05:30:00Z",
-        "language": "English",
-        "source_country": "China"
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+        "url": "https://www.dw.com/en/trump-kim-jong-un-meeting/a-80265667",
+        "source": "DW (English)",
+        "published_at": "2026-12-19T09:22:00Z"
+      },
+      {
+        "title": "Trump says a meeting with North Korean leader will be arranged next year",
+        "url": "https://www.thehindubusinessline.com/news/world/trump-says-a-meeting-with-north-korean-leader-will-be-arranged-next-year/article71834125.ece",
+        "source": "BusinessLine",
+        "published_at": "2026-12-19T07:16:02Z"
+      },
       {
         "title": "North Korea Accuses Japan Of Becoming 'War State' Over Ambitious New Defense Doctrine",
         "url": "https://www.zerohedge.com/geopolitical/north-korea-accuses-japan-becoming-war-state-over-ambitious-new-defense-doctrine",
@@ -426,13 +430,34 @@
         "published_at": "2026-12-18T21:43:04Z"
       },
       {
-        "title": "MrBeast introduces North Korean contestant Charles Ryu in Beast Games after his two escapes from the country",
-        "url": "https://timesofindia.indiatimes.com/world/us-streamers/mrbeast-introduces-north-korean-contestant-charles-ryu-in-beast-games-after-his-two-escapes-from-the-country/articleshow/136863298.cms",
-        "source": "The Times of India",
-        "published_at": "2026-12-18T21:04:53Z"
+        "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+        "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+        "source": "naturalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Lukashenko explains his choice of ex - military official as Belaru Ambassador to North Korea",
+        "url": "https://www.sb.by/en/lukashenko-explains-his-choice-of-ex-military-official-as-belarus-ambassador-to-north-korea.html",
+        "source": "sb.by",
+        "provider": "GDELT",
+        "published_at": "2026-12-15T15:30:00Z",
+        "language": "English",
+        "source_country": "Belarus"
       }
     ],
     "india-pakistan-kashmir-conflict": [
+      {
+        "title": "India and Pakistan summon diplomats over border gunfire incident",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T12:15:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
       {
         "title": "India needs military strength to prevent Pak-backed terror, preserve peace",
         "url": "https://www.business-standard.com/opinion/columns/india-needs-military-strength-to-prevent-pak-backed-terror-preserve-peace-126121801486_1.html",
@@ -446,26 +471,7 @@
         "published_at": "2026-12-18T08:38:24Z"
       }
     ],
-    "ethiopia-northern-conflict": [
-      {
-        "title": "UN chief voices concern over possible spillover of Sudan war",
-        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
-        "source": "news.webindia123.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
-        "url": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
-        "source": "wtop.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-14T17:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      }
-    ],
+    "ethiopia-northern-conflict": [],
     "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
