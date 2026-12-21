@@ -1,76 +1,58 @@
 {
-  "generated_at": "2026-12-20T21:46:07.265Z",
+  "generated_at": "2026-12-21T05:45:14.881Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander",
-        "url": "https://www.breitbart.com/europe/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-military-commander/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-19T16:52:39Z"
+        "title": "How Nato states on Black Sea are being drawn into Ukraine war escalation",
+        "url": "https://www.business-standard.com/world-news/how-nato-states-on-black-sea-are-being-drawn-into-ukraine-war-escalation-126122000164_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-20T05:26:38Z"
+      },
+      {
+        "title": "Ukraine Goes 'Tungsten-Maxxing' With Next-Gen Anti-Drone Ammo",
+        "url": "https://www.zerohedge.com/military/ukraine-goes-tungsten-maxxing-next-gen-anti-drone-ammo",
+        "source": "Zerohedge.com",
+        "published_at": "2026-12-20T01:00:00Z"
+      },
+      {
+        "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+        "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
+        "source": "CBC News",
+        "published_at": "2026-12-19T21:43:58Z"
+      },
+      {
+        "title": "GOP Lawmaker, Retired General Warn Trump Risks Prolonging Ukraine War",
+        "url": "https://biztoc.com/x/d11aad94a8e62fb2",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-19T21:15:25Z"
+      },
+      {
+        "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+        "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
+        "source": "DW (English)",
+        "published_at": "2026-12-19T20:47:00Z"
+      },
+      {
+        "title": "Russian-born man charged with Ukraine bombing that killed military commander",
+        "url": "https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing/",
+        "source": "New York Post",
+        "published_at": "2026-12-19T19:49:50Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "OIC condemns continued Israeli violations of Gaza ceasefire",
-        "url": "https://sana.sy/en/middle-east/2370091/",
-        "source": "sana.sy",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T17:45:00Z",
-        "language": "English",
-        "source_country": "Syria"
+        "title": "New Israeli PM Gives Hamas Four Months To Disarm, Or Face Restart Of Gaza War",
+        "url": "https://biztoc.com/x/2883354613fff8d4",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-20T03:40:49Z"
       },
       {
-        "title": "Latin Patriarch of Jerusalem leads pre - Christmas Mass in Gaza",
-        "url": "https://aa.com.tr/en/middle-east/latin-patriarch-of-jerusalem-leads-pre-christmas-mass-in-gaza/4165240",
-        "source": "aa.com.tr",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T17:45:00Z",
-        "language": "English",
-        "source_country": "Turkey"
-      },
-      {
-        "title": "Israeli attacks kill 5 Palestinians , injure others in Gaza despite ceasefire",
-        "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/4164953",
-        "source": "aa.com.tr",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T17:45:00Z",
-        "language": "English",
-        "source_country": "Turkey"
-      },
-      {
-        "title": "QATARI FUNDS : Netanyahu Reportedly Kept Gaza Payments Flowing Despite Warnings Hamas Was Diverting Money",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2639204/qatari-funds-netanyahu-reportedly-kept-gaza-payments-flowing-despite-warnings-hamas-was-diverting-money.html",
-        "source": "theyeshivaworld.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T17:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Hamas says Eisenkot has 'blatant disregard' for ceasefire",
-        "url": "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
-        "source": "RTE",
-        "published_at": "2026-12-19T15:36:16Z"
-      },
-      {
-        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-        "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-19T13:33:31Z"
-      },
-      {
-        "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-19T13:29:41Z"
-      },
-      {
-        "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
-        "url": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
-        "source": "NBC News",
-        "published_at": "2026-12-19T13:17:43Z"
+        "title": "Israel foils ‘complex’ Hamas terror plot, arrests 230 suspects in West Bank crackdown",
+        "url": "https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/",
+        "source": "New York Post",
+        "published_at": "2026-12-20T00:34:47Z"
       }
     ],
     "sudan-civil-war": [
@@ -113,6 +95,12 @@
     ],
     "myanmar-civil-war": [
       {
+        "title": "Burma’s Junta Leader Tells Rebels to Disarm While Chinese-Built Planes Keep Bombing Them",
+        "url": "https://www.thegatewaypundit.com/2026/12/burmas-junta-leader-tells-rebels-disarm-while-chinese/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-20T01:20:37Z"
+      },
+      {
         "title": "Manipur CM inspects Indo-Myanmar border fencing amid protests during Churachandpur visit",
         "url": "https://m.economictimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms",
         "source": "Economictimes.com",
@@ -139,56 +127,116 @@
     ],
     "yemen-civil-war": [
       {
-        "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-19T17:19:35Z"
+        "title": "Yemen’s Houthis reply to 130 Saudi Bombings with attacks on Power Plants, Refineries",
+        "url": "https://www.juancole.com/2026/12/houthis-bombings-refineries.html",
+        "source": "Juancole.com",
+        "published_at": "2026-12-20T05:15:48Z"
       },
       {
-        "title": "Qatar slams Houthi attack on Saudi power station",
-        "url": "https://biztoc.com/x/2e1d53209e2bd554",
+        "title": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities",
+        "url": "https://biztoc.com/x/445b580ffd2a87e1",
         "source": "Biztoc.com",
-        "published_at": "2026-12-19T17:04:48Z"
+        "published_at": "2026-12-20T05:12:55Z"
       },
       {
-        "title": "Yemen’s Houthis say Saudi strikes kill 7 in Sanaa",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/yemen-s-houthis-say-saudi-strikes-kill-7-in-sanaa",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-19T15:55:01Z"
+        "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+        "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+        "source": "gcaptain.com",
+        "published_at": "2026-12-20T02:39:09Z"
       },
       {
-        "title": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
-        "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
-        "source": "Naturalnews.com",
-        "published_at": "2026-12-19T06:00:00Z"
+        "title": "Houthi shelling kills 4 in Yemen's Taiz",
+        "url": "https://biztoc.com/x/937c196dbe395a31",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-19T23:03:01Z"
       },
       {
-        "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-        "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-19T05:22:54Z"
+        "title": "Houthis: All enemy ports in Red Sea to be targeted",
+        "url": "https://biztoc.com/x/8be236636d16256b",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-19T21:15:34Z"
       },
       {
-        "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-        "source": "OilPrice.com",
-        "published_at": "2026-12-18T21:30:00Z"
+        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+        "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
+        "source": "CNA",
+        "published_at": "2026-12-19T19:43:26Z"
       }
     ],
-    "south-china-sea-dispute": [
+    "south-china-sea-dispute": [],
+    "israel-iran-confrontation": [
       {
-        "title": "Cliffhanger vote set to oust Philippines VP Duterte",
-        "url": "https://www.westernadvocate.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/",
-        "source": "westernadvocate.com.au",
+        "title": "Israeli PM condemns violence at mass protest against his government",
+        "url": "https://www.ludlowadvertiser.co.uk/news/national/26833434.israeli-pm-condemns-violence-mass-protest-government/",
+        "source": "ludlowadvertiser.co.uk",
         "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
+        "published_at": "2026-12-20T17:45:00Z",
         "language": "English",
-        "source_country": "Australia"
+        "source_country": "United Kingdom"
+      },
+      {
+        "title": "French FM urges Israel to withdraw troops from Lebanon , slams settlement expansion",
+        "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+        "source": "al-monitor.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "EL AL WINS IN COURT : Passenger Whose New York Flight Was Canceled After Iran Ceasefire Gets No Compensation",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2639144/el-al-wins-in-court-passenger-whose-new-york-flight-was-canceled-after-iran-ceasefire-gets-no-compensation.html",
+        "source": "theyeshivaworld.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Tucker Carlson Says Trump, Stephen Miller 'Betrayed Their Voters' Over Iran War: 'Only Cared About...'",
+        "url": "https://biztoc.com/x/41bfeec93b7b79b4",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-20T02:54:40Z"
+      },
+      {
+        "title": "Israel’s new PM breaks with Netanyahu on Iran regime change ahead of Trump summit",
+        "url": "https://nypost.com/2026/12/19/world-news/gadi-eisenkot-not-seeking-regime-change-in-iran-say-israeli-officials/",
+        "source": "New York Post",
+        "published_at": "2026-12-19T22:25:05Z"
       }
     ],
-    "israel-iran-confrontation": [],
     "libya-fragmentation": [],
     "syria-transition-crisis": [
+      {
+        "title": "Foreign Minister Khanal meets Syrian President, calls for safety of peacekeepers",
+        "url": "https://english.khabarhub.com/2026/20/580103/",
+        "source": "Khabarhub.com",
+        "published_at": "2026-12-20T05:05:03Z"
+      },
+      {
+        "title": "Protesting Syrian Academic Freedom Violations based on Gender",
+        "url": "https://www.juancole.com/2026/12/protesting-academic-violations.html",
+        "source": "Juancole.com",
+        "published_at": "2026-12-20T05:04:54Z"
+      },
+      {
+        "title": "Syria and Nepal demand UN probe into deaths of peacekeepers",
+        "url": "https://www.israelnationalnews.com/news/439066",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-20T04:56:16Z"
+      },
+      {
+        "title": "Israeli Army Attacks Nepalese Peace-Keeping Mission In Syria",
+        "url": "https://peoplesreview.com.np/2026/12/20/israeli-army-attacks-nepalese-peace-keeping-mission-in-syria/",
+        "source": "Peoplesreview.com.np",
+        "published_at": "2026-12-20T01:58:26Z"
+      },
+      {
+        "title": "Shamima Begum and other women who left the UK to join ISIS 'must be brought back to UK or they face torture and murder' in Syrian detention camp, says human rights group",
+        "url": "https://www.dailymail.com/news/article-16382925/Shamima-Begum-ISIS-UK-torture-murder-Syria.html",
+        "source": "Dailymail.com",
+        "published_at": "2026-12-20T00:22:12Z"
+      },
       {
         "title": "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
         "url": "https://english.khabarhub.com/2026/19/580051/",
@@ -206,30 +254,6 @@
         "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl",
         "source": "CNN",
         "published_at": "2026-12-19T14:51:20Z"
-      },
-      {
-        "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-        "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-19T12:27:30Z"
-      },
-      {
-        "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-        "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-19T08:53:59Z"
-      },
-      {
-        "title": "Israeli artillery fire kills four in Syria",
-        "url": "https://punchng.com/israeli-artillery-fire-kills-four-in-syria/",
-        "source": "The Punch",
-        "published_at": "2026-12-18T23:39:52Z"
-      },
-      {
-        "title": "Peacekeeper deaths: Nepal Foreign Minister to visit Syria, Israel",
-        "url": "https://www.business-standard.com/world-news/peacekeeper-deaths-nepal-foreign-minister-to-visit-syria-israel-126121800376_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-18T16:49:54Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -250,12 +274,6 @@
         "url": "https://www.hrw.org/news/2026/12/10/eus-engagement-with-sahel-juntas-should-prioritize-human-rights",
         "source": "Human Rights Watch",
         "published_at": "2026-12-10T05:00:01Z"
-      },
-      {
-        "title": "Russian-backed Malian forces eliminate 35 terrorists",
-        "url": "https://rt-english.com/africa/649692-mali-russia-africa-corps-neutralize-35-terrorists/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-04T16:08:47Z"
       }
     ],
     "drc-eastern-conflict": [
@@ -274,37 +292,16 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
-        "title": "Rubio lays groundwork to deport Somali refugees from US",
-        "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
-        "source": "businessday.co.za",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T08:30:00Z",
-        "language": "English",
-        "source_country": "South Africa"
-      },
-      {
-        "title": "Somalia Parliament Speaker Accuses Kenya NIS Chief of Sheltering Al Shabaab",
-        "url": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
-        "source": "kenya-today.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T01:00:00Z",
-        "language": "English",
-        "source_country": "Kenya"
+        "title": "Trump administration steps up immigration curbs, fraud probes targeting Somali community in US",
+        "url": "https://m.economictimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-20T01:50:32Z"
       },
       {
         "title": "Somalia strikes kill Al-Shabaab commanders",
         "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
         "source": "Rt-english.com",
         "published_at": "2026-12-18T14:05:46Z"
-      },
-      {
-        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
-        "url": "https://allafrica.com/stories/202612160099.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T05:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
       },
       {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
@@ -369,15 +366,6 @@
         "url": "https://www.cbsnews.com/news/bodies-found-suspected-cartel-graves-near-us-border-mexico/",
         "source": "CBS News",
         "published_at": "2026-12-17T11:46:31Z"
-      },
-      {
-        "title": "Cartel violence targets another Mexican social media star",
-        "url": "http://www.texasguardian.com/news/279505625/cartel-violence-targets-another-mexican-social-media-star",
-        "source": "texasguardian.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T21:15:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -392,6 +380,12 @@
     "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
+        "title": "Articles On: Global Order, Investment Policy, Taiwan Peace, U.S.-China Coexistence, AI Chip Export Enforcement, Economic Performance, and Global Trade",
+        "url": "https://www.hoover.org/research/articles-global-order-investment-policy-taiwan-peace-us-china-coexistence-ai-chip-export",
+        "source": "Hoover.org",
+        "published_at": "2026-12-20T00:00:00Z"
+      },
+      {
         "title": "Trump calls China 'global centre of chipmaking' in slight to Taiwan",
         "url": "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html",
         "source": "Business Standard",
@@ -402,21 +396,15 @@
         "url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
         "source": "Digitimes",
         "published_at": "2026-12-19T03:25:09Z"
-      },
-      {
-        "title": "Trump calls Taiwan-made chips 'made in China'",
-        "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
-        "source": "DW (English)",
-        "published_at": "2026-12-19T00:08:00Z"
-      },
-      {
-        "title": "Trump: \"Taiwan already is part of China, so what's the big deal?\" [Dumbass]",
-        "url": "https://www.fark.com/comments/14297468/Trump-Taiwan-already-is-part-of-China-so-whats-big-deal",
-        "source": "Fark.com",
-        "published_at": "2026-12-18T22:42:08Z"
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "Since we live in Bizzaro World, Trump plans on visiting North Korea while threatening to pull troops from South Korea [Asinine]",
+        "url": "https://www.fark.com/comments/14297962/Since-we-live-in-Bizzaro-World-Trump-plans-on-visiting-North-Korea-while-threatening-to-pull-troops-from-South-Korea",
+        "source": "Fark.com",
+        "published_at": "2026-12-19T18:38:00Z"
+      },
       {
         "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
         "url": "https://www.dw.com/en/trump-kim-jong-un-meeting/a-80265667",
@@ -446,42 +434,9 @@
         "url": "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571",
         "source": "CNA",
         "published_at": "2026-12-19T01:30:18Z"
-      },
-      {
-        "title": "Trump Says A Meeting Will Be Scheduled ‘Sometime Next Year’ With North Korea’s Kim Jong Un",
-        "url": "https://www.huffpost.com/entry/trump-north-korea-kim-jong-un_n_6b25a837e4b0df74abc37515",
-        "source": "HuffPost",
-        "published_at": "2026-12-18T21:43:04Z"
-      },
-      {
-        "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
-        "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-        "source": "naturalnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Lukashenko explains his choice of ex - military official as Belaru Ambassador to North Korea",
-        "url": "https://www.sb.by/en/lukashenko-explains-his-choice-of-ex-military-official-as-belarus-ambassador-to-north-korea.html",
-        "source": "sb.by",
-        "provider": "GDELT",
-        "published_at": "2026-12-15T15:30:00Z",
-        "language": "English",
-        "source_country": "Belarus"
       }
     ],
     "india-pakistan-kashmir-conflict": [
-      {
-        "title": "India and Pakistan summon diplomats over border gunfire incident",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
-        "source": "freemalaysiatoday.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T12:15:00Z",
-        "language": "English",
-        "source_country": "Malaysia"
-      },
       {
         "title": "India needs military strength to prevent Pak-backed terror, preserve peace",
         "url": "https://www.business-standard.com/opinion/columns/india-needs-military-strength-to-prevent-pak-backed-terror-preserve-peace-126121801486_1.html",
@@ -495,8 +450,22 @@
         "published_at": "2026-12-18T08:38:24Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
-    "nigeria-internal-security-crisis": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Implementation of maternal and perinatal death surveillance and response in post-conflict Tigray, Northern Ethiopia: a descriptive cross-sectional study",
+        "url": "https://www.nature.com/articles/s41598-026-85153-z",
+        "source": "Nature.com",
+        "published_at": "2026-12-20T00:00:00Z"
+      }
+    ],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "Expert warns Nigeria to prepare for major cyberattack",
+        "url": "https://punchng.com/expert-warns-nigeria-to-prepare-for-major-cyberattack/",
+        "source": "The Punch",
+        "published_at": "2026-12-19T21:25:05Z"
+      }
+    ],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
       {
