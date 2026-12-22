@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:10:10.452Z",
+  "generated_at": "2026-12-22T00:47:16.678Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -301,16 +301,52 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Somali immigrants in Columbus brace as Trump administration targets hundreds for deportation",
+        "url": "https://www.wvxu.org/ohio-news/2026-12-21/somali-immigrants-in-columbus-braces-as-trump-administration-targets-hundreds-for-deportation",
+        "source": "wvxu.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T23:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Trump administration steps up immigration curbs, fraud probes targeting Somali community in US",
         "url": "https://m.economictimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms",
         "source": "Economictimes.com",
         "published_at": "2026-12-20T01:50:32Z"
       },
       {
+        "title": "Rubio lays groundwork to deport Somali refugees from US",
+        "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
+        "source": "businessday.co.za",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T08:30:00Z",
+        "language": "English",
+        "source_country": "South Africa"
+      },
+      {
+        "title": "Somalia Parliament Speaker Accuses Kenya NIS Chief of Sheltering Al Shabaab",
+        "url": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
+        "source": "kenya-today.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-19T01:00:00Z",
+        "language": "English",
+        "source_country": "Kenya"
+      },
+      {
         "title": "Somalia strikes kill Al-Shabaab commanders",
         "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
         "source": "Rt-english.com",
         "published_at": "2026-12-18T14:05:46Z"
+      },
+      {
+        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+        "url": "https://allafrica.com/stories/202612160099.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T05:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
       },
       {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
@@ -323,12 +359,6 @@
         "url": "https://english.gossiplankanews.com/2026/12/somali-airlines-returns-to-skies-after.html",
         "source": "Gossiplankanews.com",
         "published_at": "2026-12-15T04:35:11Z"
-      },
-      {
-        "title": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
-        "url": "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/",
-        "source": "Fair Observer",
-        "published_at": "2026-12-08T13:42:59Z"
       }
     ],
     "haiti-gang-crisis": [
