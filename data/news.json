@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:25:26.890Z",
+  "generated_at": "2026-12-22T23:17:43.332Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -175,7 +175,17 @@
         "published_at": "2026-12-21T05:45:00Z"
       }
     ],
-    "south-china-sea-dispute": [],
+    "south-china-sea-dispute": [
+      {
+        "title": "Cliffhanger vote set to oust Philippines VP Duterte",
+        "url": "https://www.westernadvocate.com.au/story/9411072/cliffhanger-vote-set-to-oust-philippines-vp-duterte/",
+        "source": "westernadvocate.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      }
+    ],
     "israel-iran-confrontation": [
       {
         "title": "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump",
