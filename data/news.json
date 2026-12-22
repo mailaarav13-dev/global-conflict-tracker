@@ -1,108 +1,60 @@
 {
-  "generated_at": "2026-12-22T00:47:16.678Z",
+  "generated_at": "2026-12-22T06:49:40.454Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Russia strikes ships linked to Ukrainian military (VIDEO)",
-        "url": "https://rt-english.com/russia/650381-russia-strikes-ships-military-ukraine/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-20T21:00:55Z"
-      },
-      {
-        "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
-        "url": "https://biztoc.com/x/1d59d0217ab830eb",
+        "title": "Ukraine: Russia launched 126 drones overnight",
+        "url": "https://biztoc.com/x/4db65b15596ce853",
         "source": "Biztoc.com",
-        "published_at": "2026-12-20T20:06:30Z"
+        "published_at": "2026-12-21T06:38:05Z"
       },
       {
-        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-20T16:46:28Z"
+        "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+        "source": "BBC News",
+        "published_at": "2026-12-21T05:14:59Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "France FM enters Gaza briefly , first for a foreign minister since war | World",
-        "url": "http://en.ammonnews.net/article/98395",
-        "source": "en.ammonnews.net",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T13:15:00Z",
-        "language": "English",
-        "source_country": "Jordan"
+        "title": "Israel’s Targeting of Doctors in Gaza: It is Time to Stop Asking Why",
+        "url": "https://www.juancole.com/2026/12/israels-targeting-doctors.html",
+        "source": "Juancole.com",
+        "published_at": "2026-12-21T05:15:11Z"
       },
       {
-        "title": "French Foreign Minister Breaks Gaza Blockade , Facilitates Humanitarian Aid Entry",
-        "url": "https://dailypioneer.com/world/french-foreign-minister-enters-gaza-says-netanyahu-era-blockade-has-been-broken",
-        "source": "dailypioneer.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T13:15:00Z",
-        "language": "English",
-        "source_country": "India"
+        "title": "Gaza: Israeli Forces Impede Aid near Shifting “Yellow Lines”",
+        "url": "https://www.juancole.com/2026/12/israeli-forces-shifting.html",
+        "source": "Juancole.com",
+        "published_at": "2026-12-21T05:06:23Z"
       },
       {
-        "title": "France Barrot says enters Gaza briefly , first foreign minister since war",
-        "url": "https://www.newindianexpress.com/world/2026/Dec/21/frances-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-        "source": "newindianexpress.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T13:15:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "Istanbul Galata Bridge to host Gaza solidarity rally Jan . 1",
-        "url": "https://aa.com.tr/en/turkiye/istanbul-s-galata-bridge-to-host-gaza-solidarity-rally-jan-1/4166014",
-        "source": "aa.com.tr",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T13:15:00Z",
-        "language": "English",
-        "source_country": "Turkey"
-      },
-      {
-        "title": "Israeli-backed anti-Hamas militias accused of abuses in Gaza – Reuters",
-        "url": "https://rt-english.com/news/650373-israel-backed-palestinian-militias-gaza/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-20T18:20:18Z"
-      },
-      {
-        "title": "Israeli drone strikes kill three in Gaza: civil defence, hospital",
-        "url": "https://www.channelnewsasia.com/world/israel-drone-strike-kill-three-gaza-6728231",
-        "source": "CNA",
-        "published_at": "2026-12-20T17:40:28Z"
-      },
-      {
-        "title": "Eisenkot, Lapid and Lieberman to meet with Board of Peace members over Gaza plan",
-        "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-20/ty-article/.premium/eisenkot-lapid-and-lieberman-to-meet-with-board-of-peace-members-over-gaza-plan/000001a2-93d3-d344-afb3-97fb59490000",
-        "source": "Haaretz",
-        "published_at": "2026-12-20T16:53:42Z"
-      },
-      {
-        "title": "IDF reveals how Hamas turned Rafah's civilian infrastructure into a terror hub",
-        "url": "https://www.israelnationalnews.com/news/439120",
+        "title": "Kushner backs Gaza demilitarization after Liberman's warning",
+        "url": "https://www.israelnationalnews.com/flashes/701010",
         "source": "Israelnationalnews.com",
-        "published_at": "2026-12-20T16:51:00Z"
+        "published_at": "2026-12-21T01:51:08Z"
+      },
+      {
+        "title": "Liberman gives Hamas three months to disarm",
+        "url": "https://www.israelnationalnews.com/news/439141",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-21T00:22:28Z"
+      },
+      {
+        "title": "Israel to use ‘all means at its disposal’ if Hamas does not disarm in three months",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/20/israel-to-use-all-means-at-its-disposal-if-hamas-does-not-disarm-in-three-months/",
+        "source": "The Irish Times",
+        "published_at": "2026-12-20T21:50:00Z"
       }
     ],
     "sudan-civil-war": [
       {
-        "title": "Sudan : Hamdok Warns of Famine in Sudan and Appeals for International Help to Save Lives",
-        "url": "https://allafrica.com/stories/202612210057.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T06:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Drone strikes near Sudan Nyala reportedly kill dozens ; rights group blames army",
-        "url": "http://www.batonrougepost.com/news/279515781/drone-strikes-near-sudan-nyala-reportedly-kill-dozens-rights-group-blames-army",
-        "source": "batonrougepost.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T06:15:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+        "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
+        "source": "Human Rights Watch",
+        "published_at": "2026-12-21T05:00:00Z"
       },
       {
         "title": "Drone attack in Sudan kills 13 civilians, rights group says",
@@ -169,73 +121,67 @@
     ],
     "yemen-civil-war": [
       {
+        "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+        "source": "OilPrice.com",
+        "published_at": "2026-12-21T05:45:00Z"
+      },
+      {
+        "title": "Houthi Attacks Are Fueled by U.S. Software",
+        "url": "https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/",
+        "source": "Foreign Policy",
+        "published_at": "2026-12-21T05:01:46Z"
+      },
+      {
+        "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-21T02:25:07Z"
+      },
+      {
+        "title": "Alarm briefly rings in Riyadh amid Houthi attacks",
+        "url": "https://biztoc.com/x/237fccbd7088fb23",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-21T00:13:25Z"
+      },
+      {
+        "title": "Houthis claim strikes on Saudi ports, oil pipeline",
+        "url": "https://rt-english.com/news/650383-houthis-strike-saudi-ports/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-21T00:05:09Z"
+      },
+      {
+        "title": "Houthis strike Saudi Arabia's industrial port",
+        "url": "https://biztoc.com/x/37a7a66222ef4a3f",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-20T22:56:12Z"
+      },
+      {
         "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
         "url": "https://biztoc.com/x/e9a54e1f13665ee4",
         "source": "Biztoc.com",
         "published_at": "2026-12-20T13:41:43Z"
-      },
-      {
-        "title": "Saudi gas facility hit as escalating Houthi attacks threaten Gulf energy trade - Investing.com",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=187114638",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-20T12:33:39Z"
-      },
-      {
-        "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-        "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-20T09:24:33Z"
-      },
-      {
-        "title": "Yemen’s Houthis reply to 130 Saudi Bombings with attacks on Power Plants, Refineries",
-        "url": "https://www.juancole.com/2026/12/houthis-bombings-refineries.html",
-        "source": "Juancole.com",
-        "published_at": "2026-12-20T05:15:48Z"
-      },
-      {
-        "title": "Saudi Arabia Suffers Another Big Wave Of Houthi Strikes On Energy Facilities",
-        "url": "https://biztoc.com/x/445b580ffd2a87e1",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-20T05:12:55Z"
-      },
-      {
-        "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
-        "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
-        "source": "gcaptain.com",
-        "published_at": "2026-12-20T02:39:09Z"
-      },
-      {
-        "title": "Houthi shelling kills 4 in Yemen's Taiz",
-        "url": "https://biztoc.com/x/937c196dbe395a31",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-19T23:03:01Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "Katz: US cancelled Iran attack when Eisenkot took over",
-        "url": "https://biztoc.com/x/0c75fe5b0685a3b2",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-20T20:52:43Z"
+        "title": "Fidan warns of global security risks if Iran war reignites",
+        "url": "https://www.hurriyetdailynews.com/fidan-warns-of-global-security-risks-if-iran-war-reignites-230808",
+        "source": "Hurriyet Daily News",
+        "published_at": "2026-12-21T06:26:40Z"
       },
       {
-        "title": "Katz claims Eisenkot blocked planned joint US-Israeli strike on Iran",
-        "url": "https://www.israelnationalnews.com/flashes/700997",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-20T20:48:31Z"
+        "title": "Iraq is showing Israel the lesson it needs to Apply in Lebanon",
+        "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/.premium/what-israel-can-learn-from-iraqs-moves-against-pro-iranian-militias/000001a2-9525-d92c-a9e3-dfa779620000",
+        "source": "Haaretz",
+        "published_at": "2026-12-21T03:04:50Z"
       },
       {
-        "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’ - CNN",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=187116632",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-20T19:12:09Z"
-      },
-      {
-        "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
-        "url": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
-        "source": "ABC News (AU)",
-        "published_at": "2026-12-20T19:02:13Z"
+        "title": "Report: Israel’s Eisenkot Breaks with Netanyahu on Iran Regime Change — Seeks Joint Strategy with Trump",
+        "url": "https://www.breitbart.com/politics/2026/12/20/report-israels-eisenkot-breaks-with-netanyahu-on-iran-regime-change-seeks-joint-strategy-with-trump/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-21T00:38:50Z"
       }
     ],
     "libya-fragmentation": [],
@@ -251,12 +197,6 @@
         "url": "https://english.khabarhub.com/2026/20/580196/",
         "source": "Khabarhub.com",
         "published_at": "2026-12-20T14:10:56Z"
-      },
-      {
-        "title": "Ankara signals rethink of Syrian migrants’ status amid return drive",
-        "url": "https://www.hurriyetdailynews.com/ankara-signals-rethink-of-syrian-migrants-status-amid-return-drive-230791",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-20T11:12:23Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -301,13 +241,10 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
-        "title": "Somali immigrants in Columbus brace as Trump administration targets hundreds for deportation",
-        "url": "https://www.wvxu.org/ohio-news/2026-12-21/somali-immigrants-in-columbus-braces-as-trump-administration-targets-hundreds-for-deportation",
-        "source": "wvxu.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T23:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Rubio’s State Department Says Somali Fraud Money Flows to Somalia: What the Court Records Show",
+        "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-21T01:40:33Z"
       },
       {
         "title": "Trump administration steps up immigration curbs, fraud probes targeting Somali community in US",
@@ -316,37 +253,10 @@
         "published_at": "2026-12-20T01:50:32Z"
       },
       {
-        "title": "Rubio lays groundwork to deport Somali refugees from US",
-        "url": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
-        "source": "businessday.co.za",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T08:30:00Z",
-        "language": "English",
-        "source_country": "South Africa"
-      },
-      {
-        "title": "Somalia Parliament Speaker Accuses Kenya NIS Chief of Sheltering Al Shabaab",
-        "url": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
-        "source": "kenya-today.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-19T01:00:00Z",
-        "language": "English",
-        "source_country": "Kenya"
-      },
-      {
         "title": "Somalia strikes kill Al-Shabaab commanders",
         "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
         "source": "Rt-english.com",
         "published_at": "2026-12-18T14:05:46Z"
-      },
-      {
-        "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
-        "url": "https://allafrica.com/stories/202612160099.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T05:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
       },
       {
         "title": "Somali forces kill Al-Qaeda-linked terrorist finance chief",
@@ -359,6 +269,12 @@
         "url": "https://english.gossiplankanews.com/2026/12/somali-airlines-returns-to-skies-after.html",
         "source": "Gossiplankanews.com",
         "published_at": "2026-12-15T04:35:11Z"
+      },
+      {
+        "title": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
+        "url": "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/",
+        "source": "Fair Observer",
+        "published_at": "2026-12-08T13:42:59Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -429,12 +345,6 @@
         "url": "https://rt-english.com/news/650366-trump-backlash-taiwan-china-chips/",
         "source": "Rt-english.com",
         "published_at": "2026-12-20T16:40:32Z"
-      },
-      {
-        "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
-        "url": "https://biztoc.com/x/45759a305eb882c4",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-20T14:58:49Z"
       }
     ],
     "korean-armistice-standoff": [
@@ -461,18 +371,6 @@
         "url": "https://www.dw.com/en/trump-kim-jong-un-meeting/a-80265667",
         "source": "DW (English)",
         "published_at": "2026-12-19T09:22:00Z"
-      },
-      {
-        "title": "Trump says a meeting with North Korean leader will be arranged next year",
-        "url": "https://www.thehindubusinessline.com/news/world/trump-says-a-meeting-with-north-korean-leader-will-be-arranged-next-year/article71834125.ece",
-        "source": "BusinessLine",
-        "published_at": "2026-12-19T07:16:02Z"
-      },
-      {
-        "title": "North Korea Accuses Japan Of Becoming 'War State' Over Ambitious New Defense Doctrine",
-        "url": "https://www.zerohedge.com/geopolitical/north-korea-accuses-japan-becoming-war-state-over-ambitious-new-defense-doctrine",
-        "source": "Zerohedge.com",
-        "published_at": "2026-12-19T04:00:00Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
