@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:04:33.738Z",
+  "generated_at": "2026-12-23T14:00:26.945Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -75,16 +75,46 @@
     ],
     "sudan-civil-war": [
       {
-        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
-        "url": "https://press.un.org/en/2026/sc16552.doc.htm",
-        "source": "UN News",
-        "published_at": "2026-12-21T23:01:19Z"
+        "title": "Sudan Inflation Hits 49 %, Food Prices Double",
+        "url": "https://www.riotimesonline.com/sudan-inflation-49-percent-november-food-prices-double/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      },
+      {
+        "title": "Arbitrary Detentions Target Otoro Civilians In Sudan Nuba Mountains",
+        "url": "https://www.eurasiareview.com/22122026-arbitrary-detentions-target-otoro-civilians-in-sudans-nuba-mountains/",
+        "source": "eurasiareview.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "World Bank announces additional 240 mln USD in financing to support Sudanese families",
+        "url": "http://www.bignewsnetwork.com/news/279517799/world-bank-announces-additional-240-mln-usd-in-financing-to-support-sudanese-families",
+        "source": "bignewsnetwork.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
         "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T19:35:52Z"
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T23:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
+        "url": "https://press.un.org/en/2026/sc16552.doc.htm",
+        "source": "UN News",
+        "published_at": "2026-12-21T23:01:19Z"
       },
       {
         "title": "Sudan gold mine collapse kills at least 30 people",
@@ -103,18 +133,6 @@
         "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
         "source": "Al Jazeera English",
         "published_at": "2026-12-21T15:48:12Z"
-      },
-      {
-        "title": "Parts of South Sudan face imminent threat of famine as peace deal falters",
-        "url": "https://abcnews.com/International/wireStory/parts-south-sudan-face-imminent-threat-famine-peace-139093251",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-21T15:22:53Z"
-      },
-      {
-        "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
-        "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
-        "source": "Human Rights Watch",
-        "published_at": "2026-12-21T05:00:00Z"
       }
     ],
     "myanmar-civil-war": [
@@ -326,6 +344,15 @@
         "published_at": "2026-12-21T16:31:19Z"
       },
       {
+        "title": "US military kills 4 in strike on alleged drug boat in Caribbean",
+        "url": "https://www.wxyz.com/world/latin-america-and-caribbean/us-military-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-while-3-survive-in-eastern-pacific",
+        "source": "wxyz.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Brave priest targeted by cartel assassins and ignored by his bishop begs Pope for help",
         "url": "https://nypost.com/2026/12/19/world-news/brave-priest-targeted-by-cartel-assassins-and-ignored-by-his-bishop-begs-pope-for-help/",
         "source": "New York Post",
@@ -342,6 +369,15 @@
         "url": "https://abcnews.com/Technology/wireStory/cartels-gunning-social-media-influencers-mexico-139031195",
         "source": "Abcnews.com",
         "published_at": "2026-12-18T10:58:38Z"
+      },
+      {
+        "title": "Cartel violence targets another Mexican social media star",
+        "url": "http://www.texasguardian.com/news/279505625/cartel-violence-targets-another-mexican-social-media-star",
+        "source": "texasguardian.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-16T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -433,13 +469,50 @@
     ],
     "ethiopia-northern-conflict": [
       {
+        "title": "Propaganda on Hyperdrive : Why Speaker Jaamac Feud with Kenya Cannot Hide a Military Collapse or an Unchecked Foreign Patron",
+        "url": "https://wardheernews.com/propaganda-on-hyperdrive-why-speaker-jaamacs-feud-with-kenya-cannot-hide-a-military-collapse-or-an-unchecked-foreign-patron/",
+        "source": "wardheernews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
+      {
         "title": "Implementation of maternal and perinatal death surveillance and response in post-conflict Tigray, Northern Ethiopia: a descriptive cross-sectional study",
         "url": "https://www.nature.com/articles/s41598-026-85153-z",
         "source": "Nature.com",
         "published_at": "2026-12-20T00:00:00Z"
+      },
+      {
+        "title": "UN chief voices concern over possible spillover of Sudan war",
+        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
+        "source": "news.webindia123.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-17T10:00:00Z",
+        "language": "English",
+        "source_country": "India"
       }
     ],
-    "nigeria-internal-security-crisis": [],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "Somali Speaker Attacks Kenya Over Al - Shabaab",
+        "url": "https://www.riotimesonline.com/somali-speaker-accuses-kenya-spy-chief-al-shabaab/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      },
+      {
+        "title": "Nigeria : NDC Alleges Attack On Campaigners in Lagos , Demands Arrest of All Perpetrators",
+        "url": "https://allafrica.com/stories/202612210065.html",
+        "source": "allafrica.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T06:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
     "afghanistan-governance-security-crisis": [],
     "ecuador-organized-crime-crisis": [
       {

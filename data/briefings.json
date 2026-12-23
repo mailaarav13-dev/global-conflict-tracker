@@ -1,8 +1,104 @@
 {
-  "generated_at": "2026-12-23T06:06:23.341Z",
+  "generated_at": "2026-12-23T14:02:13.669Z",
   "provider": "GDELT + Google News",
   "items": {
     "politics": [
+      {
+        "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:43:10.000Z",
+        "language": "English"
+      },
+      {
+        "title": "‘Two different worlds’: how neighboring eviction court systems in Louisiana lead to stark disparities for tenants - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHpxTG54dDF5a3RVSDJnZ0o4VFd5cEhDWThMUWw0Wi14QVBDNl9mNmdWRWp3Z2Y3aTFKZXVOalJVb3c1SmdPbHJsWDJUWEdhUUdLMlpwWlNsRzZ4dkZHckZOTEZMX3Zvc0hMVENyam54OUtYcFdORFNMbXJKRTlEU1hTbm8zb2xqOFJpdXh4akFoS21zTDZmV21CM19ORXhQ?oc=5",
+        "source": "The Guardian",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:02:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Canadian Supreme Court justice to deliver FSU human rights lecture - The Florida Bar",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYlA2SEk4aFZRNUV3dTVtWDV3UER0UkpUQzZENmJ6OHN1UGNjQXg0N1Bkdjhrdk13SnF2aG1GTzRYQ053SkhjSTU1NWpmY3hmd1RCYm9lME9zQlBnUEdrV0RWQmxvZXN3QktaUGZiNDJIb2lqNklwT2U0bEo2V3poZTFWMS02VlNFRWJ3aXh2c0NVSFpzeTRrRkVBSEcyNlRRdlJ5dnYyWnJwVjZOQUlIVVpLRzJHdw?oc=5",
+        "source": "The Florida Bar",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:18:16.000Z",
+        "language": "English"
+      },
+      {
+        "title": "North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions - North Dakota Monitor",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUlRVGRWYzVEYVZoSnNwRmlVTGhRalpEWkVhZ0J5Q1VSdGJIY1BmVWVfVVFTeWFMZzJlQncxYkpPay0tbF83VlE4YUZWWWw4MDRyUzk3LTVCX0ctVkt3bVdXRUY0QWxQUVZKcUsweUIyTjhOelVtNGhHUnBoMVFCUUJhMkdxc05nakpxTE1XeUI5R3hzcFNSYjZtODNDWXJSQVNsUzhrQW5OdndldVB0ZUlPUkFnQ1R6T25KcjN6TGRNcDFKZlU2SWhocnk?oc=5",
+        "source": "North Dakota Monitor",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:07:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Commentary: A funny thing happened on the way to the election. Voters decided Providence should be affordable. - Rhode Island Current",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOHhsQ1pTaXpzams1cThmZkhueTlmZHBjX3ZoU0d5b3owVkFZaDdkLWVnaGFZRWg3NmtpTE9VUE9Pall3eWtfOUpqNk5DYkZ4R1JEV1hhV0cxZXhsc0VQb3MyN2RlTnZ4VUYwcy1LN1doOHlIMXFuaFAwU3U3OGJ3ZXBfOGlJNVUzaHRpc2lBQkFPcTRUSGRUWENsQ3NWLUJnLWk1cGdOTUg4bW9DN2FtWGx2cm1VMXItUTQxdnItLWJkZWlaQWtuNXFPamNHcDFUeDAyV2Vn?oc=5",
+        "source": "Rhode Island Current",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:40:52.000Z",
+        "language": "English"
+      },
+      {
+        "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2VQN1BLcXdmUXE5TW1nN2Z4T2lMRkZXRVFjY1B2LW9tVE1NcE1NTmpMWjFFWFlvdjFXOGFzb1ZLNENLTEhSR2VZLVNKT3RlTmRPWTNJTXRWcFNSel9sTjg0TlNOUHNOemh4QkJNRHU2Rm5jOFpSaG1aVUcwOU50ZURzVFlxNzFadmdZb2RkNVMzU0JQTlVxbE02YWI?oc=5",
+        "source": "The New York Times",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:16:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm - NPR",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlQxNWxNMTFjTU9yUkQ5R0w1Z2lWUkNLTEhOZmR3SHVEUTI4c2FwNi0yeVR3QkliRktVdkJldHphMEctdEhlQzl6VkFSUzhyMjFjUVVMc0huR1lsVzN0NjJfd1pzZzBnaXYyUXJiWk83Q3VkQkxCS3RpY2NhQW1TTjlYVnY?oc=5",
+        "source": "NPR",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case - Ohio Capital Journal",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEJZVFRhZlRyN2JPbURtMWoyVEw4Y1kxVkdqT0RyV0hWa3dCZ1dvTHVyRzQwVzV3YUM5V3g0VUhRZmJaNThCUi13bEdzblRLSXVKUUczalJQNUVxeUxiY19QSlFKclVJUFdBZE1rZWRNX0JRZFM4aFdCeEZ6ZnNTNEt6TmNwbTZGOTRYdWNybW4talF2aV85REFPNkwzSndQYXhlRXpkNDhsSEFrRHRpUUptcUJKSWpSaTFvWXc3OA?oc=5",
+        "source": "Ohio Capital Journal",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:08:08.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cultural Heritage in the Service of Brazilian Democracy - International Council of Museums",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtU01rQWlMUXJsT1BFaVJLMFUySVZleG9ZS1FYUF9KUDZibXU3TVhpYUhMTFJVeHc1U05tSXVRVElkSUJJZHZpajZIanozaG1xeE5SZUVnWWk2eGtiaS02UXMyQWJpVkFKcGNUOFhSaGxpcGpQ?oc=5",
+        "source": "International Council of Museums",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:05:21.000Z",
+        "language": "English"
+      },
+      {
+        "title": "2026 Arizona Midterm Election Results - AP News",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5",
+        "source": "AP News",
+        "provider": "Google News",
+        "published_at": "2026-12-23T08:54:27.000Z",
+        "language": "English"
+      },
+      {
+        "title": "From Grassroot Forums to the Parliament: Dialogue carries community concerns forward in Sri Lanka - UNESCO",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTJscTFONGJkRmtxdG1VaDE4UFdPVWNwSTh6UzVjb3ZoYzgzT1VMX1pQR2doS1ZMbzVLTlRQR2lxTHpqdW9aaGN1STk1dHg1U1UzYnNjMUV0ZmYzWEtYb1J0VTU4YWRFS19xSnV2bS1vUjRvNDJUV2tFWEFpMEJ4S2hhWk94ZW5wN011TC1RNXJueVp5cHF1S0k3czQ1SWpsWHZjNDNEQlpYcnU4Um1hYmxBMHBZdG8?oc=5",
+        "source": "UNESCO",
+        "provider": "Google News",
+        "published_at": "2026-12-23T08:18:05.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Centre Question in Constitutional Democracy - www.iconnectblog.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGlSRzJrZ2ZJamZrR0N1QTU3U3hRRVowQUx5cVJtdEtHekpOakNHWUdZXzJiUkJkSnR3UmVFcE9XUW5QVDB1WnJQc1dJM1BQcHhwRFMyY01wQ21odEJGVmNjeGQwUDFaelFTVnBXeGlmTkFaMTVWakVoTzlzc1JEUnk4Yw?oc=5",
+        "source": "www.iconnectblog.com",
+        "provider": "Google News",
+        "published_at": "2026-12-23T06:07:07.000Z",
+        "language": "English"
+      },
       {
         "title": "2026 Ohio Midterm Election Results - AP News",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoRXFabEpDYThvalh6ektrQXRqYldZRzNvMzFBRTFrZDlablN2aTRvWkdoQi1QdUx2Z0ZMTUVxQ3BFUk1XUFA3LTNGOWtfS1l0N2Nhd25TZlZkZzRiZEE1a0JwV0lNN2M?oc=5",
@@ -18,143 +114,71 @@
         "provider": "Google News",
         "published_at": "2026-12-23T02:14:25.000Z",
         "language": "English"
-      },
-      {
-        "title": "California Supreme Court to Honor Late Justice Joyce L. Kennard - California Courts Newsroom (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMEFtTmloU3BhWUFXRWpvYURBM2RfcUtUS1pidU9tOEJnNDlsOXdnT3ZXUV80eHctUnFSS19hSVJNLUIxZHlzZUV0dDVHMmJsOG1EazViUHVzVkdWbFBDXzVwU1lUVkRSX0V4RUNfcElqUkw1Q05MM2tUb3NKWmtVQWhTTXZnQXMxc05EbzlLSlY3VTgteTNVYmFKZw?oc=5",
-        "source": "California Courts Newsroom (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-23T00:27:23.000Z",
-        "language": "English"
-      },
-      {
-        "title": "U.S. Senator Tina Smith’s Bipartisan Legislation to Honor Deceased Peace Corps Volunteers Set to Become Law - Senator Tina Smith (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3lSV2FJcHkxWWR6bUNjblM4WjM1YTB4RjN6SkY5bEhEU0pmaWpIaGU2VW9JVGstekN1RkQxdXVZWHU1ZEp5SU9jS3NxZ3p5cG1vRXl3dEtoak1XY216OFluUVQwclhfbEdxY19xSWR6b0FGWXk0VVNna0tkT0E1NHdzYzA5N0xXelgxRjV3bzQ0enlzX2UzSkxkVm1QQ3Roa1M5c01BbEYzVk5jVTRiQzBvTnhlRU8zUk1KN2V1TGhfM25uVDFMNjBxbVkxZ2p2?oc=5",
-        "source": "Senator Tina Smith (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-23T00:25:49.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRjNDTVBINVExZXgxaUt5Nzk4UG1lTW5sT2I5Yk9VZVpsdkhlN2RnZVJKSC1iX05mSEl4cHZNeDhNWUNKRDRUNk9kbndIa0NiMHo1SEtsVkh3dkRTNDJ3aG1TNG02cm9rd2ptdW95QTR5ajJGNHU3SGM0SnRRemZKRG9kWnJLQ2lhaEZHQVlBUVZDSk85V0ZRSG5n?oc=5",
-        "source": "The New York Times",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:26:43.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Hoyer: Democracy Must Prevail, and America Must be Its Constant Guardian - Congressman Steny Hoyer (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXMtczY2N2JGYXNndnczc0pqMFJDLVZZa09wVTBpWWZ6Zk45czgxWGRBSjJROVpNV3BNWEIwcU1FLVRlR0VyQ0pacTVjblhlbnd5LXI1Qk9PcllzcUJkelNrS1gwWnhIVVFWRDFQSjZGTWl5eFZITW9IVjBKSUhXalVEMzQyRjNGWnBrUWJ6a3dhQXZpYUpKbmtvdnhSVnR1LXo4a251dklraWtIMWdzS0hHd1dQQQ?oc=5",
-        "source": "Congressman Steny Hoyer (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:16:21.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Practice for Self-Government - Dissent Magazine",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qQnJWMGZRazdjaHlVU3FKeUZCelQyQjhTUVdiTnd0dlZRcDNMMHB3aFdsZDZOVk0wX2oyZk1XSFZ6MEpsbGdLSWQ2dDVMcTJDRGZqekpHV05DOW43YWl5NzM5ZUFlNDdZQzNQdHhOU2didDNzTGpRbjQ2T090aVE?oc=5",
-        "source": "Dissent Magazine",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:15:46.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Reps. Hiner, Lear Announce Passage of William \"Bill\" Burgett Memorial Highway Legislation - Ohio House of Representatives (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2lZcTI4TGpzWVhDTF9oN2xqdTZpcW5TNTZCQjJVbzJEMnBvTGE0dGM2LXVIc2FxTFhha3FHdGM1bzc0VGw0SUlNUVFNVHJxWHhPTGQyOWJiWFY2QzlEb05OYXhuRUVqX0prekFYck1MRmNLSGMwSGllWFMxT3dBMmVDdlBLUktPRVkteTFFbTF6X2R6dnFvdGpZMVRFeWpYX1FMRmFjUEROdUg4cWttY0YxMmZTUHhUcnplMVphTUZCX0FFYWwyR3gydnA0ODI1S1hV?oc=5",
-        "source": "Ohio House of Representatives (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:30:20.000Z",
-        "language": "English"
-      },
-      {
-        "title": "The view of Israel's new government from the West Bank - NPR",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3ROdUUzZGRZTVI0b0t4emdic01oZTB2VmVVMGdQU1VtelYwT0NBbXFxekpqTWVWMEFzWGI1NGhGUUtUM2FjSlNWWmpyc1NIY3FqT1RTLV9TTHFvaXdKejBwV2hvSWJsWXBzaVFaTWl2YUdJRE9WLUsxOUF6NHVDTGpiT3oyODVUUHpwMHRkREtDWUthYXJGOEROWXZQeGs?oc=5",
-        "source": "NPR",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:05:37.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump’s stages of election grief: From acceptance to denial - Democracy Docket",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakxfaDFlSFdmTVhjSlRSR3gyaDIzTldyYzhMSnF3N3ZMZFZiWUNQQUpiM3hlTmtpdEhzTS13SDBlc3EtOXoxbkRqYkk5elpGSzBkTkxzRVRoNzEtOEFGVHRTaElsRng1WWtaNkhpSms0ME02VERGckZBLVEwaFJtZ2VPSnlxWTdBZjMzcGotWU9TdVhON1NfVHBha3hhVGlTNUJXdA?oc=5",
-        "source": "Democracy Docket",
-        "provider": "Google News",
-        "published_at": "2026-12-22T21:46:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate - PBS",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWEJiMlpOdFdmSHhxNEhraXIyR1lmQVRMdHB4T19vT0RMQ0ZjeU9ERXBJTHpuSmxaMXpwWmhzWUdfbzFkSlduTnR2a1M4YmdrRnZfTHR3VWpqbTduRjNXbFNReUlYZU5nUVA3NU1NbGdEaDNjX1FCWnlaUUZlSzZDSUFQTUlYUE93S0JlOTA1bW9ZMjJmd29pM0ZzX3VxMS15WXZzRGpTaGJCVGtsZVhjamsyLWNDdFhFUFhreEstMENpZWpWdW1yV3NGZ0Z5enlQMGc?oc=5",
-        "source": "PBS",
-        "provider": "Google News",
-        "published_at": "2026-12-22T21:35:50.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Malliotakis Celebrates Passage of Medically Tailored Meals Legislation, Calls on President to Sign - House.gov",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdDRxRzZOU09nOGhhWmktWXhjbXJldWJIY0xvRlBuYktkaDQtRmdLdnpaUUU0b3NMRnJ1UTlFQ1ctNU1kQkJFQVNnWTVnbVMtV1BMVGZfcUc1WDJCRGQ0ZlFicHU3V05pZVRZQmQ0ZGp1OVZybnM2Tmp2cGREQ1YzOC1reC1pbkFiMHc1blZ1ajZEbmlCT2tfcWdUbTdGUzhXdVZacDJ5YnVaQ3FNT3Z4UmpmTW9PbEllcE9ieUpHcFJTdw?oc=5",
-        "source": "House.gov",
-        "provider": "Google News",
-        "published_at": "2026-12-22T21:16:17.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Liu And Medical Professionals Decry Hochul’s Veto Of Early Diabetes Screening Legislation - The New York State Senate (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0k4UWxUbnNoV1gwN1M4OW81U0dYTVItQjB2clM1RDBFYTY4OU5hbmFhT055VzBfMUhNRExGUHRKMUJxYm1HLUUxZlpZUlpZZk9SM2c4Z2ZnX2ljYS1HOVV0T2kwYlhPeE9BTmROTVhtZ2xCNkFORzc2SHN3LXB0d3NqU3ZIMGlKS1BDWFNYQl9vY3FHTDd0UlNMb1V2NFNuY29rV0N1MndlaXo0S0E1dEIzNjFITXB2dEVz?oc=5",
-        "source": "The New York State Senate (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T20:55:26.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Effingham judge quashes Dillie’s state House election victory, reinstates Hitchens - The Current",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZndoaE81dHZpOUdJYVFydHZEamxkS0paVzd5WWszNWJuSHRtbXBuMUJmV2lMU09GT0FFNnFncHpBQklMYTdiWmpJMVNWaDRqbFlJRkVFNWs5bUZYaWwwRnhxd21FWlJja2NhYUZNcV8wSklvMTFaaGxSNnE0Z1lVZGVRWXZETUZkb3c0VmxEVTVnYTZhVW5OZDZBcDQzYlpLdEcwSDdVMnhkbXFtVkM1Z0VTeWFtNEYx?oc=5",
-        "source": "The Current",
-        "provider": "Google News",
-        "published_at": "2026-12-22T19:45:18.000Z",
-        "language": "English"
       }
     ],
     "security": [
       {
-        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access - Microsoft",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3N1Y0tONFlCZ0w1RGRiR2Q4SVNYSmhjYkNUSzRlOTVjd0lrOU15QXc3RU9OT3M5djVOTlFrOWZzeGVpNllfNzZzdU51RDdvanV3RkQ3SldZeUoybTFCWnd6RWpCaF9nQnhWcWVWS0hEaXVxUHdYODdFb0ZhY3hHajFaYmdIZ0VUMUd0NWtvQjNDV3MwdndiajFjdmhRQVgtU0VpWWdjQTRiT3N3bGg1eFQ0SjhLc1lWZU4yRS11bUZleDI0MzJBMkp3UG9XNUNSVUE5VzFpZTIwelRKVTVtaEdnck1EWUpObktnNV9tRQ?oc=5",
-        "source": "Microsoft",
+        "title": "Rogers calls on Congress to return to pass critical military bill - Alabama Daily News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWnAzd3N2WTh1dXBXaS1udGcxcTJvb254NnpHYkJvR3g2ZW1YdHZ1VW1IdUVlQl9WaE85YnhveWFQMklabGE5MDhMWFlsUGZ5VVg3dGl0RTFnSXo2ZEZxeFdhYnBLLU9Tay1wZExXZ3lTNG1BaTB1aXFnSXVzbWkxTGtHQWx3TS1NZXJ3SjdDU2Y5SDlM?oc=5",
+        "source": "Alabama Daily News",
         "provider": "Google News",
-        "published_at": "2026-12-23T03:35:12.000Z",
+        "published_at": "2026-12-23T13:57:50.000Z",
         "language": "English"
       },
       {
-        "title": "Sponsored Content: Building Embedded Security Into U.S. Weapon Systems From Day One - National Defense Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEpFN0JxMWVPUUpDMEpYVVp1QmJ0YWEzWmQtZUVOTFJtTkljajFpdXpUNE4yZTBiYXpwRkE2RmppYzJBcGt3T01zSWlQMjNjLXRsR0dId2NtdEZFRW9CellHXzNzUzNaajNpdWtqZnJoN3dzQXNGbWVvc3pQTzdrdDJrNEsteU5IQUJPNFYtVHpxM1ZRM19NNnpmUUxuVXhzMFh2U2FnSnFOUERmd2FfRFZWVHpKNkF5OVliTG1JcENZZUJtNlEzRzFUN0tKQVJYWmJYdDFZdw?oc=5",
-        "source": "National Defense Magazine",
+        "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+        "source": "Reuters",
         "provider": "Google News",
-        "published_at": "2026-12-23T03:11:19.000Z",
+        "published_at": "2026-12-23T13:17:47.000Z",
         "language": "English"
       },
       {
-        "title": "Trump says no ‘immediate plan’ for military action against Iran after meeting with Israeli PM - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5",
+        "title": "Pension provider Fidelity says customer data stolen in cyber-attack - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2tmWVZJSlEwSUJrNEJLNV9ZaW1oVTZqU0FmQXl0aVpPQXBVMlR3WVlhMWlzaFcxbGRSYzFMVzFROG1EeVh1WnJZNWUzVXh5UEk3SEhZcW5teVQ3TFo0bTc3OXg4Z0xwOUJqSFV3UkFPblJFeXpzWDlvMk4wV1BPVDhwWmZTaE1XanJGM2hqWno1X1NNb1VhTVJLakxaa1RpaHlqM3hNa05UOFgyYWVV?oc=5",
+        "source": "The Guardian",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:28:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Doña Ana County says it was not consulted on proposed military base near Las Cruces - KOAT",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjloYkt2ZkgtMElDRDFuM0RHa2Jtc0Q0Yk1KTC12d2I4N2txSXpvOEtZY3N4bEJGaWw0blNXWVVyR3BNMTUzRUFaRUhPWEV1blRrV0lVYzI2bUo2UHhvX0hxNVl2NWxBZEhGaFlkbXl4eUI0MThTM281NzNIR3dGX0Nxa0hJOTdF?oc=5",
+        "source": "KOAT",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:27:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Russian strikes across Ukraine kill at least 10 hours before Christmas ceasefire - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
+        "source": "CBS News",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:13:10.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ukraine hit by ‘massive’ Russian attack before Christmas ceasefire - Politico",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDd4Zi03RmlDWVE5dFozQ3dhRHJEZUtRYlA4UTg5V0JjNjNZYUJ4T0Q4azFCYUFwN1BGT1VTcXMtcFFwNnR1eDJNamkzd1FNdGgxR3RQZllvaXdGbWFiempmNF81SF95cTliYkR6NkxyQ3J3QWFtTVBIajQ2cE9iNUtuNUJQMVhPQ040?oc=5",
+        "source": "Politico",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:06:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+        "source": "Al Jazeera",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:09:31.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkVuLTdSOGlLdEl5cXVlbHBoNDZrdUpiRkt2RllmRlFGcVZFTE9naVJ6dDJsYVFBWVNhZ3JYZTE5aHNXdGgzUlFiY1FOUTRUcDFfY0xFQ1RBeUZNUnhVdHRTSDhqcXlSOW1EcnRkQVMzbUsxODNna0hndFl5MldzMFlVZWNjRHV4WkFQRDNsOGhiZjZmUkZGQXRCeUF5VEU1RFRkV0hKUS0ydw?oc=5",
         "source": "NBC News",
         "provider": "Google News",
-        "published_at": "2026-12-23T03:10:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump says 'no immediate plan' for new military action against Iran - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?oc=5",
-        "source": "CNBC",
-        "provider": "Google News",
-        "published_at": "2026-12-23T02:46:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Defending against a critical JSON.parse vulnerability in Node.js - Microsoft",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
-        "source": "Microsoft",
-        "provider": "Google News",
-        "published_at": "2026-12-23T02:43:08.000Z",
+        "published_at": "2026-12-23T10:59:51.000Z",
         "language": "English"
       },
       {
@@ -162,235 +186,259 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
         "source": "BBC",
         "provider": "Google News",
-        "published_at": "2026-12-23T02:16:02.000Z",
+        "published_at": "2026-12-23T10:59:03.000Z",
         "language": "English"
       },
       {
-        "title": "US homeland security orders Somali refugees to leave country or be deported - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkhIVmltY0oxU3NhWHJVRkZtVnRmcWE1TGE0ZFUxUWd4Rksyc0ZhcWJDZmZJWGZ4Tmo2bnFOX21TZ3Y2QXRLNjVzdEJfMzU3b2NEckprcV8xS2gxY2UtaHlrcE01Tkl2RWdtM2dSbnNmaW02SVJrUk1DRWlSZEMxMkFGbmlnelUzZGNPajl3UThibkh5NVlmcEpmai13VzBpdF9lMQ?oc=5",
-        "source": "The Guardian",
+        "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3Q2U4TVpPcmZ6LUxOcHZSVWpuLXV2d21MNkdxdDlFVkkyeXNvb3BSZEdncmpYNXZhS0lhekUxdVZoeWNLUGEwbEVYUVJ4SGlrRl9xUTR1eXE3TTJtVWRkaHExT01FSE9YSnpkSmtqOXNwQ2JrOGwyQ9IBfkFVX3lxTE0zRVJ0N3RnTS10SEEwNUpWUHJrbm5VdURBVVV0azIyeXRpWC1RUTM1QmdORE9KalBkWHJCVzhrRlVZeFhnUE1ydnlIRjBnR3hjZmVna05tX3lGdndjQmQwNl9xTnRrLW91TnVsTXFNVUJ1eklVR3VSTHlPa0thZw?oc=5",
+        "source": "CNBC",
         "provider": "Google News",
-        "published_at": "2026-12-23T00:58:00.000Z",
+        "published_at": "2026-12-23T09:36:08.000Z",
         "language": "English"
       },
       {
-        "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-        "source": "Reuters",
+        "title": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+        "source": "WSJ",
         "provider": "Google News",
-        "published_at": "2026-12-23T00:52:08.000Z",
+        "published_at": "2026-12-23T08:48:00.000Z",
         "language": "English"
       },
       {
-        "title": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU4xZ1dRanFSQmRaV1h6cVlLWndEb25QMlZCRksyMGUzanlFNzVlMDNwbFhoSG92S3lwckI3bjNWODFVSFpVMWl1S3pLQnJhM0NmYUZuN0hwSHJoczg5RWF4RGUxcFNqMk56eThhLTdQd1hqdzFaYVlHekdyVXIxYnlpTWM3RHhKRGhJbWdtSHdYQnRaYVc5QXJjVTJ3SkpRTXpEdFRvSdIBrAFBVV95cUxPU1ZWbHJOVEliNFQ4c1ZMa1JqSks2WXJmLWJrWE8tSWt0cUI5MW9aNzliRDVRRDFYYnlvZURGUFhscVFramF2cUc5ZmI4bm95dWRNWV8wbXY2TThubGk4Q0hDYXJCbmhIVFBLNVJXdVpqRmZ3TlVVSzVfcExOR2dwWjliY3FGOWpLUFFpTWtNak43cFA2aWRQZXdGbjRCcGQ2Zlk4UkNaM1NLRTdV?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
+        "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran - NPR",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+        "source": "NPR",
         "provider": "Google News",
-        "published_at": "2026-12-23T00:45:50.000Z",
+        "published_at": "2026-12-23T06:11:14.000Z",
         "language": "English"
       },
       {
-        "title": "Csipisz the Military Working Dog Retires - Vandenberg Space Force Base (.mil)",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmszR2JRRlc4ZGxhN05qNVQ0aUFNRlZFenI3NXV5MDZlMlJYeWRIdk5XbUVMSEhuRGJ4T3dubWxkczUzcHBDNWM0SzE4ZGhyTVVDUnBvLVNadGVseTR0WnkzT0dPWE9zdmdEYUlCM1otLXZkUXpLVXB3M1l2QnRILWYxOHVHYnRDeTQ2RVRUNUNvU3hGS2lBTEh4cEF1ZU9FV1hsOWU3ZWJuZjFKM0dNVTRKTkFnMk0?oc=5",
-        "source": "Vandenberg Space Force Base (.mil)",
+        "title": "NYC powder attack suspect linked to 2 incidents in Manhattan - ABC7 New York",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzBBYjdnTEIwZWp2UjR0NUtPdmhXNlJWUkZWcWd0a2o4TjM5YzY3dGM4SFkwUG5sc2Z4OHVCbk8xSlFjLWQzNFBtY0FKZW1IMDAxVlVKVmd5aVBDekJGeXZvei1JdV9peTFCUlNjTDdGUWxCWEx1MmJrNTRROE1NeW5WelF6cGtfUHNibDNyVVJhUdIBlwFBVV95cUxPQllQbktaSktvMGxHNHlsSEgwNjFYamR6VXlodEVPUmxybkx5UlZ0Q3ZVQ09sSzJlMTJ5TGY4M2wwR1A0QXFZazBhdk5OSVhfWlQ4TWpGaUtHcjZxR09yU0M4SHBXdjNfeXlXQkRZS0hmbmVKV3YwQ1RCdFlJYWc0dFRDNkQ0VkJVaTd6UXRqbl83WVhDM3ln?oc=5",
+        "source": "ABC7 New York",
         "provider": "Google News",
-        "published_at": "2026-12-22T23:40:04.000Z",
+        "published_at": "2026-12-23T04:30:56.000Z",
         "language": "English"
       },
       {
-        "title": "More Ohio crime victims, families could soon hide their addresses - The Statehouse News Bureau",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGRLeG50Z1llSGNuY0h4OGw3R01qbzBVa2tUaVNuc25qUGh6R3Biai11dDc5LXNvU1J4bFk3MW4wSW55bDdaZ3BxNjBjMGNIelVaVWRpcDFwTjNBU2NUc1J5dkJFV2dXRWZTQ0t4dGk3VFVQYmluckRRQ1ZjVmo1eTl5NDV1QVpSM2JlX3EzRGk5aktKclFmaVJXVThnV3k0Tk1ZbU5wZUZySEFDcnJvaFVFNWp3SG96T2VIbWR3?oc=5",
-        "source": "The Statehouse News Bureau",
+        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access - Microsoft",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY3N1Y0tONFlCZ0w1RGRiR2Q4SVNYSmhjYkNUSzRlOTVjd0lrOU15QXc3RU9OT3M5djVOTlFrOWZzeGVpNllfNzZzdU51RDdvanV3RkQ3SldZeUoybTFCWnd6RWpCaF9nQnhWcWVWS0hEaXVxUHdYODdFb0ZhY3hHajFaYmdIZ0VUMUd0NWtvQjNDV3MwdndiajFjdmhRQVgtU0VpWWdjQTRiT3N3bGg1eFQ0SjhLc1lWZU4yRS11bUZleDI0MzJBMkp3UG9XNUNSVUE5VzFpZTIwelRKVTVtaEdnck1EWUpObktnNV9tRQ?oc=5",
+        "source": "Microsoft",
         "provider": "Google News",
-        "published_at": "2026-12-22T23:04:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Class 57 graduates from the Wisconsin Challenge Academy - Wisconsin Department of Military Affairs (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWFjWldhZHFIbkoxS1YwQjNGQlVJVUE4N1B1TWR4S3NwX29HdW5xTi1Nb01EZE91ZkRWODZncEo5cTBtOExyZ0VkRWljVmNkazZqYXAzSWkycTFzTVdRT2lrQzFOZ0loNjFTbGc1bXNmNWxKazUyS20tWTFCb1g1WA?oc=5",
-        "source": "Wisconsin Department of Military Affairs (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:59:36.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Carnegie Mellon Institute for Strategy & Technology - Carnegie Mellon University",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR0p2M0RrVW93XzBGSk80YURFZXhkdnd1ZWhKdXJIMnNsVkpROUUzWXZyZUFZS0FsVG1VUnVDNXoxdXNwY0ZKYW03VEdIUVVUNGlEZTQydGlNNW5Ndm5EZm5wdi1GT2Q5YkdUZmJqX081aXdWY09Tbm8tNVJmbnRBQ3FxX19SdXYybUFiWkR5LW1LT0dMa0wwbXQ1LWJXeDlnUmdnTUhEVXg2aDl1LUFsUXBRTklDQ2F3cnJndzFhbmVKREk5SW5YTEpOUmhtelB4dHpRX3AyaXA5WElPSlNfaw?oc=5",
-        "source": "Carnegie Mellon University",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:09:21.000Z",
-        "language": "English"
-      },
-      {
-        "title": "A year of excellence, innovation and service - Walter Reed National Military Medical Center (.mil)",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQmh4Rk0yNkVMaXBBZlBYRVc0UXBvUFRuVW5YNldhT3ljUG9UYjJxOXpIcHpjVXJLRVlyeVcxcDBPSVNPZzRSbTUzaEtMcF9ydHNPbEN3TnpKcWt3NFdoM1g2MzdiNTlhOEZud19ZVFhfaTNLOG8ydmx2VUJaakpIS29GR1hkMmgteDFxeW5KR1BZQmNQY21IdDhqaUxZbHFoZ0xqeE13YUk3VVE3UG53VlZnbC1BRk9LdHNncTgwTmVQSmY4bmZsMUZXU0tsYi1PWk5LNlJkcmxUN1RwVDNmejFn?oc=5",
-        "source": "Walter Reed National Military Medical Center (.mil)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T21:46:47.000Z",
+        "published_at": "2026-12-23T03:35:12.000Z",
         "language": "English"
       }
     ],
     "economy": [
       {
-        "title": "Reducing over-dependency: Europe’s trade diversification strategy - Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlBSVEh2X3RkUUl0QUtWdEZLVVhNblRPS25ORTlGY2hGV2M3WjZ3N3JjcGlfVVdwT25YM2xNZ21oUWV2V3ZFVjJnQ3FVX0ZQbFlXc1NaUmtiM1M4MkNkeWdmU1dhSlVHTGZJa1hGOEJucFItRENaRkVIemdzNGYxWmdoRVJsTWdBQmJ1UnMzV2I5S0J5TzhEaG9ENWVDU1NkSEh3MmFPR2p1bVBCSzk2OHhGczY?oc=5",
-        "source": "Deloitte",
-        "provider": "Google News",
-        "published_at": "2026-12-23T05:53:12.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Gold holds ground as markets await U.S. inflation data - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-        "source": "CNBC",
-        "provider": "Google News",
-        "published_at": "2026-12-23T04:46:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "The Moon is open for business: SSC explores how industry partnerships and innovation could - Space Force — Space Systems Command (.mil)",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkpibkRwTllMYzdNTXVFNEtKLTBiQ3lhZWJGVDZHSDJ3NlN4c1psQXhFX2tOUmZJM1Y4bW1hN2xNeDRILTA3bGNVODJrU09MUGpOR3NuR0pBZEdmODZfN0ZPdUxzYThQTk02Wm9MX3doMlhfWWdkWDEyNmZnTGdPQXZyeXRWVE5aeUZBTHdXU3FsMGx6NGQ0VzZxaXRPMGYyWnR4ZEhqRnp0ZHpQN01CQ1JBYXhpQnJnZ0xLZWo4SzlHRFlscDVNOGNWcmlIdk96?oc=5",
-        "source": "Space Force — Space Systems Command (.mil)",
-        "provider": "Google News",
-        "published_at": "2026-12-23T04:37:23.000Z",
-        "language": "English"
-      },
-      {
-        "title": "U.S continues Hormuz blockade, choking Iran’s economy - The Foundation for Defense of Democracies",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaDh1ZDJNbGhHNk5FcVVOWkpCVlRYbFZicFhkbjZ6UmxBUXkzVHN6eU4xTkVIajRZTGNBSDBESzV3SUxFd0FLVWY1OW9mdlJkVGZKb28zaWdNUmhIb3h3a0hwU29KX2hCU3dtbFpzWkE4ZmdocEZrYU95TUNiamdMMEJyQktYcTlFTzFxNw?oc=5",
-        "source": "The Foundation for Defense of Democracies",
-        "provider": "Google News",
-        "published_at": "2026-12-23T03:36:51.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Venezuela - Key Message Update: Persistent inflation limits purchasing power despite new public support initiatives, November 2026 - May 2027 - ReliefWeb",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2wyb3RGMHFvV0g0MVRpLWhWR3dHQnBIdXJfZFREaU55djlCWFpyWEh3cTlnbWwtX1N6bEhSWmszWnBWMG04Q1VnT0VmQXQyRVFBVjdhQ01xX2sySU1mX3R2dzZJRWJTaFZSVE9IX3VKa290QXZ1bERiQ3hEWVBlNURUWmpMVXF4Y2gwTnNqaWF0eG8yZzVsWS0xTFhadWFHYWVsQ2l1cjllQTBaYzJPLWttU0pQZ2NXRmNVOS0xNUNUbnUycFRJOXZrVnROVExYR1V1TS1jTGlmNGFMbWlObHhpWWduak5NMWZmR0JkYXJMd3pJVkJVNUdXVkdkX2gwRTJILXdFbURDZFFlUFF0clNnekJpeDFaNFlXSTdDdw?oc=5",
-        "source": "ReliefWeb",
-        "provider": "Google News",
-        "published_at": "2026-12-23T03:32:44.000Z",
-        "language": "English"
-      },
-      {
-        "title": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
+        "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
         "source": "Bloomberg.com",
         "provider": "Google News",
-        "published_at": "2026-12-23T03:30:00.000Z",
+        "published_at": "2026-12-23T13:34:18.000Z",
         "language": "English"
       },
       {
-        "title": "New report shows how NASA's Moon missions are impacting Texas' economy - ABC13 Houston",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ISWVDZnFwRDdubFA1RE94a1l3WUY0TTZwOXNiWUszZUVoMUVkMFlmdl85TXJ4ajBVbGdDdHVBUVNvWGJpRUFyamdNUEhiZw?oc=5",
-        "source": "ABC13 Houston",
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
+        "source": "CNBC",
         "provider": "Google News",
-        "published_at": "2026-12-23T01:17:35.000Z",
+        "published_at": "2026-12-23T13:33:39.000Z",
         "language": "English"
       },
       {
-        "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelBSUmI0T3RXV0FRTkcxY3U5N2tOS01ObVdyUnhFTjktdFZiV0ZvYzRtNVg3VjBMamV5MUlqOHYtQk1HaFM0VzR4ci1vQnE3VnRMN21hSGw3SmswQnhoMUhCMXVremM5ZE9wbUtWcWF4TVBRMHVEaWdhWjc0VVZ6XzNKb0diN1hrZUU4Z1dMT1JaZmVOeGJYUVFB?oc=5",
-        "source": "The New York Times",
+        "title": "Mexico’s Inflation Soars More Than Expected in Test for Banxico - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkl1dTBXSVp3TlRFMWFKVDZPUkV2Q1o5bk1DaFR4cWdoNHlxTUJWLWo5UklESDhnMjBzMmp5WkFpaUgtOGlvOUlocXBfeW9SbXRHQWFVbUlPRE9tSFlUeWFUTi1LeEdCdmNfcGxrMDVpX2hTZGR6UDdzcGlITkpYSFhmdTRRd0ozMktidVd6eE9FLVhwWTJyUENfRzl5QS1qWmdaZzMteG5ldDl0R283U3NaNXM?oc=5",
+        "source": "Bloomberg.com",
         "provider": "Google News",
-        "published_at": "2026-12-23T01:11:17.000Z",
+        "published_at": "2026-12-23T13:16:44.000Z",
         "language": "English"
       },
       {
-        "title": "First Jobs 2.0 - NorthBay biz",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93ZlZ5M0dzTHBoWDNYOWxpYjlVUk03NFJ2UWYyemJTX0pPYkpRbVp1S1VHbW1mNTBROWRSemRPdWgxcVFvUmo0UVpwT3hIdHRRTGVUcXRUN0dCbEtyblJuOXlEVDbSAWpBVV95cUxONTZFSE5hdlVkeDVpdmJaWXRhT1JPa2QxaTZTeUNEMGN5SjEzQ3RKbGxsemk5OU9BR3dHcDVPaGtHN081YTNwUGNJZmZyNE9ianU2YUdXRUtjTGRqNlpLUm1NQzZwN3Q1bFRB?oc=5",
-        "source": "NorthBay biz",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:50:27.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Goodbye, 2019: How 2026 Became the Hotel Industry’s New Benchmark - Blank Rome LLP",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDZSUjBMb3JRWGNpMHJXNU11RnZJTzVNY21GdUhzQUJKQnh6cmtabG5mVjdpMWc3WFB3UjFhb2lOOF9pTVhvNS00VzdKY3FLcjI3ZzNaRzhwV09PV1YtLTVxaUpBSjl1TjV6QWkyTGxDU293QkVLempvZ3hhd3NhZ2JsZE04Q2hoaG1Dc3FvUjVhbFZ0VVpzLXhCelVCYWI0anlkZ3hyQ1I?oc=5",
-        "source": "Blank Rome LLP",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:15:40.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Chastened by the US midterms, data center industry tries to win over wary Americans - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5",
+        "title": "Gold holds steady ahead of key US inflation data - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
         "source": "Reuters",
         "provider": "Google News",
-        "published_at": "2026-12-22T23:06:51.000Z",
+        "published_at": "2026-12-23T12:50:00.000Z",
         "language": "English"
       },
       {
-        "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent - AP News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
-        "source": "AP News",
+        "title": "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+        "source": "Reuters",
         "provider": "Google News",
-        "published_at": "2026-12-22T21:51:00.000Z",
+        "published_at": "2026-12-23T12:40:06.000Z",
         "language": "English"
       },
       {
-        "title": "In the News: Tyler Schipper on Holiday Economy - Newsroom | University of St. Thomas",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LWDRBRDNhNEpJcFBQdDNiTkVHMUtqRzhvSkJGV1V6cndNXzJXeWFmeVZxQllMT2dhSUpzR01KZ2lNV0xPUkVNQklucEVpYXEySThjN2w2cUYtdFlOQUpmRG1sTFdCS3F0clQ1enZmSmlxajl1OHp4TEVZcXY?oc=5",
-        "source": "Newsroom | University of St. Thomas",
+        "title": "Trump warns China chip curbs could force trade war, hinting at veto - Axios",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+        "source": "Axios",
         "provider": "Google News",
-        "published_at": "2026-12-22T21:26:42.000Z",
+        "published_at": "2026-12-23T12:34:33.000Z",
         "language": "English"
       },
       {
-        "title": "Intelligence and Financial Services Lawmakers Push Financial Services Industry to Urgently Embrace Post-Quantum Cryptography - House Financial Services Committee Democrats (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkVpTzZkSWlKMjZsUzA4QjlTTzdldC13b3ltTlFsWEh1dXM4ajdJcno0ZEJZQTBpNnd4d01XdldscG5lams0VEd1clF5V3B1Vll1NzhJMmhyZGFYbFpUUGM2c1hoazZHZkxubC13OG1mTXBNem5PbHB2X3M2U2g3d2d5N1NXZl9xQVNyS1hMSk8zdw?oc=5",
-        "source": "House Financial Services Committee Democrats (.gov)",
+        "title": "Brazil Inflation Breaches 5% Despite Hefty Borrowing Costs - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXJIMTYzbWZjdzIzVXJ2NlpSM1E1eVRNcF8xQWNVVlEyU2ZXNVc0akhIUEJsVjhDOHp3dVpmUDluUDVkaEZIcHZNRHhfT2xvdTZVR3hyc2NrZHZ0bE9ja25DRXdKV3liY3NmM1RKVEF6cmNfTHczSERwNTFKRVRSZkdKNTRsNVIzRWpKMWRZN2JBMjNlb29NMVZQVHhiT1M4V0gwcVdidDdXQXpS?oc=5",
+        "source": "Bloomberg.com",
         "provider": "Google News",
-        "published_at": "2026-12-22T20:11:14.000Z",
+        "published_at": "2026-12-23T12:33:35.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:21:27.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Stock markets diverge as Trump weighs chip bills veto - AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCRkFCdFdMOWswMFFhVFE1VnpIV3NtQmxCOWdaQmx2TzlsODh6SUUtQTJxM2gwc2NYblRWVnY4d2JodXRMTlVrdlJHWVM4T000RDM1bjRRSzA5aWtzejNzSGNiaUhaaFZkUktzMkdKVEJpUHdzbzlJbThXN3dyQQ?oc=5",
+        "source": "AFP.com",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:17:47.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Great Investing Expectations Are Boosting America’s Economy - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkp6U3RtZTFOWlozeWhkOGdlOFdhRTdsRmpNdUxFTEliVmltclBnMEdxeGprdVBlaHVNUFpFTjVLRHZHOU5ESXVwU19kVXVvNFNMVGNteFVucTJ4aEUwWmlUdmN1dDB2ZHZtMzJualdMZjZ3RWtCTWx6N2RkcmtZNUpZZnJVQi1hQ2hMdURDWkc2VEtSeEJ2WXl0Q3haVl9xUTc2Xw?oc=5",
+        "source": "WSJ",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:31:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "ProMarket’s Favorite Political Economy Books From 2026 - ProMarket",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUdZQVVqYUtRNXlpN0JPd3ZlWkJMOW5EbXB3N3dzeHAtV1p4RXNYX0pSMmUtNVl1TDBXZ0NNRHRNSFdMQkxVYURMdDc5SGVuYk5odjk0NU9kU0t5OFRVR3FXdzd0aTIwaFlDUFdTcVNXckF6eWlCLWJ4SUNLbHczZzlyT2xjZHBvdTlrMlJha0xPY3M4TkE?oc=5",
+        "source": "ProMarket",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
+        "source": "CNBC",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:06:04.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+        "source": "CNBC",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:57:33.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+        "source": "WSJ",
+        "provider": "Google News",
+        "published_at": "2026-12-23T08:58:02.000Z",
         "language": "English"
       }
     ],
     "climate": [
       {
-        "title": "3.8-magnitude earthquake shakes Contra Costa County, USGS says - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkVZRGFha0lOQnNjd2o4RlBnQ1MzSmxiVFNkd1pzVy1jUGJvNHpxVHNtNWVpaEVlV1ZERHFTN2hDelpzUTc1b3BCdjlDZ3N3OXBqUW1IQ2J4V05HTldHbmduZ1hnc210b1lPZmhLWDJNMkQ1bUdNeUJBNFpfUG5oV043OE1RaTA?oc=5",
-        "source": "KCRA",
+        "title": "Did you feel it? 2.4-magnitude earthquake hits Lower Hudson Valley, USGS confirms - FOX 5 New York",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTE11VnBfNkRLX0NMRHZwa3NPSTlqS0pyRmhlaWJUUnZOQVdhcmw5RTktUUtXaDItMFFSRFZoTUlieFdWWUZSNEI5bVhSZC0wTGlRV1JHV0FRVjVrX2h4VHRqVXgyXzFXOXRFOE41WGxKVmJIMmtvaVI0Z3A1X3JmdNIBhgFBVV95cUxPQ3VLc1hqa3FvRTdqQmJuYXp3U0hCT0ZYaENybTFaLWowcU1OYjBCUjNIM3FQeEhiT1IzV0tCb3o5R0hwc2tDNFlRUGU3WEw5UE1fZlVVWUVxY0xBbUwta1FVY0RydjItdjhxUWw1QTNCRGNsTFpOVUxYS2VDZmRESzhrSEVzUQ?oc=5",
+        "source": "FOX 5 New York",
         "provider": "Google News",
-        "published_at": "2026-12-23T05:29:43.000Z",
+        "published_at": "2026-12-23T12:39:13.000Z",
         "language": "English"
       },
       {
-        "title": "Heavy rain raises flood risk in Maine through Christmas Day - WMTW",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGpPSXhDUllRS2ROS0hPakNCX0RFcGExX3pxdk5Zb3pRR0FGT1FObklXZTZTd01vVUlRTVIzcVV3bHZ2bHFUSGRFTWpaRlZFLWpvZjRhWC1ibE9Id0JMMm5aZ01LWkkxMHV2WHNHTGpFNFNRU0dQWDNKSXlnaFg4Z2pIajd6clRnUWliMkNqMFZPWmd5aTVFa0J0b212Zw?oc=5",
-        "source": "WMTW",
+        "title": "Golf courses are flooding more often as climate change ratchets up heavy rain - Yale Climate Connections",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdERyeFZBdmp0NVVrU3ZOdU9nNGlVZU1iOC02TWJ5SkkyT3lqWFhrMDAxQ2IzTzNJVzVQLUNacm9IZ3dVcE5XX0pwenhjZmQxU0FoQU9mU0hZQVRVU1NuNzVuOW82VUpHY2ZuMFJwSXdRLXVkaUg3alE0YWJTMVFDZ2RBbGR2MVF0a3NsTi1SbFVLdjAwTXZvN1pVRUF0dEJzbjNFWWpnZGdOd1A3SlVPV0dtRjdJVjF5dW5VSkNR?oc=5",
+        "source": "Yale Climate Connections",
         "provider": "Google News",
-        "published_at": "2026-12-23T04:27:00.000Z",
+        "published_at": "2026-12-23T11:59:00.000Z",
         "language": "English"
       },
       {
-        "title": "Update: Seismic activity on Dec. 22 - 3.7 magnitude earthquake near San Ramon, CA registered - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JWDNHbVJ0OEY3UXUteEs5Z1U2bEg4RHVqQXJXOGZyc3JrcVYta01PWUJqdWdRak5ybGZraTNjaUYxYlUyOEFQOW5uUlllZ3ZZdVg4TktmTE9WdGU3Q3pFNDhTV2UtNy11cTZFMFJ3bUwzVUNJMkgwWjM4d0Q?oc=5",
-        "source": "Sacramento Bee",
+        "title": "Did You Feel That? Earthquake Rattles The Hudson Valley Overnight - Patch",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmxpcVpfREZhY05fcTF0ZHFudm1oMmJlR3FRMUlWWHpIemNQbWc2TmNLTWh1MXdoUzc1UlhCM0U3MkNZenZNMVlnZFYtSUxmMHNKTi1RUkxpWXBoUml2OGxvZVIzQ3N2RnQ1eFIteE5XOXFTajhSZkg4emZmUVVqZmFhMmZYanJnREt1YUwyUGRJd9IBrwFBVV95cUxQUGFJUmVKcnIzUXNoMkVZTU50R1BLLUQ2X3N0RUIxVmJCd3Q0UW1oZ3c3b1p2RjhzMmFIUVhGWGMtSUNTSmVsLVA0c09EMXBYLXY5WlZRVU5zcmFMMlNERFNScTVtZFNHcGNNOGhTelRvQWFzek1VWHkxTEpsdER3cVZTNWRCbjdYOTU4TjI5d3l2aWt1MGhQYS1HdldTZ1pqOEVERG9JaDZ4RmJXYk9F?oc=5",
+        "source": "Patch",
         "provider": "Google News",
-        "published_at": "2026-12-23T04:04:08.000Z",
+        "published_at": "2026-12-23T11:47:33.000Z",
         "language": "English"
       },
       {
-        "title": "The drought monitor map vs. Denver Water’s drought declaration - Denver Water",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0hGTkdtbHgtZ1dEOExPOXV5RDB4T1RXTVp2X01LUV95ZDViLVJROGlmZk1uaDkyd3VGSDVEM0EtR1NnaFMzNk1WMjgyRmJiQmw3QV9fWVZQX2ZDNkRScU9JaVZ0Yy1CMVk0Q3VxeFhjVERlbnp3TzY3SzFtdjZEVmlOVTRlX3JrazJMTzBDd21Jdw?oc=5",
-        "source": "Denver Water",
+        "title": "Did you feel it? Magnitude 2.4 earthquake detected in New York overnight - News12 | Westchester",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZDZPdEd1Z3ZGQ002QVd6VGZlOHhEd2EtbE9nYkdBYzIxV19JZWhmVExqeXk2aExSTW42OGpzQ0FBNnY4UDVSWkFHRV85bTFNR2JBbjRDRUNTdGN3TDV2M1I3ZTlmMktTVk1FanE4NWhCMDgyelBXSGZpMGxNS2RadFo2THowVjUzRHctRWR1dnB2VDI4YncycjlMRTRlNDh1b1pnVWZHaTlQeDktYVFiSlRoalJmYkhWRzN6UE5mRUFBUExiNXJxbHpKYTVRakZk?oc=5",
+        "source": "News12 | Westchester",
         "provider": "Google News",
-        "published_at": "2026-12-23T03:52:21.000Z",
+        "published_at": "2026-12-23T11:39:21.000Z",
         "language": "English"
       },
       {
-        "title": "San Ramon jolted by magnitude 3.8 earthquake hours after earlier quake - SFGATE",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80OHJVWnBNZXFfZVk1bXl6bWVOOEE3eE1jZVVHblFVUFlnZjhFZU5RcFlEdjUtNHF3aWkzSjBWcjdpRWRFbUZiQjJheDFwcjlvVjhLdzNvM09DY3hHUkh6MFh4d2JWUUIzSW9mY2FjNzNrcXlmdVFCNVN1SDE?oc=5",
-        "source": "SFGATE",
+        "title": "River flooding possible in NH during, after Christmas Eve storm | These are the rivers to watch - WMUR",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUhpUExaZDZPLWFOSGxoMFcyR2FUVFJLdmc2cWtRWk9RQThpaDNfUWtTRjhuWW9pcVVpN2JLUlZmaXNjUUhtTER6dnZRR25MT3ZXY2dYQktBMGVzeVduaEFuMXlpSG1fc29TcmE2Sl8tb0NMQnJiMXgtcnQ3djAyd0hnemVXVVU?oc=5",
+        "source": "WMUR",
         "provider": "Google News",
-        "published_at": "2026-12-23T02:11:20.000Z",
+        "published_at": "2026-12-23T11:34:00.000Z",
         "language": "English"
       },
       {
-        "title": "Magnitude 3.8 earthquake rattles California city near San Francisco, the latest along the Pacific Ring of Fire - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTAzcDRoZzBzLWNvem5TSUFhdlljeDB4dWlZMnRyampaekRQZlZXb3l3M1A4d2xoWXNWUHlSaGRzU3VFS3ZYelJMMG0wanJHWG9fZDFUb3hrTUk2c25xZGhkdmR6VjUxdE9HbDV2T2NManVmd2x1MGlFZW5YUVA1dEt4QTNtUExlWGkwaU5YdkxpNnpEYXBEWmxtREFXVGhOdEhPSlBIX2pFenPSAbABQVVfeXFMUEtyX2lLV3NvZVRMNHJwWjVtTnRUMFlJY3BrUHJKVFdSbHZfeWwtVENpNVpNaGlBZG1hUTZ3N01kM1RKcUgxZEV3N080QkhIa1lfRFZOMjEwM2d0OTJWUV9JUzVQXzVESFNYa0JEU1E1ZTNwWDRfY1VyMEUyMGVELVhFdTR5VWk1UUo5UzZ5RTdpSVNKNTU0Qm9UVGhYNEhhcThSTGR6VERPVW5sQks5VDA?oc=5",
-        "source": "FOX Weather",
+        "title": "Earthquake strikes New York early Wednesday. Where was it felt? - The Journal News | lohud.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkVlb0Frbl82ZG5lSHdzbE1zUHcwajRQVnFfa0xGbGNxdTNteTVRRzV2MElCenFGU1ZxdkJ1eVV2U1RpYmF0T2l2aV9IeUpUYVkzSDR3dDhJS2RJN3ZfLVFEQlR1WXdSeW9JT01mcmp4WWk0dTNRYUpOTUc4eXdTeTFWbUVQcnhISFhZVUNfbk9Ra2ZzeHk0WkxNMjhCRFpKT0lSTElVTTRiaE9GWEh0Wlp2ak0?oc=5",
+        "source": "The Journal News | lohud.com",
         "provider": "Google News",
-        "published_at": "2026-12-23T01:03:00.000Z",
+        "published_at": "2026-12-23T11:28:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Did you feel it? Small earthquake reported in New York's Rockland County - NBC New York",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWY5ZnZIWDU3bVRrYWxqTGM3VWxOQUsycXJMWVNac1NvMF9PNzFsUVFjZWRKWXhqOWRtVGtxQjR4dDhmNnZoMTJIYjZCZkNxZUdTbkFIZ05oeThXSHRKUFJiZU90LThRYUtNOWk0bWlhMmtWSGtYWmxQTGx0cWM3enlkTl8xal94Y2REVGo3ZEMzU2VuT2l4SmJLcmFhZ9IBpgFBVV95cUxNckRzOVk2am5zVmRtYzNNUmhiUW1aNjVEZmVyOFdDUjBKdzhReFlPWDJiMlEtaXNXcHVZT0JraGZnRWVrZ1M3SzhvNWxZVFRraHI4UVZzVXVhdWRueXlaaU5JTlBFY2ZvNEpKcC1tcWs0SzdnR3B0ODFvbC1EN2IySkE1OW10ZlJNNDdvc1hOWTNKb3E0OHlTMkdwZ2l1LXdQSTRGcVFn?oc=5",
+        "source": "NBC New York",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:01:31.000Z",
+        "language": "English"
+      },
+      {
+        "title": "FORECAST: Heavy rains bring flood risks ahead of Christmas - WSOC TV",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2Y3MmRZRTRVNUM4LVVwb01DZ3hVQjVTdFFuandDd3VXMTA1WEV5djBzSGNGRl9TR0k3VEgzR1hkaEc1VmFOQmswRzRHc000QUVjeGF5MWdEYWtxU3lXcGo5d0JWRlVxaDNSSEw1Y0hBRFRhbHc5cTZ5RlZnSlVIZ3djN1A5UjVoV1k5NmdWSm5SdkRuMnNSNkxpcG5JUWhMeXlmcVJrc1NyMG5iaHpPd2xaYWFkelBCcE5wUk92TTbSAdQBQVVfeXFMTkxOOHUwN2RPYXhWR0JnTDd0UHhoWlVobXR6Mk8zZjl3R0RRUUZfQzE5N05WeElZelE0cUstenhYUWNPOXY3OEwxMXdnTzBOVVFjb0Npd0hIY01rSkVQZW5iMXVLUnBwd0laSVBZZS12b09TY2pjYUJjWmg1UVlCeEZ5eEM5LTU5cDE4NjI5M1R2cjVkZzA3LU5hT3FUNzM0aU4tR0h4TktEMUZFQnBjRFF0N3BEeG84aGNwdXJiVWxzM1JVQXlFN1NZT3U1dW1iV2Jwank?oc=5",
+        "source": "WSOC TV",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:34:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Multiple rounds of heavy rain with flood watch in effect; risk for severe weather today - WSB-TV",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3A3dFhqMjRsQUpBdEtHVUc2eDJYdzNmQkhRdkpvODBDOUI4YXBrSjgtMHB4TG5RNFVwY2xCdGxnVlRBSTBRUk1iUnN2ZUFCaGR1YjVjV1lYTC1ETE14ZFQwRHhweHh5NV8yb2hnRXlodzhuYkRUTC1KWEwwdzd5ZXRIdFpXdmttOHBheFkxbl9oS0dGekQyNWxSZ0RjUzhQRjlxN1ZhUDNLazBUcFpQSEc4dVFKR25YS0tZdWNwcWNQX04zUGZRUWllVE85eEdCTjZB0gHnAUFVX3lxTFB0UUdOQUtKWnE4cy1Wa1NmRFFBTTdfT3FkcnlZOG9RbEZxTFBDTlJsYkdkRmdzTDFuLUZiY1BtLVFYa2tHWDR5V3dWZzN4cGpUQk5SbThqNk5uNGZuaFBLME9mY0UzWWdjQ010cEtIN3k0RlM0QmxqeVR6c1prcWtYUlVqc0VZdDF2a2V1bFBHY3MtQXVRREZZdGhOby1zQkNQTS1odTNfaU9Fc2VhelItei1tNjduWUlwWE5QSzJudTU3VldnWi1KSnVuQldDeXB4Y2EyenV5R0IxRTZhV1l5X3lkWGx5TQ?oc=5",
+        "source": "WSB-TV",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:20:54.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord - Axios",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDA0NTlITmhaaWdjN0libE9hMHhfQUJid2FLMFlLMG9NSVl0b2VFRTVaaVQtRXRjTW5JeVM2TWZheWFWUTZySW9qOUlmbnVFbHhwc0tUUmRmanRVV0JHT005TkZ1TEk1aU4zcWdRM3dHVWJzSmtJR1dXaVk4WUtqWENn?oc=5",
+        "source": "Axios",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:15:51.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted. - Inside Climate News",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HblJJTWQ4b0FRUFBCZ1hZNjJUT216Q0VXejNjOV9TNWY3ZlByQnJablJDblJfbHpaN2laNHNMeGMxRXdfbWtJMUdmYi00R2JuRjlJc0JXNlJOY3BMUk9odUdNdVdCVmJXRGw0QXRQUVJwRE0?oc=5",
+        "source": "Inside Climate News",
+        "provider": "Google News",
+        "published_at": "2026-12-23T10:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "How climate change is helping trees fight climate change - Grist",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDhCWEx0X0MyWTRhYm9yU0w5ajJIOEVHdzNYT1JLa2w4N21XcU91U1BXYmxudXRKM1NJNGpMQ1RNRjI0ejhSaHlERWxWcW1yR1JQbkcxbkRVSEtjbXNmLXdFc1RuSGJ3b0c2a2FBTjYxTHZKNElUcWpDNGc3cGtaTFlocGczQWhEMHBwVGtR?oc=5",
+        "source": "Grist",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:00:19.000Z",
         "language": "English"
       },
       {
@@ -398,63 +446,15 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVBPcjFrdHMzQ3JTX3NOMFhjZE9FNE1PNFFIZ000U2JjY0J1dXMtSXBwRTA0SGE0YU5TTWJYM0VKbWZ0MjlNd01Vc1hVbjVyd2oxM21fUV9NRlRibFNLYUZjNlZSMmR5bDgwWWRFLWg3RURCRnI2NG1zbTNDRzJyQUhwWWtUZUs1Q29TM1o2YmVsUjZKZE5RNk9fQ3VUS0JXOGNKcA?oc=5",
         "source": "San Francisco Chronicle",
         "provider": "Google News",
-        "published_at": "2026-12-23T00:43:05.000Z",
+        "published_at": "2026-12-23T05:39:29.000Z",
         "language": "English"
       },
       {
-        "title": "Economy up, emissions down: Climate pollution dropped 10% from 2000 to 2024 as economy more than doubled - Department of Ecology (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMTNnUUZZR0pPckNqZVhfTGxqc2pMd2RUeUQ5VWYxMDI3enFxOFVnbE1jLXVHMkhaQXNTek9xSU11bnlJR3JxRTdKZVpCVDdmelFyNmplOXBTbFNrRG16NlJkLTIzclVsQk9pYUdIdW93Unc5MzdIY1NEQmlJb2RET3ktMGJWMGc1WWpKOUhYTElvME81VzI5SjFURE1JSWpLTVFOMUtNM3p2T2pnc0ZwMm1Lb3NKMHh5ZDJ5MWEycUh3RlQzTlpPbklGNEd0aUJYTFlWT1dRaEJLd1o5aVlNRGhsMA?oc=5",
-        "source": "Department of Ecology (.gov)",
+        "title": "3.8-magnitude earthquake shakes Contra Costa County, USGS says - KCRA",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNkVZRGFha0lOQnNjd2o4RlBnQ1MzSmxiVFNkd1pzVy1jUGJvNHpxVHNtNWVpaEVlV1ZERHFTN2hDelpzUTc1b3BCdjlDZ3N3OXBqUW1IQ2J4V05HTldHbmduZ1hnc210b1lPZmhLWDJNMkQ1bUdNeUJBNFpfUG5oV043OE1RaTA?oc=5",
+        "source": "KCRA",
         "provider": "Google News",
-        "published_at": "2026-12-23T00:23:46.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Preliminary magnitude 3.8 earthquake strikes near San Ramon, California, USGS says - ABC7 Bay Area",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmpRVS1DQkF0QmRISkpZa3NmLXh5OTllMVFlZjUzVnpKck9SQkdjclp4RTU0Q2J2RGxKSHBpcTZ3VXlpTUZLZDVuNVVfcmVsNGlLYjF5cE5NN3JadWNnLXdqZHljbUdnTVlFZHNDZlE1YVRDcl96cG1XVi1rVDdHdTl6YTF5dXMyb0FZYTUxT0NTVXhFbFc4b2FuTDk5SXkzRFdmRHVyVjR1OGlVdVZF0gG0AUFVX3lxTE85bzZoOTY4WmZYQ0k0RDYtNGhkdHRTLU5QdjFxSGN2NWFscUYzVUFVQ1NScTBJdDdDczZLLW0ydEVmd3lJWjBCUF8wVjhYYUV4NENGNTJvRmdJR2NLRmJOMmtQQmJIeDVDWGV6OWdYcExlQUZOdjJycjNkNERaeFF5LUgyMFd6aEQ0S0Q3QTFhRUttUjR2ZzVYbkE1ZjdGSmdFRHczWFdQbjJqLUZCT1RnUmpDbw?oc=5",
-        "source": "ABC7 Bay Area",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:50:51.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Earthquake Swarm Rattles Danville, San Ramon As 3.8-Magnitude Quake Strikes - Patch",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0dIN3ZCZmIxM3pjVC1wZjNqWUUzUDRIZkFPajRTRWE2bWhoczNvWWQyeUlCY3ZYbmstdHdTdHpXT2lMV0FMRkNETzd4OFNvYnlvdlV5MFFTRk9SNFdVZXBxd3Voem9VdlJqLXd1bjhoX2I0ZG5vVXRiTkwzVE9mcjRmV1hvRjFPWGxUT2Nvak5RT1psSVlpM2dxaGVKcVHSAcMBQVVfeXFMUFRVcG5GampCUmlGNTlxSl8zTmxmUTJZblp3cmpmLTZ5T051dWxSMjJDcTc1SHRCeTYyZFE3bWlJQ3gtX1lEVE5xZTlKZ0h4cUxocTJkRWN4Ny1PQ3FubzNWSnhPOFY0d0xsb2Nya0tMYU0zMkJsa1lCUUNhLXJTNGozTXdJcnA3N2dORG1MUEJrTFFCVGl4amxzb1pqUEdNN0RtelBpUVlqRVF3S1NGU1YzT3hCOXhQdDE2US1sUmhMbFpB?oc=5",
-        "source": "Patch",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:45:38.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Magnitude 3.8 earthquake hits in Danville near San Ramon quake swarm location - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ09iYjJuVVhCb1NMcnB2VFNuYzU5Q3Jza3hmMktKWTA5TmRRWnl6dlNRajNQZHJzV0RDSjVtN0h5QTYxYXpUemxmRWJFdlluNFhGeThybmZDVmhvQ2hjM0ZiUFczQlpxa1NCeEZ2WEVQV1NiZlpJLWJIdXBWNnVYQlkza3VXaDJk?oc=5",
-        "source": "CBS News",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:32:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Study: Raising flood insurance subsidies for homeowners would save the government money - Phys.org",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z3RmU3NJZ1RKNWdDS09YZTVnUnlxNkNmU2JqM0VWaXF1c0V3R3RWSXo1NnNBWVZpWDNEbmVmdjh3REgybTZrdG0zQ1NwQVRNWnpHUXJsTjctUmpyTEpvLU9zUE5Gb281M1UzUE5R?oc=5",
-        "source": "Phys.org",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:40:03.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Nearly 100 volunteers gather in Lahaina to construct new playground at wildfire-impacted Paunau Park - Maui County (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02ZGh0a2Q3UVMwX3N1N19jWXpfWTN2Ry1WdXduVU5oRlREaWgyT1k3Slg0WnU0UE9zSXh6MGJaQnlkMnlGb1lQM3p5RUwzLTRWRHY1OXZnTHpUVTctUkphUkpiUQ?oc=5",
-        "source": "Maui County (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:29:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "3.8 magnitude earthquake strikes San Ramon hours after smaller quake - KTVU",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93eWxnU1RtN19UbXlvazFKZEFnNGZ5XzExTmpWd0R4ellzakRiZ0ZOVUdOQzUyb1JhMDNFR2NYTDFDcXM2TWJQYkN4WUNranVmZ0VFa1RDNzRqZ2owa1haXzVsd2Z3WWE5NVR1THVzVVpPRFZncHBIadIBfkFVX3lxTFBJN0JNSllVYXlWdzU1LVlWRGFlLXQ4dzEwSmlfOW10aTQ0N0dkU3BYRjdUNWtYU1NlVWh1b3BzUF81SUIybXpnNGh1RVBsT2plYk5namczNS11dlpmUkl6SjRXdGtKRVd4c2VvdlNjTHNrQXVUZEdRYVl5Tl9SZw?oc=5",
-        "source": "KTVU",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:00:32.000Z",
+        "published_at": "2026-12-23T05:29:43.000Z",
         "language": "English"
       }
     ],
@@ -574,115 +574,115 @@
     ],
     "technology": [
       {
+        "title": "The impact of artificial intelligence on the market: concerns on the horizon - FreshPlaza",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQblVuc0p6dnlCYUVvUEhNVjdPT0p4Wl9oQWtwTE11YW1Cd0VjX29Sc3F2VktvWHJpc28wVnpZN3dsXzdPZ09OYjUyVXlqRHlzMGQzaTV0YUVEOW5LU0tsUkw3bmV4Ny1kU0xKV0xRNWtldlViNVRYYlBmNlFlandzWkZySE14MWV2VFhTNllsRm9yRUZJQWd3SW9PN2RmUVdUakx5UmE1RHdVOWItb2RndE1QYWZrYWlfUVRreXBtQ0VjbW9oVE1mNFVNcmJodw?oc=5",
+        "source": "FreshPlaza",
+        "provider": "Google News",
+        "published_at": "2026-12-23T13:41:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cybersafety: What It Is and How to Protect Your Digital Security in Your Daily Life - Telefónica",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPczViRjlOeHFkSjJ4RlRlaWJMX3VnckMxV1dwNU5sSnZyWEdIaEJpQk80RHZUNTctQ1JYSzM1d3N4ZmgwR0JuM040SVZqM3JtU0k0NzU1blNrR3NsTmlQZXRxcWQxSHYzcExkcHdUODY0TEVLelpRMGVUQkVGSnhvZm5QcFZZOEthWEpN?oc=5",
+        "source": "Telefónica",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:32:38.000Z",
+        "language": "English"
+      },
+      {
+        "title": "SMX Applies Artificial Intelligence to Unlock the Industrial Potential of Recycled Materials - El Paso Times",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcHZ0dUtCaHN5ZVBFdTFNRVUtemp0MmRHU3h5cVAtUmpiY1EzZy1BZGhnYURadkhIRmZaNFFNdUxMN0VfZ0ZJSTkwVGZDQ25Rak5tR0xRUy1CSEF1UG9xUnltWkZ4NW1ZVUtqYTZOcmtWZUV2TEFCQUFNYnF6eHZ6SldDUDI4dmVhTGQ5ZkU3ZmE3RUhiUXBicnk5RE5KaXFpMGxVM0FuWVVxTGQ1WkM0MGpIaDkyb21zc3VqbVVVcWt2N0doV0t5eUJ2Tk9NdFRjYTd5Tm9ZbGdBbmFtRkJXeE53?oc=5",
+        "source": "El Paso Times",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:12:25.000Z",
+        "language": "English"
+      },
+      {
+        "title": "1 Monster Artificial Intelligence (AI) Stock to Buy Hand Over Fist Before It Soars 21%, According to Dan Ives - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQWtKLU1IQ2xHcFF4dkVIZzdua21GZUgwWDBvTkd5NkhZeXRqSnY0VHJYNHdDa0NGWllrV2FhR1ZrN2VaelVpNy1yRUNvVkVtUnBqRV9FWWdaVkp2WklGeFZFTTBYNmdGSG9Cd1czeHM3UXVQZ0w4RUhMWU45V0FUa0x4V0hGbTRSUzNMNTRUUEhtVkxUQ1RhTWRvYWl4NkFVa2Z1eVU3cWhHUUk2OWFsdm5WWnVsUHg4WWp2S3hUb1NMbU9MV2E4ZlU3YmFkTTZPbEFqeHZBdmwwekppX1ZJdHRn?oc=5",
+        "source": "The Motley Fool",
+        "provider": "Google News",
+        "published_at": "2026-12-23T12:00:02.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Genre Keyword: Artificial Intelligence (France) - Box Office Mojo",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHhNZlU4UzI5dDZvMDlRN3oxU2NlOGFOU2VjYU1LcThPUXp4dUU1Um4tVVFHa2R2ZWZoRTRnVHczSGQxUG9LZzctc3JlaVJnVU41enA4WXIxaXA0bEFESDAxaXlfYlM5MEE1clQ4RXRCa0lEdFBqWHhENEhzWWd6aXRWTmc?oc=5",
+        "source": "Box Office Mojo",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:36:56.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Engineering process plants as code in the age of agentic artificial intelligence - Nature",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UY1VMdElORS1aMW8tU1JFYTBXV2M4MU1qZWFKUENPMHkyMTNxd0VERU84cGcyMEIyRzRnZkZrNlk0blVIZFpNNXZTQWZFSmFBSFJCdlNPcXlSX0hJOVJB?oc=5",
+        "source": "Nature",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:22:16.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Is artificial intelligence destroying God's creation? - Florida Today",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzJtMk9jQWpJTDJWTVJHd0hzQURsd2tGemZfMVhTNnQ3dTBPNS1qMkNXdUlpM21uV2hXN0ZMVnVOcnNiVlMtbngya29lMC0xXzlPQVNFOXBfZ3VsaGVfaWlSMzNzb3J4LVBnT05mZmJ4R1lUVkdmTUxTUVJ1QWRnNWdBVXZjLXRFT0xZbVA2dzhFQXg0c3VRNnhPUllaN0dRQUVJTkNmdzBXWmJjZmJpY2pUc0ZHakxG?oc=5",
+        "source": "Florida Today",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:01:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "CNY business leaders on artificial intelligence: ‘It’s going to change everything’ - This is CNY",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd0YzanBFcVl2LUU3WEFqZnI3cUUyMUt3QWlSdzc5dFFOMzhoVEtvenZEbjBGZEpzRTFGamszTG01NnQ3TENwSS1FZGtQMXBFU0hGdlRWUHFBcEwzbm9RYkFZVnBYWnMyd205ZzNYVWRDdmZTbzJIdXg0TjJKYy01VUxEQk5qcURvbmVMY2ZvMHI1Wm1qMm04MGhsT1JKWjhBc002UXptOWpwelpVTTFhU0hUREFEZ0prQkJUMFBvd2wwZngy?oc=5",
+        "source": "This is CNY",
+        "provider": "Google News",
+        "published_at": "2026-12-23T11:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Data Centers Produce Pollution That Is Detectable From Space - Technology Networks",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLVBMN1Y1TFJOUE9qNjVfeHM2VGVKZk9ZbmdINS0zb0d3bWJUZU5uUWRNejVQNkoyeDdLbU15V3h3dXRjYVhjVTFKd09qOW5fMHdXR25QN2tmMkdZUkthd0hDZDJNUzg4ekdPbmo2Q3g1WHZsZndHMVNNY1JqMG92bDFwcEZJdV9ZXzhpb2g1Mk5TOWw4V2NjaU04SWJDMXo0dXRZcWVlQ0FzWGdLb0Y5eEVQYVBNUm9zM0tJZDZFOHozZw?oc=5",
+        "source": "Technology Networks",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:43:26.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027. - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjBoVFplSktBNVZNUVF0a1RIckZpa0NPNDBza2dFWWt3eW12QVMtSmVOcDA3dC1QVU01Nkl2cEh2NGd6amlhY3c0Qml4dWg2UE53Mk9NaDRKVTNQV3NISzEzSFljTzBBMVY0YVFnRy1ocm5sMHZha3VmWHJiNGt5VURZZXhUUEQxclEzOWZaQ2kzbmZzZjVFY2xtWUdwN0lZVGp1Q0RPMA?oc=5",
+        "source": "Nasdaq",
+        "provider": "Google News",
+        "published_at": "2026-12-23T09:29:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "How AI can fix clinical trials for cancer - WP Intelligence",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGh3SkVWTE9sejdyazhNckpkdXdXNm9LX01Zc253V053QzZCaE1JeVFrWWs0ekUwSmpfNm9SZU1SWkl6UzFDQThTU0RjYzVEM1I4aEIxdjZIS2NjUmQ2dk1LQkU4aWFzdUdPdGVLc2JoeEdsc2NidllmSVVQSGJwTnBhWDNJdE0tX284LWJETkdrYVJMYVNzc2E1bXh1cDFkRFdjZmJFTEg2aVh6Z0FMWC1B?oc=5",
+        "source": "WP Intelligence",
+        "provider": "Google News",
+        "published_at": "2026-12-23T06:53:27.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Instagram and Canva clash over where human design ends and AI begins - AFR",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEc0VVR3TFhWZU12clQ1UW1VLUt5dFRkV0RFQUJKUHVBOU5CREphc1h5RUtIcjZjNjlLNG1vQm5UZGktRDlrYXhqWGhSVkdITmp0Q09qQm9rTzFyQ0VmRld1S0EydmE5aXZteHVwRm9ldmFFeV9ONGFuTkNHaHM2bzRXM25wY0QzOXhmb0IybUZ2LU9zUVN3eWJWZXV6cFlfcFBJUDEyNnZCTlk5dW5laWF2UzVrdw?oc=5",
+        "source": "AFR",
+        "provider": "Google News",
+        "published_at": "2026-12-23T06:50:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "AI slop at Christmas markets is ruining my livelihood - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16YVlWV2syMHNpQ3BGTXVORjhxNWdNYm5BR2tRN1NQWFBHLXVNVU1jRHYzbHdrbEdvX0w2NkVtWFk3YzNYQmZXR3E4VWR2amo2c2pYaUE5b3BiaTQ?oc=5",
+        "source": "BBC",
+        "provider": "Google News",
+        "published_at": "2026-12-23T06:43:45.000Z",
+        "language": "English"
+      },
+      {
         "title": "ASML vs. Marvell Technology: Which Stock Is a Better Buy for 2027? - Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2Jlc3EtMWxSRDRLZmxTTkpLRlVLZTJvQ2puV1hpYTMwV0VJTlNYa2ZOaTRWYTJsRk95VkFXU2x2aGk0UkdraDZ2bVE4SVh3OHp3WTk5ZjNqUW0tUUVqdGZqZzAxbTJvUlRzb0NVUC1zdm11RFFpSHp6MUxMMFFfLWtOQXVCUWo3bVozNE55SQ?oc=5",
         "source": "Nasdaq",
         "provider": "Google News",
         "published_at": "2026-12-23T04:20:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "China warns of coun­ter­mea­sures if U.S. proceeds with AI export controls passed by Congress - Spectrum News",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzJyM2RZOXFub0tLbW5TUFVmVk93T0xIdy1YRjFrdHZXWjRmZGE5WDg3RXMxc1NvclR0OFZaTmxEc3Nmb2NNTUxRVE5yUWdqYlVkT1kzMkhmbDMwN2NJVHNTUFBDMDJGaVluZEl2Q1Z1akNFTFg5cFlhYlhYRXdNdlctOXBaUktrQzBrWUFFV3VXRmxyRWp6ZVFuQUxkN2FGZmtYc1dmeEh4Zw?oc=5",
-        "source": "Spectrum News",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:28:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Stratimus: Making artificial intelligence accessible - WATE 6 On Your Side",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWRLLVV0LVZiaHJPTkxtWEJVbS12ZmtEV2lJdFYtakNINDJyU0p2SHNGd3ktTUFmVElXcF81UlNTMGcxMVRBVTNxMWZwRkhPWjdlOXBHYl9SZ19tcTdYaEF3eVhlVUkwdy1tc0tpSmM5Qkl0ZDY0ZUhUT3VBUWxZNmVPYzlGQmw0YjA5RmRBc1d2UQ?oc=5",
-        "source": "WATE 6 On Your Side",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:22:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "TSA looks to orchestrate airport checkpoints using new “super intelligence” platform - Federal News Network",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUWRzeGVKRHlXTVZFMmlzTmNoREtJX3hvSE1ocEU1UFFkMERLcFFQXzM4MXdzaEIxT0tTeTNack8zSzhFQlFQcENxYzFIZEF5VTUxZ3lsUjBIdFpEb25VM1dhc0ZuMGJveTVhOXZPSExBbWtjbEctTndKVk05SmNsTzJmMU1Pdmxjb3RtekhFUlhTTHZ4V1djMUlvX2hpSXJWM0ZjdVRIcm9ja0ZOYTVkc3pKSi11clZIMEM4d0VVcmZ1U3RmX3F4enRkSGFDb05XbElNTQ?oc=5",
-        "source": "Federal News Network",
-        "provider": "Google News",
-        "published_at": "2026-12-22T23:19:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Video How artificial intelligence shaped 2026 - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kWFg3dHRkMGMxSXVnOFNzUHpDamMzQ0ltTTA2eDJ0WmtKYUxISFBIR3dRQWI0SjNHdC1ZZnBSV3hLNlIzeW4tckx3NHU?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "provider": "Google News",
-        "published_at": "2026-12-22T22:22:57.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Tennessee considers AI-powered classroom pilot as state looks to expand artificial intelligence use - News Channel 5 Nashville",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzZwUC1XRVRSTHFNWm1ZS0JlRlhMTXh3VnZ2V1VrY0dTRFVVMW5Dc3VDWVQxSndHUHJwUnJaaDd2dTR2dWF4WmQwNUNGMl9nTFRNcVZuZ2RPMy1yTEFkcE14aUtZdlFzNXZCdUJkVVB4RUVfQXlRZ1hCa0N5TXdZWXptNThaRlFBVG8wcG9ITlRzZUExNEdrSjNjSTVXdVFjc0xOTWRLVlF4SmdtdHY0MVNOX3QwcEpzakZOcHBwV2tsT0E3VVQyQk5NalYtZw?oc=5",
-        "source": "News Channel 5 Nashville",
-        "provider": "Google News",
-        "published_at": "2026-12-22T21:14:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
-        "source": "The Motley Fool",
-        "provider": "Google News",
-        "published_at": "2026-12-22T20:30:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "MIT community members elected to the National Academy of Inventors for 2026 - MIT News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFXdWZvS1hXTHk0dVJlSUxsc0JNV1YwLWlMM2cyb3pYWXFxWk9aU1N5VDJTVDY2Mzg3QjlMVUo1d24ySzJRLV93UUloOGhHUlE2bmVHRUF1SlRaZW9TSEFIM29RVTVUdVZTR0RzMVgzemJKdWJQZ3BtRnFkdmtGb25oRUszdi1fMUN0ZEtfZnI?oc=5",
-        "source": "MIT News",
-        "provider": "Google News",
-        "published_at": "2026-12-22T20:15:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UAH Launches Quantum And Artificial Intelligence Hub To Advance Research And Innovation - Huntsville Business Journal",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWFDWmQ0XzNaR1ZiZ1hFaUFXVkJ1SFFaRHZHbWY4M0VGYW03N3FFVDV2eS1rM2x2anpvX3dEY2U5NVdISEo0cFVZMnl3V2RxaW1RblpVQXltbmxaX0phSTJ0Z2JkYnlhRkM5UDRvQk5pUmFrek9yd1k3WkstaUFWVk5GelF4TFVrelNVNnJCZk0yWnUyVjJkT3pscFZOUlllbm1lWFZ4cmgwQ0dIWXNSVUVWREhndkJ1QzNlRVlFQWhRUFpYSWQ3WHRYTllxSmxMNWtfR0Z0OVJ6Zw?oc=5",
-        "source": "Huntsville Business Journal",
-        "provider": "Google News",
-        "published_at": "2026-12-22T20:00:26.000Z",
-        "language": "English"
-      },
-      {
-        "title": "artificial intelligence glasses AI glasses - Florida Politics",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
-        "source": "Florida Politics",
-        "provider": "Google News",
-        "published_at": "2026-12-22T18:39:45.000Z",
-        "language": "English"
-      },
-      {
-        "title": "U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence - Inside Privacy",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRFU4dERIQ2t1WjB2OHQ3YlAzbk80bnJMeHM0X2JBU0lXLUYxZmVQQnpyMEVTMDhDLUlqOUxTUFlVZEdOckVmcWFFTXU1S2w5cFBvU1NrR1VTREE3czN0WjhqWk0tMzh4eWtraFBpVGQ3X043LWhSU0pfOVFBYmY2QzNybHA0Q1ZCYkxTUVVJODJsSmJPSHZUaUhWczZmMmRSRW5mMmNNbW02b2FsN2RyakZCbmY4R1pMR1lYQ2Y3NDdWUmxoa2ZrdlRvejhHMXlQWXpNU1FfTzhhXzNsM2tfa1ZvaXVtS0M0d2NJaXpScmd0WEJ4Y2FBWnJwVTAwRHJGY1JyM2RtQmdjMW0tQXpV?oc=5",
-        "source": "Inside Privacy",
-        "provider": "Google News",
-        "published_at": "2026-12-22T18:35:01.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities - StateScoop",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
-        "source": "StateScoop",
-        "provider": "Google News",
-        "published_at": "2026-12-22T18:13:51.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Artificial intelligence banned from Ohio State Fair 2027 Poster Contest - FOX 8 News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQlZZcWh1NzJPY1hjY0RtbDVvSExIVlVlZjNTUEJiZHFoaDJqaVY0Y1NFZzFLRmpKMllla0w4Y3RwbUp3Z1A2LXpIaEhlSXp6bDU3Xzd6S0J2NzQ4XzRtQXFMa21HcUk5a3dGS0x4RVVqVWhOSG1BQ1doSDJxN09GMUQteldLcl9WX2lKNUYxaVNHYm83R2U3YUp1bDZWaEJTR3E3UmNZcw?oc=5",
-        "source": "FOX 8 News",
-        "provider": "Google News",
-        "published_at": "2026-12-22T17:50:06.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Artificial intelligence and immigration law – it’s going to be wild - ARLnow",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVJfVDU4LTUtTXdHTVVOS21uX0QyellEcGNFcXlDSkhFRVNXdk1zRHk5RTJwVnFjYzJnRjdEcWludXNQRk1IYlpRemNieWY0Z3prbE5mSU1yX2ZTLXMzcVpQQnQ4VEN2ZXNudnM1Qkc4UmtqWXEzQ0VRdUstdjc3SktEdzQxOVpOekVGV29EdURmSGVmRHRoVDctNFFGb1I3c1ZlVi1Wcw?oc=5",
-        "source": "ARLnow",
-        "provider": "Google News",
-        "published_at": "2026-12-22T17:45:00.000Z",
         "language": "English"
       }
     ],
