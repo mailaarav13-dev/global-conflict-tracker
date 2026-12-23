@@ -1,85 +1,91 @@
 {
-  "generated_at": "2026-12-22T23:17:43.332Z",
+  "generated_at": "2026-12-23T06:04:33.738Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Overall health of UK reserve forces 'remains poor', military review says",
-        "url": "https://www.bbc.com/news/articles/cjdxx6p9x7d9o",
-        "source": "BBC News",
-        "published_at": "2026-12-21T19:16:01Z"
+        "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+        "url": "http://www.reflector.com/news/national/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article_82781c85-ceee-5260-b7c3-09fb0e595a93.html",
+        "source": "reflector.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T18:15:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
-        "title": "Russian drone attack in Ukraine destroys Orthodox church dedicated to Mary",
-        "url": "https://www.ewtnnews.com/world/europe/russian-drone-attack-in-ukraine-destroys-orthodox-church-dedicated-to-mary",
-        "source": "Ewtnnews.com",
-        "published_at": "2026-12-21T18:32:06Z"
+        "title": "Kremlin hopes for trilateral Ukraine talks after New Year holidays",
+        "url": "https://aa.com.tr/en/russia-ukraine-war/kremlin-hopes-for-trilateral-ukraine-talks-after-new-year-holidays/4167695",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T18:15:00Z",
+        "language": "English",
+        "source_country": "Turkey"
       },
       {
-        "title": "Ukraine’s Elina Svitolina on the War, Her Mental Health, and the Separation That Shocked the Tennis World",
-        "url": "https://www.vogue.com/article/elina-svitolina-interview-2026",
-        "source": "Vogue",
-        "published_at": "2026-12-21T18:23:47Z"
+        "title": "Russian stuff blowing up : Russia reaches 1 . 7 million casualties",
+        "url": "https://www.dailykos.com/stories/2026/12/22/800145317/community/russian-stuff-blowing-up/",
+        "source": "dailykos.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T18:15:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
-        "title": "Palestinian doctor seeks to vary bail to attend son’s funeral in Russia",
-        "url": "https://www.irishtimes.com/crime-law/courts/2026/12/21/palestinian-doctor-seeks-to-vary-bail-to-attend-sons-funeral-in-russia/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-21T18:03:44Z"
+        "title": "Drone incidents : Romania has scrambled military aircraft 117 times in 2026",
+        "url": "https://sofiaglobe.com/2026/12/22/drone-incidents-romania-has-scrambled-military-aircraft-117-times-in-2026/",
+        "source": "sofiaglobe.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T18:15:00Z",
+        "language": "English",
+        "source_country": "Bulgaria"
+      },
+      {
+        "title": "How Putin is managing Russia’s losses on the battlefield in Ukraine",
+        "url": "https://www.cnn.com/2026/12/22/europe/russia-ukraine-war-soldiers-deaths-putin-approach-intl",
+        "source": "CNN",
+        "published_at": "2026-12-22T05:01:21Z"
+      },
+      {
+        "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says - AP News",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187126616",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-22T03:53:10Z"
+      },
+      {
+        "title": "Ukrainian drone strikes send Russia’s oil production plunging to 23-year low in major blow to Putin’s war machine",
+        "url": "https://nypost.com/2026/12/21/world-news/ukrainian-drone-strikes-send-russias-oil-production-plunging-to-23-year-low-in-major-blow-to-putins-war-machine/",
+        "source": "New York Post",
+        "published_at": "2026-12-22T01:13:48Z"
+      },
+      {
+        "title": "Poland detains four suspected of Russia-linked arson plots",
+        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-22T01:12:23Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
-        "url": "https://biztoc.com/x/8ddd7b38d0fe0a0b",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-21T19:13:54Z"
-      },
-      {
-        "title": "IDF strikes Hamas' rebuilding efforts, eliminates weapons smuggler in Gaza",
-        "url": "https://www.israelnationalnews.com/news/439209",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-21T17:54:00Z"
-      },
-      {
-        "title": "French FM enters Gaza, claims Israel lifted blockade - Israel National News",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=187123166",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-21T17:33:12Z"
-      },
-      {
-        "title": "Eisenkot aide to Arutz Sheva: Israel will use force in Gaza if Hamas won’t disarm",
-        "url": "https://www.israelnationalnews.com/flashes/701081",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-21T17:03:42Z"
-      },
-      {
-        "title": "Israeli shells hit UN warehouse in Gaza killing 3, authorities say",
-        "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319",
-        "source": "CBC News",
-        "published_at": "2026-12-21T17:03:39Z"
-      },
-      {
-        "title": "At least three killed after Israel shells UNRWA building in Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T16:01:21Z"
-      },
-      {
-        "title": "From Tehran to Gaza: The high stakes of Eisenkot's first meeting with Trump",
-        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article-magazine/.highlight/from-tehran-to-gaza-the-high-stakes-of-eisenkots-first-meeting-with-trump/000001a2-983b-d738-adb7-fe7b61290000",
-        "source": "Haaretz",
-        "published_at": "2026-12-21T15:53:14Z"
-      },
-      {
-        "title": "France’s top diplomat becomes first foreign minister to enter Gaza since war began",
-        "url": "https://www.irishtimes.com/world/middle-east/2026/12/21/frances-top-diplomat-becomes-first-foreign-minister-to-enter-gaza-since-war-began/",
-        "source": "The Irish Times",
-        "published_at": "2026-12-21T15:04:18Z"
+        "title": "First face-to-face talks between Trump and Israel's Eisenkot focus on Iran and Gaza",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-22T05:02:38Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
+        "url": "https://press.un.org/en/2026/sc16552.doc.htm",
+        "source": "UN News",
+        "published_at": "2026-12-21T23:01:19Z"
+      },
+      {
+        "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+        "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-21T19:35:52Z"
+      },
       {
         "title": "Sudan gold mine collapse kills at least 30 people",
         "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
@@ -109,12 +115,6 @@
         "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
         "source": "Human Rights Watch",
         "published_at": "2026-12-21T05:00:00Z"
-      },
-      {
-        "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-        "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-20T12:33:11Z"
       }
     ],
     "myanmar-civil-war": [
@@ -141,15 +141,33 @@
         "url": "https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/",
         "source": "Foreign Policy",
         "published_at": "2026-12-15T16:51:07Z"
-      },
-      {
-        "title": "China- and Russia-Armed Junta Bombs Village With No Starlink as Service Cutoffs Spread Across Burma",
-        "url": "https://www.thegatewaypundit.com/2026/12/china-russia-armed-junta-bombs-village-no-starlink/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-15T13:15:31Z"
       }
     ],
     "yemen-civil-war": [
+      {
+        "title": "Saudi Arabia: Ballistic missile launched by Houthis intercepted",
+        "url": "https://www.israelnationalnews.com/flashes/701114",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-22T00:57:17Z"
+      },
+      {
+        "title": "Saudi-led coalition downs Houthi missile, 2 drones",
+        "url": "https://biztoc.com/x/0a412a781e6ad92e",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-21T23:22:24Z"
+      },
+      {
+        "title": "Iran-Backed Houthi Terrorists Attack Saudi Gas Company",
+        "url": "https://www.breitbart.com/middle-east/2026/12/21/iran-backed-houthi-terrorists-attack-saudi-gas-company/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-21T21:03:41Z"
+      },
+      {
+        "title": "Yemen's war is crippling its economy. Now its people are paying the price",
+        "url": "https://www.abc.net.au/news/2026-12-22/yemen-economy-in-crisis-after-decades-civil-war/107524412",
+        "source": "ABC News (AU)",
+        "published_at": "2026-12-21T20:36:51Z"
+      },
       {
         "title": "Tens of thousands of Yemeni civilians to receive vital support from UK as Houthi violence intensifies",
         "url": "https://www.gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
@@ -161,18 +179,6 @@
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
         "source": "OilPrice.com",
         "published_at": "2026-12-21T12:06:26Z"
-      },
-      {
-        "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T08:24:17Z"
-      },
-      {
-        "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
-        "source": "OilPrice.com",
-        "published_at": "2026-12-21T05:45:00Z"
       }
     ],
     "south-china-sea-dispute": [
@@ -188,51 +194,26 @@
     ],
     "israel-iran-confrontation": [
       {
-        "title": "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump",
-        "url": "https://www.military.com/new-israeli-leader-heads-to-florida-to-rebuild-us-support-at-high-stakes-meeting-with-trump",
-        "source": "Military.com",
-        "published_at": "2026-12-21T18:41:28Z"
+        "title": "First face-to-face talks between Trump and Israel's Eisenkot focus on Iran and Gaza",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-israels-eisenkot-discuss-iran-050238889.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-22T05:02:38Z"
       },
       {
-        "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-        "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
-        "source": "Fox News",
-        "published_at": "2026-12-21T17:27:21Z"
+        "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+        "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-22T03:35:45Z"
       },
       {
-        "title": "Eisenkot aide to Arutz Sheva: Israel will use force in Gaza if Hamas won’t disarm",
-        "url": "https://www.israelnationalnews.com/flashes/701081",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-21T17:03:42Z"
-      },
-      {
-        "title": "Iran Orders 3rd Govt Shutdown This Month To Save Energy Amid War-Hit Supplies",
-        "url": "https://biztoc.com/x/a754230709c4a9cd",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-21T16:54:40Z"
-      },
-      {
-        "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T16:08:03Z"
-      },
-      {
-        "title": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/netanyahu-says-attack-on-iran-scrapped-successor-s-party-calls-him-liar",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-21T15:00:00Z"
+        "title": "New Israeli PM seeks to show Trump he's the right kind of ally",
+        "url": "https://www.channelnewsasia.com/world/new-israeli-pm-seeks-show-trump-ally-israel-6731051",
+        "source": "CNA",
+        "published_at": "2026-12-22T02:51:01Z"
       }
     ],
     "libya-fragmentation": [],
-    "syria-transition-crisis": [
-      {
-        "title": "Syria moves to phase out Turkish lira in north",
-        "url": "https://www.hurriyetdailynews.com/syria-moves-to-phase-out-turkish-lira-in-north-230833",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-21T11:19:00Z"
-      }
-    ],
+    "syria-transition-crisis": [],
     "sahel-jihadist-insurgency": [
       {
         "title": "A reset of diplomatic ties between the EU and the Sahel?",
@@ -333,6 +314,12 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "AP: At Least 39 Influencers Killed by Cartels in Mexico in a Decade",
+        "url": "https://www.borderlandbeat.com/2026/12/ap-at-least-39-influencers-killed-by.html",
+        "source": "Borderlandbeat.com",
+        "published_at": "2026-12-22T01:03:30Z"
+      },
+      {
         "title": "Report: Cartel-Connected Mexican Governor Wanted by U.S. Protected by Police, Military Detail",
         "url": "https://www.breitbart.com/border/2026/12/21/report-mexican-cartel-governor-wanted-by-u-s-has-mexican-police-and-military-detail/",
         "source": "Breitbart News",
@@ -355,18 +342,6 @@
         "url": "https://abcnews.com/Technology/wireStory/cartels-gunning-social-media-influencers-mexico-139031195",
         "source": "Abcnews.com",
         "published_at": "2026-12-18T10:58:38Z"
-      },
-      {
-        "title": "Influencer Shot Dead During Facebook Livestream — as Fears Mount Over Rising Cartel Violence Targeting Social Media Stars",
-        "url": "https://radaronline.com/p/influencer-carlos-aguilar-leon-shot-dead-during-livestream-mexico-targeting-stars/",
-        "source": "Radaronline.com",
-        "published_at": "2026-12-17T20:00:00Z"
-      },
-      {
-        "title": "7 bodies found in suspected drug cartel graves near U.S. border",
-        "url": "https://www.cbsnews.com/news/bodies-found-suspected-cartel-graves-near-us-border-mexico/",
-        "source": "CBS News",
-        "published_at": "2026-12-17T11:46:31Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -378,65 +353,33 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [
-      {
-        "title": "Azerbaijan completes 97 % of Horadiz – Aghband highway project ( VIDEO )",
-        "url": "https://www.trend.az/azerbaijan/4259952.html",
-        "source": "trend.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T06:15:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Azerbaijan - Armenia trade turnover surpasses $24 million",
-        "url": "https://en.apa.az/infrastructure/azerbaijan-armenia-trade-turnover-surpasses-24-million-542809",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Azerbaijan sharply increases oil product exports",
-        "url": "https://en.apa.az/energy-and-industry/azerbaijan-sharply-increases-oil-product-exports-542813",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      },
-      {
-        "title": "Georgian FM : Peace between Azerbaijan and Armenia is a clear example of Trump success",
-        "url": "https://en.apa.az/foreign-policy/georgian-fm-peace-between-azerbaijan-and-armenia-is-a-clear-example-of-trumps-success-542759",
-        "source": "en.apa.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-16T21:15:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      }
-    ],
-    "taiwan-strait-tension": [
-      {
-        "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-        "url": "https://biztoc.com/x/11f803a4990c1024",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-21T14:50:33Z"
-      },
-      {
-        "title": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine",
-        "url": "https://biztoc.com/x/1bffd6661fc97631",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-21T14:04:46Z"
-      },
-      {
-        "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-        "url": "https://www.channelnewsasia.com/east-asia/trump-taiwan-chips-made-in-china-remarks-6729961",
-        "source": "CNA",
-        "published_at": "2026-12-21T13:15:00Z"
-      }
-    ],
+    "armenia-azerbaijan-peace-process": [],
+    "taiwan-strait-tension": [],
     "korean-armistice-standoff": [
+      {
+        "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+        "url": "https://www.thehindubusinessline.com/news/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843664.ece",
+        "source": "BusinessLine",
+        "published_at": "2026-12-22T03:25:05Z"
+      },
+      {
+        "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
+        "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
+        "source": "CNA",
+        "published_at": "2026-12-22T02:22:00Z"
+      },
+      {
+        "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+        "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-21T23:43:42Z"
+      },
+      {
+        "title": "Christmas Evacuation at Hungnam: 14,000 Refugees Rescued From North Korea",
+        "url": "https://www.military.com/the-christmas-evacuation-at-hungnam-how-one-cargo-ship-carried-14000-refugees-out-of-north-korea",
+        "source": "Military.com",
+        "published_at": "2026-12-21T19:35:37Z"
+      },
       {
         "title": "North Korea’s growing nuclear and missile arsenal, visualised",
         "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
@@ -454,12 +397,6 @@
         "url": "https://www.business-standard.com/world-news/trump-says-meeting-with-north-korea-s-kim-jong-un-likely-next-year-126122000186_1.html",
         "source": "Business Standard",
         "published_at": "2026-12-20T05:59:03Z"
-      },
-      {
-        "title": "Since we live in Bizzaro World, Trump plans on visiting North Korea while threatening to pull troops from South Korea [Asinine]",
-        "url": "https://www.fark.com/comments/14297962/Since-we-live-in-Bizzaro-World-Trump-plans-on-visiting-North-Korea-while-threatening-to-pull-troops-from-South-Korea",
-        "source": "Fark.com",
-        "published_at": "2026-12-19T18:38:00Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
@@ -496,28 +433,10 @@
     ],
     "ethiopia-northern-conflict": [
       {
-        "title": "Propaganda on Hyperdrive : Why Speaker Jaamac Feud with Kenya Cannot Hide a Military Collapse or an Unchecked Foreign Patron",
-        "url": "https://wardheernews.com/propaganda-on-hyperdrive-why-speaker-jaamacs-feud-with-kenya-cannot-hide-a-military-collapse-or-an-unchecked-foreign-patron/",
-        "source": "wardheernews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-22T06:30:00Z",
-        "language": "English",
-        "source_country": "Somalia"
-      },
-      {
         "title": "Implementation of maternal and perinatal death surveillance and response in post-conflict Tigray, Northern Ethiopia: a descriptive cross-sectional study",
         "url": "https://www.nature.com/articles/s41598-026-85153-z",
         "source": "Nature.com",
         "published_at": "2026-12-20T00:00:00Z"
-      },
-      {
-        "title": "UN chief voices concern over possible spillover of Sudan war",
-        "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
-        "source": "news.webindia123.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-17T10:00:00Z",
-        "language": "English",
-        "source_country": "India"
       }
     ],
     "nigeria-internal-security-crisis": [],
