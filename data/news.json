@@ -1,73 +1,138 @@
 {
-  "generated_at": "2026-12-24T14:03:57.092Z",
+  "generated_at": "2026-12-24T18:51:10.418Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Map of Suspected Russian Sabotage Attacks Across Europe Since Ukraine War",
-        "url": "https://biztoc.com/x/81b33fecc1496f26",
+        "title": "These maps show Putin may be wrong about Russia winning Ukraine war",
+        "url": "https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058",
+        "source": "ABC News (AU)",
+        "published_at": "2026-12-23T18:42:37Z"
+      },
+      {
+        "title": "Mark Carney Rebukes Russia Over Ukraine as Canada's Arctic Tensions Grow",
+        "url": "https://biztoc.com/x/5f42b5b5e4f85b61",
         "source": "Biztoc.com",
-        "published_at": "2026-12-23T04:45:49Z"
+        "published_at": "2026-12-23T18:39:43Z"
       },
       {
-        "title": "Russian attacks kill 7 in Ukraine before Christmas truce",
-        "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/",
-        "source": "RTE",
-        "published_at": "2026-12-23T04:13:33Z"
-      },
-      {
-        "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-        "source": "BBC News",
-        "published_at": "2026-12-23T03:54:52Z"
-      },
-      {
-        "title": "Germany fires back at Russia over Ukraine Nazi accusations",
-        "url": "https://www.israelnationalnews.com/flashes/701253",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-23T03:15:17Z"
-      },
-      {
-        "title": "Russian attacks kill seven in Ukraine hours before Christmas truce",
-        "url": "https://www.channelnewsasia.com/world/russian-attacks-ukraine-hours-christmas-truce-6733061",
-        "source": "CNA",
-        "published_at": "2026-12-23T02:01:09Z"
-      },
-      {
-        "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+        "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+        "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling",
         "source": "Al Jazeera English",
-        "published_at": "2026-12-23T00:18:25Z"
+        "published_at": "2026-12-23T18:39:31Z"
       },
       {
-        "title": "Moment Ukraine unleashes new homegrown ballistic missile on Russian forces",
-        "url": "https://nypost.com/2026/12/22/world-news/ukraine-launches-new-fp-7-missile-as-5000-russian-troops-wiped-out/",
-        "source": "New York Post",
-        "published_at": "2026-12-22T23:55:56Z"
+        "title": "Ukraine: Russia struck Red Cross building in Kyiv",
+        "url": "https://biztoc.com/x/ce89d4c64c57ad5b",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-23T18:24:11Z"
+      },
+      {
+        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+        "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+        "source": "CNBC",
+        "published_at": "2026-12-23T18:02:21Z"
+      },
+      {
+        "title": "SpaceX Fires Back At MSM's \"Misinformation\" Campaign, Exposes \"Extensive\" Unauthorized Starlink Use In Ukraine's Drone War",
+        "url": "https://www.zerohedge.com/geopolitical/spacex-fires-back-msms-misinformation-campaign-exposes-extensive-unauthorized-starlink",
+        "source": "Zerohedge.com",
+        "published_at": "2026-12-23T17:33:13Z"
+      },
+      {
+        "title": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+        "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+        "source": "Time",
+        "published_at": "2026-12-23T17:26:22Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Board of Peace insists: Hamas must disarm one way or another",
-        "url": "https://www.israelnationalnews.com/news/439329",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-23T04:21:24Z"
+        "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+        "url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+        "source": "toronto.citynews.ca",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:45:00Z",
+        "language": "English"
       },
       {
-        "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-        "url": "https://www.business-standard.com/world-news/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-126122300141_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-23T04:18:07Z"
+        "title": "Burnham - Eisenkot call covers Iran , Gaza and united kingdom - Israel ties",
+        "url": "https://jewishbusinessnews.com/burnham-eisenkot-first-call-uk-israel",
+        "source": "jewishbusinessnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:45:00Z",
+        "language": "English",
+        "source_country": "Israel"
       },
       {
-        "title": "Israeli Defense Minister Threatens New Gaza Offensive That Would Forcibly Displace One Million Palestinians",
-        "url": "https://activistpost.com/israeli-defense-minister-threatens-new-gaza-offensive-that-would-forcibly-displace-one-million-palestinians/",
-        "source": "Activistpost.com",
-        "published_at": "2026-12-23T02:26:00Z"
+        "title": "Arab News | Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily",
+        "url": "https://www.arabnews.com/middle-east/gaza-faces-aid-crisis-as-israel-restricts-truck-deliveries-to-fewer-than-400-daily-3017674",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
+        "title": "Gaza deaths rise under new Israeli government as U . N . warns of dire winter conditions",
+        "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+        "source": "nbcnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
+        "url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/",
+        "source": "New York Post",
+        "published_at": "2026-12-23T18:18:59Z"
+      },
+      {
+        "title": "Nurse among five killed by Israel in latest strikes on Gaza",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/23/nurse-among-five-killed-by-israel-in-latest-strikes-on-gaza/",
+        "source": "The Irish Times",
+        "published_at": "2026-12-23T16:36:11Z"
+      },
+      {
+        "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+        "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-23T16:12:58Z"
+      },
+      {
+        "title": "Newly Elected Israeli Officials Feign Sympathy for Gaza as They Bomb Us",
+        "url": "https://truthout.org/articles/newly-elected-israeli-officials-feign-sympathy-for-gaza-as-they-bomb-us/",
+        "source": "Truthout",
+        "published_at": "2026-12-23T15:42:17Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Drone attack kills 12 in Sudan Darfur : medical source – The Frontier Post",
+        "url": "https://thefrontierpost.com/drone-attack-kills-12-in-sudans-darfur-medical-source/",
+        "source": "thefrontierpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:45:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
+        "title": "Former prisoners describe torture and starvation in RSF detention",
+        "url": "https://www.reporterherald.com/2026/12/24/sudan-tortured-prisoners/",
+        "source": "reporterherald.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Moscow calls for swift end to Sudan war",
+        "url": "https://rt-english.com/africa/650488-moscow-calls-swift-end-sudan-war/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-23T09:24:13Z"
+      },
       {
         "title": "Can the war in Sudan widen into a regional conflict?",
         "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict",
@@ -87,37 +152,31 @@
         "published_at": "2026-12-22T11:16:25Z"
       },
       {
-        "title": "Regional States Trade Accusations in Security Council as Sudan War Threatens to Spread",
-        "url": "https://press.un.org/en/2026/sc16552.doc.htm",
-        "source": "UN News",
-        "published_at": "2026-12-21T23:01:19Z"
+        "title": "Sudan Inflation Hits 49 %, Food Prices Double",
+        "url": "https://www.riotimesonline.com/sudan-inflation-49-percent-november-food-prices-double/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
       },
       {
-        "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-        "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T19:35:52Z"
-      },
-      {
-        "title": "Sudan gold mine collapse kills at least 30 people",
-        "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T17:32:06Z"
-      },
-      {
-        "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
-        "url": "https://www.gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
-        "source": "Www.gov.uk",
-        "published_at": "2026-12-21T17:05:37Z"
-      },
-      {
-        "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T15:48:12Z"
+        "title": "Arbitrary Detentions Target Otoro Civilians In Sudan Nuba Mountains",
+        "url": "https://www.eurasiareview.com/22122026-arbitrary-detentions-target-otoro-civilians-in-sudans-nuba-mountains/",
+        "source": "eurasiareview.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "myanmar-civil-war": [
+      {
+        "title": "Myanmar military announces Christmas ceasefire",
+        "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164",
+        "source": "DW (English)",
+        "published_at": "2026-12-23T15:46:00Z"
+      },
       {
         "title": "Why Burma’s Army Burns Its Own People’s Villages, and Has Fought Its Own People for Nearly 80 Years",
         "url": "https://www.thegatewaypundit.com/2026/12/why-burmas-army-burns-its-own-peoples-villages/",
@@ -145,6 +204,12 @@
     ],
     "yemen-civil-war": [
       {
+        "title": "Iran-Backed Houthis Hit Two Saudi Power Sites in Three Days, Claim Attacks on Refineries",
+        "url": "https://www.thegatewaypundit.com/2026/12/iran-backed-houthis-hit-two-saudi-power-sites/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-23T16:30:10Z"
+      },
+      {
         "title": "U.S. Approves $12 Billion Missile-Warning Sale to Saudi Arabia as Iran-Backed Houthis Attack Its Ports",
         "url": "https://www.thegatewaypundit.com/2026/12/u-s-approves-12-billion-missile-warning-sale/",
         "source": "Thegatewaypundit.com",
@@ -155,102 +220,60 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/un-refugee-agency-issues-urgent-yemen-appeal",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-22T23:15:38Z"
-      },
-      {
-        "title": "Saudi coalition intercepts Houthi missile, drone",
-        "url": "https://biztoc.com/x/e736bfff5c99ae85",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-22T23:05:25Z"
-      },
-      {
-        "title": "Saudi Strike on Yemen Displacement Camp Kills 19 Civilians, Including 12 Children: Health Ministry",
-        "url": "https://news.antiwar.com/2026/12/22/saudi-strike-on-yemen-displacement-camp-kills-19-civilians-including-12-children-health-ministry/",
-        "source": "Antiwar.com",
-        "published_at": "2026-12-22T21:06:48Z"
-      },
-      {
-        "title": "Houthis: S. Arabia launched 160 strikes in past 24 hours",
-        "url": "https://biztoc.com/x/023b5c065844de22",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-22T20:30:02Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "After Eisenkot Visit , Trump Strategy of Pressuring Iran Faces Growing Limits – NIAC",
-        "url": "https://niacouncil.org/after-eisenkots-visit-trumps-strategy-of-pressuring-iran-faces-growing-limits/",
-        "source": "niacouncil.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-24T01:15:00Z",
-        "language": "English",
-        "source_country": "Iran"
+        "title": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
+        "url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/",
+        "source": "New York Post",
+        "published_at": "2026-12-23T18:18:59Z"
       },
       {
-        "title": "Turning Point united states conference fosters discussion on foreign policy and Israel",
-        "url": "https://www.thecollegefix.com/turning-point-usa-conference-fosters-discussion-on-foreign-policy-and-israel/",
-        "source": "thecollegefix.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-23T21:15:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "What to know about the meeting between Trump and Israel's Eisenkot",
+        "url": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
+        "source": "Abcnews.com",
+        "published_at": "2026-12-23T18:13:15Z"
       },
       {
-        "title": "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel",
-        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-23/ty-article/.premium/eisenkot-contradicts-trump-says-they-didnt-discuss-u-s-military-aid-to-israel/000001a2-a0e4-dcd0-adbf-bcf51b680000",
-        "source": "Haaretz",
-        "published_at": "2026-12-23T05:03:50Z"
+        "title": "Oil Prices Drop About 3% After Trump Rules Out 'Immediate' Military Action Against Iran",
+        "url": "https://www.huffpost.com/entry/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran_n_6b2c071ce4b0a3316b85a085",
+        "source": "HuffPost",
+        "published_at": "2026-12-23T17:49:40Z"
       },
       {
-        "title": "Trump says he and Israel's Eisenkot have no immediate plan' for new military action against Iran",
-        "url": "https://www.thehindubusinessline.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/article71847535.ece",
-        "source": "BusinessLine",
-        "published_at": "2026-12-23T03:12:09Z"
+        "title": "Iran’s strategy for a wider war and building economic resilience",
+        "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-23T15:43:05Z"
       },
       {
-        "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-        "url": "https://www.channelnewsasia.com/world/donald-trump-backs-israel-pm-gadi-eisenkot-against-hamas-6732951",
-        "source": "CNA",
-        "published_at": "2026-12-23T03:06:00Z"
-      },
-      {
-        "title": "Trump says 'no immediate plan' for new military action against Iran",
-        "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-        "source": "CNBC",
-        "published_at": "2026-12-23T02:46:15Z"
-      },
-      {
-        "title": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
-        "url": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes/",
-        "source": "The Daily Caller",
-        "published_at": "2026-12-23T02:37:07Z"
-      },
-      {
-        "title": "Trump Says ‘No Immediate Plan’ to Strike Iran After 1st Eisenkot Meeting",
-        "url": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-23T02:31:48Z"
+        "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/israel-agrees-to-syria-dialogue-eisenkot-says-after-meeting-trump",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-23T15:07:00Z"
       }
     ],
     "libya-fragmentation": [],
     "syria-transition-crisis": [
       {
-        "title": "Foreign Minister Khanal returns home after visits to Syria, Jordan and Israel",
-        "url": "https://english.khabarhub.com/2026/23/580612/",
-        "source": "Khabarhub.com",
-        "published_at": "2026-12-23T05:29:56Z"
+        "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/israel-agrees-to-syria-dialogue-eisenkot-says-after-meeting-trump",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-23T15:07:00Z"
       },
       {
-        "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-        "url": "https://www.business-standard.com/world-news/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-126122300141_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-23T04:18:07Z"
+        "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+        "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-23T12:58:12Z"
       },
       {
-        "title": "Israel apologizes for attack that killed four Nepali peacekeepers in Syria",
-        "url": "https://english.khabarhub.com/2026/23/580590/",
-        "source": "Khabarhub.com",
-        "published_at": "2026-12-23T03:12:32Z"
+        "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+        "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-23T12:55:20Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -295,6 +318,18 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Security Council Extends African Union Support and Stabilization Mission in Somalia For One Year, Unanimously Adopting Resolution 2847 (2026)",
+        "url": "https://press.un.org/en/2026/sc16556.doc.htm",
+        "source": "UN News",
+        "published_at": "2026-12-23T17:49:23Z"
+      },
+      {
+        "title": "This resolution ensures AUSSOM can continue its vital role supporting the Somali security forces to counter Al-Shabaab: UK Explanation of Vote at the UN Security Council",
+        "url": "https://www.gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
+        "source": "Www.gov.uk",
+        "published_at": "2026-12-23T16:10:23Z"
+      },
+      {
         "title": "Rubio’s State Department Says Somali Fraud Money Flows to Somalia: What the Court Records Show",
         "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
         "source": "Thegatewaypundit.com",
@@ -323,12 +358,6 @@
         "url": "https://english.gossiplankanews.com/2026/12/somali-airlines-returns-to-skies-after.html",
         "source": "Gossiplankanews.com",
         "published_at": "2026-12-15T04:35:11Z"
-      },
-      {
-        "title": "The Cost of External Reliance: Peacekeeper Withdrawal Threatens Somali Stability",
-        "url": "https://www.fairobserver.com/region/africa/the-cost-of-external-reliance-peacekeeper-withdrawal-threatens-somali-stability/",
-        "source": "Fair Observer",
-        "published_at": "2026-12-08T13:42:59Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -347,6 +376,12 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "Cartel Extortion Persists in Mexican Retreat for the Wealthy Despite Government Crackdown",
+        "url": "https://www.military.com/video/cartel-extortion-persists-in-mexican-retreat-for-the-wealthy-despite-government-crackdown",
+        "source": "Military.com",
+        "published_at": "2026-12-23T16:47:25Z"
+      },
+      {
         "title": "AP: At Least 39 Influencers Killed by Cartels in Mexico in a Decade",
         "url": "https://www.borderlandbeat.com/2026/12/ap-at-least-39-influencers-killed-by.html",
         "source": "Borderlandbeat.com",
@@ -363,18 +398,6 @@
         "url": "https://nypost.com/2026/12/19/world-news/brave-priest-targeted-by-cartel-assassins-and-ignored-by-his-bishop-begs-pope-for-help/",
         "source": "New York Post",
         "published_at": "2026-12-19T12:14:08Z"
-      },
-      {
-        "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
-        "url": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333",
-        "source": "CBC News",
-        "published_at": "2026-12-19T09:00:00Z"
-      },
-      {
-        "title": "Why cartels are gunning down social media influencers in Mexico",
-        "url": "https://abcnews.com/Technology/wireStory/cartels-gunning-social-media-influencers-mexico-139031195",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-18T10:58:38Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -386,13 +409,41 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [],
+    "armenia-azerbaijan-peace-process": [
+      {
+        "title": "Azerbaijan completes 97 % of Horadiz – Aghband highway project ( VIDEO )",
+        "url": "https://www.trend.az/azerbaijan/4259952.html",
+        "source": "trend.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T06:15:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      }
+    ],
     "taiwan-strait-tension": [
       {
-        "title": "Trump’s “Made in China” Gaffe Sparks Fears of U.S. Policy Pivot on Taiwan",
-        "url": "https://www.naturalnews.com/2026-12-23-trump-made-china-gaffe-taiwan-policy-pivot.html",
-        "source": "Naturalnews.com",
-        "published_at": "2026-12-23T06:00:00Z"
+        "title": "A leaked G20 note shows China's true position on Taiwan",
+        "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+        "source": "ABC News (AU)",
+        "published_at": "2026-12-23T18:00:00Z"
+      },
+      {
+        "title": "Trump calls Taiwan chips made in China , raising U . S . policy questions",
+        "url": "https://www.wglt.org/2026-12-21/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+        "source": "wglt.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T13:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Trump made in China comments on Taiwanese chips raise questions about US policy",
+        "url": "https://www.kmbc.com/article/trump-taiwan-chip-remark-china-policy/74756777",
+        "source": "kmbc.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T13:15:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "korean-armistice-standoff": [
@@ -427,16 +478,28 @@
         "published_at": "2026-12-22T10:52:54Z"
       },
       {
+        "title": "North Korean leader highlights unspecified decisive measures to expand nuclear capability at key party meeting",
+        "url": "https://www.prokerala.com/news/articles/a1852033.html",
+        "source": "prokerala.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "North Korea adopts new measures to bolster nuclear forces , Kim says",
+        "url": "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/",
+        "source": "whbl.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "North Korea's Kim vows to bolster nuclear forces at year-end party meeting",
         "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-nuclear-forces-party-meeting-6730921",
         "source": "CNA",
         "published_at": "2026-12-22T02:22:00Z"
-      },
-      {
-        "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-        "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-21T12:12:28Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
@@ -463,12 +526,6 @@
         "url": "https://m.economictimes.com/news/defence/quadrangular-security-govt-orders-withdrawal-of-3-bsf-battalions-from-odisha-to-pak-border/articleshow/136893626.cms",
         "source": "Economictimes.com",
         "published_at": "2026-12-20T10:07:52Z"
-      },
-      {
-        "title": "India needs military strength to prevent Pak-backed terror, preserve peace",
-        "url": "https://www.business-standard.com/opinion/columns/india-needs-military-strength-to-prevent-pak-backed-terror-preserve-peace-126121801486_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-19T04:00:55Z"
       }
     ],
     "ethiopia-northern-conflict": [
@@ -485,8 +542,58 @@
         "published_at": "2026-12-20T00:00:00Z"
       }
     ],
-    "nigeria-internal-security-crisis": [],
-    "afghanistan-governance-security-crisis": [],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "PDP claims rising political violence in Kwara",
+        "url": "https://punchng.com/pdp-claims-rising-political-violence-in-kwara/",
+        "source": "punchng.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T01:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Bandits Kill 24 Firewood Gatherers in Zamfara , Attack Wedding Guests in Niger",
+        "url": "https://www.opinionnigeria.com/bandits-slaughter-24-firewood-gatherers-in-zamfara-attack-wedding-guests-in-niger/",
+        "source": "opinionnigeria.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-23T21:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Afenifere Raises Alarm Over Rising Kidnappings , Banditry in South - West",
+        "url": "https://www.opinionnigeria.com/afenifere-raises-concern-over-rising-kidnappings-bandit-attacks-across-south-west/",
+        "source": "opinionnigeria.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-23T21:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Mutfwang Raises Alarm Over Planned Christmas Attack in Plateau , 7 Arrested",
+        "url": "https://www.opinionnigeria.com/mutfwang-warns-of-planned-christmas-attacks-in-plateau-confirms-arrest-of-seven-suspects/",
+        "source": "opinionnigeria.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-23T21:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
+    "afghanistan-governance-security-crisis": [
+      {
+        "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-23T10:27:45Z"
+      },
+      {
+        "title": "Pakistani airstrikes kill Afghan women and children – Taliban",
+        "url": "https://rt-english.com/news/650492-pakistan-afghanistan-airstrikes/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-23T09:06:56Z"
+      }
+    ],
     "ecuador-organized-crime-crisis": [
       {
         "title": "Ten Crocodiles Discovered at Suspected Gang 'Torture Center' — as Officials Fear They Were Used to Make Victims 'Disappear'",
