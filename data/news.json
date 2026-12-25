@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:04:30.905Z",
+  "generated_at": "2026-12-25T13:59:49.683Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -452,6 +452,15 @@
         "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800",
         "source": "DW (English)",
         "published_at": "2026-12-22T16:42:00Z"
+      },
+      {
+        "title": "Propaganda on Hyperdrive : Why Speaker Jaamac Feud with Kenya Cannot Hide a Military Collapse or an Unchecked Foreign Patron",
+        "url": "https://wardheernews.com/propaganda-on-hyperdrive-why-speaker-jaamacs-feud-with-kenya-cannot-hide-a-military-collapse-or-an-unchecked-foreign-patron/",
+        "source": "wardheernews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Somalia"
       }
     ],
     "nigeria-internal-security-crisis": [],
