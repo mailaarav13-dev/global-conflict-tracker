@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:46:43.184Z",
+  "generated_at": "2026-12-26T22:01:21.118Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -270,6 +270,15 @@
         "published_at": "2026-12-25T12:33:11Z"
       },
       {
+        "title": "Abdulhamid Dbeibah reopens Tripoli International Airport – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+        "url": "https://thestatesmanonline.com/abdulhamid-dbeibah-reopens-tripoli-international-airport/",
+        "source": "thestatesmanonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
         "title": "Libya reopens Tripoli International Airport after 12 years of closure",
         "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
         "source": "Al Jazeera English",
@@ -286,9 +295,36 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/libya-reopens-tripoli-airport-after-12-year-closure",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-24T23:24:28Z"
+      },
+      {
+        "title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
+        "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T23:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "syria-transition-crisis": [
+      {
+        "title": "In Syria Idlib , a Christmas mass signals a village comeback after years of dispossession | World News",
+        "url": "http://www.thegazette.com/news/world/in-syria-s-idlib-a-christmas-mass-signals-a-village-s-comeback-after-years-of/article_b883fe3f-9264-519c-bbd1-729d87ca99e7.html",
+        "source": "thegazette.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-26T06:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Ahmed al - Sharaa : Has Syria former jihadist commander really changed ?",
+        "url": "https://weeklyblitz.net/2026/12/25/ahmed-al-sharaa-syria-former-jihadist-commander/",
+        "source": "weeklyblitz.net",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T10:15:00Z",
+        "language": "English",
+        "source_country": "Bangladesh"
+      },
       {
         "title": "The language of Jesus, on the lips of Syria’s children",
         "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
@@ -426,6 +462,15 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "Mexico says it took back a tourist town from a cartel . Its residents tell a different story",
+        "url": "https://www.latimes.com/world-nation/story/2026-12-24/mexico-says-it-took-back-tourist-town-from-cartel-its-residents-tell-different-story",
+        "source": "latimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
         "url": "https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704",
         "source": "Abcnews.com",
@@ -448,6 +493,15 @@
         "url": "https://www.breitbart.com/border/2026/12/21/report-mexican-cartel-governor-wanted-by-u-s-has-mexican-police-and-military-detail/",
         "source": "Breitbart News",
         "published_at": "2026-12-21T16:31:19Z"
+      },
+      {
+        "title": "US military kills 4 in strike on alleged drug boat in Caribbean",
+        "url": "https://www.wxyz.com/world/latin-america-and-caribbean/us-military-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-while-3-survive-in-eastern-pacific",
+        "source": "wxyz.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -459,7 +513,25 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [],
+    "armenia-azerbaijan-peace-process": [
+      {
+        "title": "Arega Hovsepyan warns of attempts to falsify the Armenian identity of Dadivank , Amaras and Gandzasar",
+        "url": "https://www.pan.am/en/629214",
+        "source": "pan.am",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Azerbaijan completes 97 % of Horadiz – Aghband highway project ( VIDEO )",
+        "url": "https://www.trend.az/azerbaijan/4259952.html",
+        "source": "trend.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T06:15:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      }
+    ],
     "taiwan-strait-tension": [
       {
         "title": "I quit my AI Ph.D. after recovering from cancer and moved to Taiwan to learn Mandarin",
@@ -482,10 +554,37 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "North Korea leader attends opening of ski resort with daughter in tow | Kim Jong Un News",
+        "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-26T06:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "The North Koreans risking all on the perilous journey to reach South Korea",
         "url": "https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181",
         "source": "Abcnews.com",
         "published_at": "2026-12-25T01:47:56Z"
+      },
+      {
+        "title": "North Korean leader highlights unspecified decisive measures to expand nuclear capability at key party meeting",
+        "url": "https://www.prokerala.com/news/articles/a1852033.html",
+        "source": "prokerala.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "North Korea adopts new measures to bolster nuclear forces , Kim says",
+        "url": "https://whbl.com/2026/12/21/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says/",
+        "source": "whbl.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "india-pakistan-kashmir-conflict": [
