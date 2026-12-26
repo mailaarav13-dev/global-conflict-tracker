@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:57:49.873Z",
+  "generated_at": "2026-12-26T13:17:49.658Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -246,6 +246,15 @@
     ],
     "libya-fragmentation": [
       {
+        "title": "Abdulhamid Dbeibah reopens Tripoli International Airport – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+        "url": "https://thestatesmanonline.com/abdulhamid-dbeibah-reopens-tripoli-international-airport/",
+        "source": "thestatesmanonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
         "title": "Libya reopens Tripoli International Airport after 12 years of closure",
         "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
         "source": "Al Jazeera English",
@@ -262,6 +271,15 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/libya-reopens-tripoli-airport-after-12-year-closure",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-24T23:24:28Z"
+      },
+      {
+        "title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
+        "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T23:30:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "syria-transition-crisis": [
@@ -311,6 +329,42 @@
       }
     ],
     "drc-eastern-conflict": [
+      {
+        "title": "Ebola cases in rebel - held Congo exceed official figures , documents show",
+        "url": "https://dunyanews.tv/en/Health/990077-ebola-cases-in-rebelheld-congo-exceed-official-figures-documents-sho",
+        "source": "dunyanews.tv",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
+        "title": "Santa Village brings rare smiles to children in war - hit Goma",
+        "url": "https://www.africanews.com/2026/12/24/santas-village-brings-rare-smiles-to-children-in-war-hit-goma/",
+        "source": "africanews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Kabila - led rebels reportedly seize key DR Congo town near Uvira | Conflict News",
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Rebels allied with ex - President Kabila seize Sange town in eastern Congo",
+        "url": "https://www.wsbradio.com/news/world/rebels-seize-town/TZI7R3YIKM2O5LEHWZZSUHACUM/",
+        "source": "wsbradio.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T17:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
         "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
@@ -454,6 +508,15 @@
     ],
     "india-pakistan-kashmir-conflict": [
       {
+        "title": "Pakistan Military Vows Accountability for Reko Diq Attack ,",
+        "url": "https://dailyk2.com/pakistan-military-vows-accountability-for-reko-diq-attack-reaffirms-counterterrorism-resolve/",
+        "source": "dailyk2.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T18:15:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
         "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
         "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
         "source": "Al Jazeera English",
@@ -464,6 +527,15 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/india-summons-senior-pakistani-diplomat-over-border-intrusion",
         "source": "Bloomberg",
         "published_at": "2026-12-21T07:02:04Z"
+      },
+      {
+        "title": "India and Pakistan summon diplomats over border gunfire incident",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-20T12:15:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
       }
     ],
     "ethiopia-northern-conflict": [
