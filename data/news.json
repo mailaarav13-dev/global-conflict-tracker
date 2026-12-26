@@ -1,79 +1,115 @@
 {
-  "generated_at": "2026-12-26T13:17:49.658Z",
+  "generated_at": "2026-12-26T17:46:43.184Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Ukraine and Russia say Christmas truce holds despite violations",
-        "url": "https://m.economictimes.com/news/defence/ukraine-and-russia-say-christmas-truce-holds-despite-violations/articleshow/137032635.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-25T04:44:54Z"
+        "title": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
+        "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+        "source": "Time",
+        "published_at": "2026-12-25T16:43:36Z"
       },
       {
-        "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-25T03:58:01Z"
-      },
-      {
-        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-        "source": "BBC News",
-        "published_at": "2026-12-25T03:16:22Z"
-      },
-      {
-        "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
-        "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
-        "source": "Radio Free Europe/ Radio Liberty",
-        "published_at": "2026-12-25T02:47:05Z"
-      },
-      {
-        "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-        "url": "https://biztoc.com/x/e73aca0a1495cdbf",
+        "title": "How Dangerous Is Kh-101 Missile? Finland Confirms Russian Weapon Shot Down",
+        "url": "https://biztoc.com/x/758caede8ec884d1",
         "source": "Biztoc.com",
-        "published_at": "2026-12-25T00:04:00Z"
+        "published_at": "2026-12-25T16:01:23Z"
       },
       {
-        "title": "Ukraine, Russia Trade Charges as Holiday Truce Mostly Holds",
-        "url": "https://www.newser.com/story/402275/ukraine-russia-trade-charges-as-holiday-truce-mostly-holds.html",
-        "source": "Newser",
-        "published_at": "2026-12-25T00:01:00Z"
-      },
-      {
-        "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
-        "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+        "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+        "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
         "source": "Fox News",
-        "published_at": "2026-12-24T23:59:05Z"
+        "published_at": "2026-12-25T15:27:46Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
-        "url": "https://biztoc.com/x/cb9b4ad8fdaaf8f1",
+        "title": "Israeli bombs fall near Gaza’s Christian sites on Christmas Eve (VIDEO)",
+        "url": "https://rt-english.com/news/650573-israeli-bombs-fall-near-gaza-christian-sites-christmas-eve/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-25T17:11:27Z"
+      },
+      {
+        "title": "Israeli Airstrikes Killed Hostage Held in Gaza",
+        "url": "https://www.newser.com/story/402283/israeli-airstrikes-killed-hostage-held-in-gaza.html",
+        "source": "Newser",
+        "published_at": "2026-12-25T16:17:00Z"
+      },
+      {
+        "title": "World Central Kitchen's founder on needing Israel's help to aid Gaza",
+        "url": "https://www.haaretz.com/gaza/2026-12-25/ty-article-magazine/.premium/world-central-kitchens-founder-on-needing-israels-help-to-aid-gaza/000001a2-a862-da91-afeb-e8ffba090000",
+        "source": "Haaretz",
+        "published_at": "2026-12-25T13:14:08Z"
+      },
+      {
+        "title": "Israeli hostage Tamir Nimrodi, abducted by Hamas, likely killed in IDF airstrike 2 days after Oct. 7",
+        "url": "https://nypost.com/2026/12/25/world-news/israeli-hostage-tamir-nimrodi-abducted-by-hamas-was-likely-killed-in-idf-airstrike/",
+        "source": "New York Post",
+        "published_at": "2026-12-25T11:17:33Z"
+      },
+      {
+        "title": "Israel flouting Trump’s Gaza peace deal – Guardian",
+        "url": "https://rt-english.com/news/650568-israel-gaza-aid-trump-peace-deal-violations/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-25T10:37:37Z"
+      },
+      {
+        "title": "Israeli army probe finds it killed its own soldier in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-25T09:54:06Z"
+      },
+      {
+        "title": "IDF probe finds hostage Tamir Nimrodi was likely killed in Gaza airstrike two days after Oct. 7 abduction",
+        "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
+        "source": "Haaretz",
+        "published_at": "2026-12-25T08:00:59Z"
+      },
+      {
+        "title": "Israel kills three Hamas operatives in Gaza",
+        "url": "https://biztoc.com/x/cc243e27b3e40d6a",
         "source": "Biztoc.com",
-        "published_at": "2026-12-25T00:03:58Z"
-      },
-      {
-        "title": "From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison",
-        "url": "https://www.haaretz.com/opinion/2026-12-25/ty-article-opinion/.premium/from-ben-gurion-to-gaza-how-israel-wore-out-the-nazi-comparison/000001a2-a9a4-da8c-a9e3-fbfe6cb00000",
-        "source": "Haaretz",
-        "published_at": "2026-12-24T22:43:11Z"
-      },
-      {
-        "title": "Jeffries-Eisenkot Call Comes as Israeli Strikes and Aid Restrictions Drive Up Death Toll in Gaza",
-        "url": "https://www.commondreams.org/news/eisenkot-gaza",
-        "source": "Common Dreams",
-        "published_at": "2026-12-24T20:27:39Z"
-      },
-      {
-        "title": "Democratic senators urge Eisenkot to evacuate 20,000 ill Gazans to West Bank",
-        "url": "https://www.haaretz.com/israel-news/2026-12-24/ty-article/.premium/democratic-senators-urge-eisenkot-to-evacuate-20-000-ill-gazans-to-west-bank/000001a2-a86d-df37-aff6-bbffe7820000",
-        "source": "Haaretz",
-        "published_at": "2026-12-24T17:09:03Z"
+        "published_at": "2026-12-25T07:47:16Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+        "source": "BBC News",
+        "published_at": "2026-12-25T16:09:00Z"
+      },
+      {
+        "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+        "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-25T14:29:32Z"
+      },
+      {
+        "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+        "url": "https://www.local10.com/business/2026/12/25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
+        "source": "WPLG Local 10",
+        "published_at": "2026-12-25T12:41:43Z"
+      },
+      {
+        "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-25T12:05:27Z"
+      },
+      {
+        "title": "Sudan accuses Ethiopia of backing paramilitary forces",
+        "url": "https://biztoc.com/x/56bee9c42ff9f7cc",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T11:23:32Z"
+      },
+      {
+        "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+        "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-25T10:04:12Z"
+      },
       {
         "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
         "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war",
@@ -85,18 +121,6 @@
         "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
         "source": "Al Jazeera English",
         "published_at": "2026-12-24T18:01:52Z"
-      },
-      {
-        "title": "The Trump Administration Says Sudan Is in Crisis, Then Sends Migrants Back to a War",
-        "url": "https://fpif.org/washington-says-sudan-is-the-worlds-worst-crisis/",
-        "source": "Fpif.org",
-        "published_at": "2026-12-24T12:45:02Z"
-      },
-      {
-        "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-        "url": "https://news.un.org/en/story/2026/12/1169070",
-        "source": "UN News",
-        "published_at": "2026-12-24T12:00:00Z"
       }
     ],
     "myanmar-civil-war": [
@@ -145,6 +169,30 @@
     ],
     "yemen-civil-war": [
       {
+        "title": "yemen-plate added to PyPI",
+        "url": "https://pypi.org/project/yemen-plate/",
+        "source": "Pypi.org",
+        "published_at": "2026-12-25T16:56:28Z"
+      },
+      {
+        "title": "Airstrikes disable Yemen's main solar power station",
+        "url": "https://biztoc.com/x/ec6d577bec5145d9",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T13:11:18Z"
+      },
+      {
+        "title": "Saudi-led coalition downs Houthi drone headed for Riyadh",
+        "url": "https://biztoc.com/x/f1f43a3e2762108b",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T08:48:42Z"
+      },
+      {
+        "title": "Air raids reported on power station in Yemen",
+        "url": "https://biztoc.com/x/ed9871fbc00dc1c5",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T06:14:44Z"
+      },
+      {
         "title": "Yemeni forces report Houthi clashes in Taiz",
         "url": "https://biztoc.com/x/cdfc4a94abee9569",
         "source": "Biztoc.com",
@@ -167,92 +215,59 @@
         "url": "https://www.zerohedge.com/geopolitical/houthis-strike-another-major-gas-facility-eastern-saudi-arabia",
         "source": "Zerohedge.com",
         "published_at": "2026-12-24T16:15:00Z"
-      },
-      {
-        "title": "Houthis claim another attack on Saudi gas plant",
-        "url": "https://biztoc.com/x/e4782380c258a907",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-24T07:47:16Z"
-      },
-      {
-        "title": "UN chief: The people of Yemen deserve peace",
-        "url": "https://biztoc.com/x/fd3fff703bf81c20",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-24T05:59:21Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
-        "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
-        "source": "bankingnews.gr",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Greece"
+        "title": "Eisenkot: Israel, U.S. to establish forum to discuss long-term Iran war goals",
+        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/eisenkot-israel-u-s-to-establish-forum-to-discuss-long-term-iran-war-goals/000001a2-adc6-df37-aff6-bff6a8910000",
+        "source": "Haaretz",
+        "published_at": "2026-12-25T17:10:04Z"
       },
       {
-        "title": "Eisenkot weighs next steps on Iran following Trump talks",
-        "url": "https://www.clevelandjewishnews.com/jns/eisenkot-weighs-next-steps-on-iran-following-trump-talks/article_202ed875-2df0-5aff-8205-6bce86fefac9.html",
-        "source": "clevelandjewishnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Israel"
+        "title": "Iran Inciting Violence at Israeli Protests, Shin Bet Security Agency Warns",
+        "url": "https://legalinsurrection.com/2026/12/iran-inciting-violence-at-israeli-protests-shin-bet-security-agency-warns/",
+        "source": "Legalinsurrection.com",
+        "published_at": "2026-12-25T17:00:02Z"
       },
       {
-        "title": "Former Mossad chief : Netanyahu wartime decisions saved Israel | JNS",
-        "url": "https://www.clevelandjewishnews.com/jns/former-mossad-chief-netanyahu-s-wartime-decisions-saved-israel/article_8fc9da08-87d5-53ed-a813-2e6fa749de17.html",
-        "source": "clevelandjewishnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Israel"
+        "title": "Israel's Liberman: Hezbollah 'has nowhere to hide'",
+        "url": "https://biztoc.com/x/4b3fa4740ee49501",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T14:59:31Z"
       },
       {
-        "title": "Americans who believe Netanyahu ouster signals Israel transformation will likely be disappointed - Israel & Jewish News",
-        "url": "https://www.jns.org/opinion/james-sinkinson/americans-who-believe-netanyahus-ouster-signals-israels-transformation-will-likely-be-disappointed",
-        "source": "jns.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Israel"
+        "title": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans - The Times of Israel",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187147264",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-25T12:12:55Z"
+      },
+      {
+        "title": "Israel to open Morocco consulate in disputed Western Sahara, Yair Lapid says",
+        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/israel-to-open-morocco-consulate-in-disputed-western-sahara-yair-lapid-says/000001a2-ac8e-de81-a5e2-ad8f1f6c0000",
+        "source": "Haaretz",
+        "published_at": "2026-12-25T10:47:41Z"
+      },
+      {
+        "title": "Araghchi: Iran won't change policy towards Israel",
+        "url": "https://biztoc.com/x/97e9b1faa2b15ab7",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-25T09:35:27Z"
       },
       {
         "title": "The Netanyahu-Trump War on Iran was also a War on its Christians",
         "url": "https://www.juancole.com/2026/12/netanyahu-trump-christians.html",
         "source": "Juancole.com",
         "published_at": "2026-12-25T05:15:15Z"
-      },
-      {
-        "title": "Shin Bet investigates whether Iran promoted protest outside Tibi's home",
-        "url": "https://www.israelnationalnews.com/news/439516",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-25T01:16:19Z"
-      },
-      {
-        "title": "Israel’s Security Agency Warns Iran Seeks to ‘Instigate Violent Acts’ Amid Anti-Government Protests",
-        "url": "https://www.breitbart.com/politics/2026/12/24/israels-security-agency-warns-iran-seeks-to-instigate-violent-acts-amid-anti-government-protests/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-25T00:17:58Z"
-      },
-      {
-        "title": "Occupied Washington: Israel’s War Aims Have Long Shaped American Foreign Policy",
-        "url": "https://activistpost.com/occupied-washington-israels-war-aims-have-long-shaped-american-foreign-policy/",
-        "source": "Activistpost.com",
-        "published_at": "2026-12-24T22:59:00Z"
       }
     ],
     "libya-fragmentation": [
       {
-        "title": "Abdulhamid Dbeibah reopens Tripoli International Airport – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-        "url": "https://thestatesmanonline.com/abdulhamid-dbeibah-reopens-tripoli-international-airport/",
-        "source": "thestatesmanonline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Ghana"
+        "title": "Libya reopens Tripoli airport after 12 years",
+        "url": "https://rt-english.com/africa/650574-libya-reopens-tripoli-airport/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-25T12:33:11Z"
       },
       {
         "title": "Libya reopens Tripoli International Airport after 12 years of closure",
@@ -271,18 +286,15 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/libya-reopens-tripoli-airport-after-12-year-closure",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-24T23:24:28Z"
-      },
-      {
-        "title": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
-        "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-        "source": "aljazeera.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T23:30:00Z",
-        "language": "English",
-        "source_country": "United States"
       }
     ],
     "syria-transition-crisis": [
+      {
+        "title": "The language of Jesus, on the lips of Syria’s children",
+        "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-25T09:28:42Z"
+      },
       {
         "title": "A Christmas Of Fear For Syria's Ancient Christian Community",
         "url": "https://www.zerohedge.com/geopolitical/christmas-fear-syrias-ancient-christian-community",
@@ -330,42 +342,6 @@
     ],
     "drc-eastern-conflict": [
       {
-        "title": "Ebola cases in rebel - held Congo exceed official figures , documents show",
-        "url": "https://dunyanews.tv/en/Health/990077-ebola-cases-in-rebelheld-congo-exceed-official-figures-documents-sho",
-        "source": "dunyanews.tv",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English",
-        "source_country": "Pakistan"
-      },
-      {
-        "title": "Santa Village brings rare smiles to children in war - hit Goma",
-        "url": "https://www.africanews.com/2026/12/24/santas-village-brings-rare-smiles-to-children-in-war-hit-goma/",
-        "source": "africanews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-24T16:00:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Kabila - led rebels reportedly seize key DR Congo town near Uvira | Conflict News",
-        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
-        "source": "aljazeera.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-22T04:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Rebels allied with ex - President Kabila seize Sange town in eastern Congo",
-        "url": "https://www.wsbradio.com/news/world/rebels-seize-town/TZI7R3YIKM2O5LEHWZZSUHACUM/",
-        "source": "wsbradio.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T17:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
         "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
         "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
         "source": "Abcnews.com",
@@ -375,9 +351,21 @@
     "somalia-al-shabaab-insurgency": [
       {
         "title": "UN extends peacekeeping mission in Somalia",
-        "url": "https://rt-english.com/africa/650539-un-extends-african-union-somalia-peacekeeping-mission/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-24T13:57:57Z"
+        "url": "http://www.africaleader.com/news/279522980/un-extends-peacekeeping-mission-in-somalia",
+        "source": "africaleader.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "South Africa"
+      },
+      {
+        "title": "UN renews African Union peacekeeping mission in Somalia",
+        "url": "https://www.reporterherald.com/2026/12/24/un-african-union-peacekeeping-mission-somalia/",
+        "source": "reporterherald.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
@@ -398,22 +386,28 @@
         "published_at": "2026-12-23T16:10:23Z"
       },
       {
+        "title": "Somali Speaker Attacks Kenya Over Al - Shabaab",
+        "url": "https://www.riotimesonline.com/somali-speaker-accuses-kenya-spy-chief-al-shabaab/",
+        "source": "riotimesonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Brazil"
+      },
+      {
+        "title": "Somalia accuses foreign powers of plotting to undermine its national security",
+        "url": "https://wardheernews.com/somalia-accuses-foreign-powers-of-plotting-to-undermine-its-national-security/",
+        "source": "wardheernews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T06:30:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
+      {
         "title": "Rubio’s State Department Says Somali Fraud Money Flows to Somalia: What the Court Records Show",
         "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-21T01:40:33Z"
-      },
-      {
-        "title": "Trump administration steps up immigration curbs, fraud probes targeting Somali community in US",
-        "url": "https://m.economictimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-20T01:50:32Z"
-      },
-      {
-        "title": "Somalia strikes kill Al-Shabaab commanders",
-        "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-18T14:05:46Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -492,50 +486,14 @@
         "url": "https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181",
         "source": "Abcnews.com",
         "published_at": "2026-12-25T01:47:56Z"
-      },
-      {
-        "title": "North Korea threatens to target Japan over military buildup: KCNA",
-        "url": "https://www.channelnewsasia.com/east-asia/north-korea-threatens-target-japan-military-buildup-6733381",
-        "source": "CNA",
-        "published_at": "2026-12-23T04:15:06Z"
-      },
-      {
-        "title": "North Korea threatens to target Japan over military buildup",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/23/north-korea-threatens-to-target-japan-over-military-buildup",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-22T22:59:21Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
-      {
-        "title": "Pakistan Military Vows Accountability for Reko Diq Attack ,",
-        "url": "https://dailyk2.com/pakistan-military-vows-accountability-for-reko-diq-attack-reaffirms-counterterrorism-resolve/",
-        "source": "dailyk2.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-22T18:15:00Z",
-        "language": "English",
-        "source_country": "Pakistan"
-      },
       {
         "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
         "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
         "source": "Al Jazeera English",
         "published_at": "2026-12-21T13:40:58Z"
-      },
-      {
-        "title": "India, Pakistan summon diplomats over fatal border shooting",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/india-summons-senior-pakistani-diplomat-over-border-intrusion",
-        "source": "Bloomberg",
-        "published_at": "2026-12-21T07:02:04Z"
-      },
-      {
-        "title": "India and Pakistan summon diplomats over border gunfire incident",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
-        "source": "freemalaysiatoday.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-20T12:15:00Z",
-        "language": "English",
-        "source_country": "Malaysia"
       }
     ],
     "ethiopia-northern-conflict": [
