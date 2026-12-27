@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:10:21.143Z",
+  "generated_at": "2026-12-27T22:27:19.504Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -105,6 +105,42 @@
     ],
     "sudan-civil-war": [
       {
+        "title": "Qatar , five Arab and Islamic states voice deep concern over latest developments on Sudan Eastern Border",
+        "url": "https://thepeninsulaqatar.com/article/27/12/2026/qatar-five-arab-and-islamic-states-voice-deep-concern-over-latest-developments-on-sudans-eastern-border",
+        "source": "thepeninsulaqatar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T21:15:00Z",
+        "language": "English",
+        "source_country": "Qatar"
+      },
+      {
+        "title": "Sudan declares Ethiopia an aggressor state",
+        "url": "https://www.azernews.az/region/270003.html",
+        "source": "azernews.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T21:15:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "6 countries voice concern over reported RSF crossing from Ethiopia into Sudan",
+        "url": "http://www.bignewsnetwork.com/news/279528358/6-countries-voice-concern-over-reported-rsf-crossing-from-ethiopia-into-sudan",
+        "source": "bignewsnetwork.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T20:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Arab News | Sudan says it recalled ambassador in Ethiopia after border conflict",
+        "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T20:30:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
         "title": "Ethiopia rejects Sudan’s accusations of backing RSF attacks",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
         "source": "Free Malaysia Today",
@@ -127,30 +163,6 @@
         "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
         "source": "DW (English)",
         "published_at": "2026-12-25T20:54:00Z"
-      },
-      {
-        "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
-        "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295",
-        "source": "DW (English)",
-        "published_at": "2026-12-25T17:49:00Z"
-      },
-      {
-        "title": "Sudan's rival armies clash near Ethiopian border, both claim victory",
-        "url": "https://www.dw.com/en/sudans-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
-        "source": "DW (English)",
-        "published_at": "2026-12-25T17:49:00Z"
-      },
-      {
-        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-        "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-        "source": "BBC News",
-        "published_at": "2026-12-25T16:09:00Z"
-      },
-      {
-        "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-        "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-25T14:29:32Z"
       }
     ],
     "myanmar-civil-war": [
@@ -330,6 +342,42 @@
     ],
     "drc-eastern-conflict": [
       {
+        "title": "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
+        "url": "https://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
+        "source": "africanews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T15:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Ebola cases in rebel - held Congo exceed official figures , documents show",
+        "url": "https://dunyanews.tv/en/Health/990077-ebola-cases-in-rebelheld-congo-exceed-official-figures-documents-sho",
+        "source": "dunyanews.tv",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
+      {
+        "title": "Santa Village brings rare smiles to children in war - hit Goma",
+        "url": "https://www.africanews.com/2026/12/24/santas-village-brings-rare-smiles-to-children-in-war-hit-goma/",
+        "source": "africanews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Kabila - led rebels reportedly seize key DR Congo town near Uvira | Conflict News",
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+        "source": "aljazeera.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-22T04:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
         "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
         "source": "Abcnews.com",
@@ -338,10 +386,40 @@
     ],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Trump moves to ban US money transfers to Somalia over fraud , terror concerns",
+        "url": "https://www.israelnationalnews.com/news/439701",
+        "source": "israelnationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T18:15:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "Somalia : Year in Review 2026 | Garowe Online",
+        "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026",
+        "source": "garoweonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T15:30:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
+      {
         "title": "UN extends peacekeeping mission in Somalia",
-        "url": "https://rt-english.com/africa/650539-un-extends-african-union-somalia-peacekeeping-mission/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-24T13:57:57Z"
+        "url": "http://www.africaleader.com/news/279522980/un-extends-peacekeeping-mission-in-somalia",
+        "source": "africaleader.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "South Africa"
+      },
+      {
+        "title": "UN renews African Union peacekeeping mission in Somalia",
+        "url": "https://www.reporterherald.com/2026/12/24/un-african-union-peacekeeping-mission-somalia/",
+        "source": "reporterherald.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-24T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
       },
       {
         "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
@@ -366,18 +444,6 @@
         "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-21T01:40:33Z"
-      },
-      {
-        "title": "Trump administration steps up immigration curbs, fraud probes targeting Somali community in US",
-        "url": "https://m.economictimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-20T01:50:32Z"
-      },
-      {
-        "title": "Somalia strikes kill Al-Shabaab commanders",
-        "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-18T14:05:46Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -429,7 +495,34 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [],
+    "armenia-azerbaijan-peace-process": [
+      {
+        "title": "Armenia in 2026 : Between External Pressures and Strategic Uncertainty - The Armenian Mirror - Spectator",
+        "url": "https://mirrorspectator.com/2026/12/27/armenia-in-2026-between-external-pressures-and-strategic-uncertainty/",
+        "source": "mirrorspectator.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T18:15:00Z",
+        "language": "English",
+        "source_country": "Armenia"
+      },
+      {
+        "title": "Arega Hovsepyan warns of attempts to falsify the Armenian identity of Dadivank , Amaras and Gandzasar",
+        "url": "https://www.pan.am/en/629214",
+        "source": "pan.am",
+        "provider": "GDELT",
+        "published_at": "2026-12-25T12:00:00Z",
+        "language": "English"
+      },
+      {
+        "title": "Azerbaijan completes 97 % of Horadiz – Aghband highway project ( VIDEO )",
+        "url": "https://www.trend.az/azerbaijan/4259952.html",
+        "source": "trend.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-21T06:15:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      }
+    ],
     "taiwan-strait-tension": [
       {
         "title": "China Uses Spies in Its Hunt for Taiwan’s Chips",
@@ -470,8 +563,45 @@
         "published_at": "2026-12-25T01:47:56Z"
       }
     ],
-    "india-pakistan-kashmir-conflict": [],
+    "india-pakistan-kashmir-conflict": [
+      {
+        "title": "Snowfall brings life to a halt in Indian - controlled Kashmir",
+        "url": "https://lancasteronline.com/news/world/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir/article_6d67c8ef-c8c9-59ef-bc68-c07b296b7ee5.html",
+        "source": "lancasteronline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T18:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      }
+    ],
     "ethiopia-northern-conflict": [
+      {
+        "title": "Arab News | Sudan says it recalled ambassador in Ethiopia after border conflict",
+        "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T20:30:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
+        "title": "Sudan says it recalled ambassador in Ethiopia Addis Ababa after border conflict",
+        "url": "https://ksevradio.com/sudan-says-it-recalled-ambassador-in-ethiopias-addis-ababa-after-border-conflict/",
+        "source": "ksevradio.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T20:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Pakistan , five other Muslim countries warn against escalation after reported RSF entry into Sudan",
+        "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
+        "source": "tribune.com.pk",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T18:45:00Z",
+        "language": "English",
+        "source_country": "Pakistan"
+      },
       {
         "title": "Arab News | 6 nations warn of escalation after armed incursion on Sudan eastern border",
         "url": "https://www.arabnews.com/middle-east/6-nations-warn-of-escalation-after-armed-incursion-on-sudans-eastern-border-3017958",
@@ -515,7 +645,44 @@
         "published_at": "2026-12-24T18:01:52Z"
       }
     ],
-    "nigeria-internal-security-crisis": [],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "2027 elections : Ex - NANS presidents urge Kaduna residents to shun violence",
+        "url": "https://nationalaccordnewspaper.com/2027-elections-ex-nans-presidents-urge-kaduna-residents-to-shun-violence/",
+        "source": "nationalaccordnewspaper.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T21:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Christmas : Omo - Agege urges end to violence , demands government accountability",
+        "url": "https://www.premiumtimesng.com/regional/south-south-regional/935159-christmas-omo-agege-urges-end-to-violence-demands-government-accountability.html",
+        "source": "premiumtimesng.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T21:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "2027 elections : Ex - NANs Presidents caution Kaduna against violence - Blueprint Newspapers Limited",
+        "url": "https://blueprint.ng/2027-elections-ex-nans-presidents-caution-kaduna-against-violence/",
+        "source": "blueprint.ng",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T17:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "ISWAP fighters invade Cameroon , kill soldiers amid fresh Lake Chad violence",
+        "url": "https://blueprint.ng/iswap-fighters-invade-cameroon-kill-soldiers-amid-fresh-lake-chad-violence/",
+        "source": "blueprint.ng",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T17:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
     "afghanistan-governance-security-crisis": [
       {
         "title": "Taliban’s human rights violations increase significantly after morality law imposed - new study",
