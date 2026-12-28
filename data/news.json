@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:33:19.911Z",
+  "generated_at": "2026-12-28T16:52:08.953Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -320,6 +320,24 @@
       }
     ],
     "sahel-jihadist-insurgency": [
+      {
+        "title": "Ukraine supplies al - Qaeda - linked rebels in Mali with drones , training",
+        "url": "https://www.jpost.com:443/international/internationalrussia-ukraine-war/article-919548",
+        "source": "jpost.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T15:00:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "Mahamid Arabs : Nigeria Security Concerns",
+        "url": "https://blueprint.ng/the-mahamids-handle-with-care/",
+        "source": "blueprint.ng",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T08:45:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
       {
         "title": "A reset of diplomatic ties between the EU and the Sahel?",
         "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
