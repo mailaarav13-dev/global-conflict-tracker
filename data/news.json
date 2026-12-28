@@ -1,144 +1,110 @@
 {
-  "generated_at": "2026-12-27T22:27:19.504Z",
+  "generated_at": "2026-12-28T06:33:19.911Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
-        "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736",
-        "source": "CNA",
-        "published_at": "2026-12-26T17:40:57Z"
+        "title": "Russia pounds Ukraine with missiles shortly after Christmas ceasefire ends",
+        "url": "https://www.business-standard.com/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-27T04:04:44Z"
       },
       {
-        "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-        "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150",
-        "source": "DW (English)",
-        "published_at": "2026-12-26T17:10:00Z"
+        "title": "Putin Orders Massive Russian Military Draft as Ukraine War Enters Fifth Year of Fighting",
+        "url": "https://www.thegatewaypundit.com/2026/12/putin-orders-massive-russian-military-draft-as-ukraine/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-27T01:00:07Z"
       },
       {
-        "title": "Russia Decrees Massive Military Draft On Christmas Day",
-        "url": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree/",
-        "source": "The Daily Caller",
-        "published_at": "2026-12-26T16:34:17Z"
+        "title": "Russia bombards Ukraine after Christmas cease-fire ends, killing at least 4 and wounding 25",
+        "url": "https://nypost.com/2026/12/26/world-news/russian-forces-bombard-kyiv-after-christmas-ceasefire-ends/",
+        "source": "New York Post",
+        "published_at": "2026-12-26T23:57:30Z"
       },
       {
-        "title": "The Russian missile that has Europe worried",
-        "url": "https://www.israelnationalnews.com/news/439573",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-26T15:56:42Z"
+        "title": "Europe Is Paying to Keep the Ukraine War Going While Trump Wants It Settled",
+        "url": "https://www.thegatewaypundit.com/2026/12/europe-is-paying-keep-ukraine-war-going-while/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-26T23:20:55Z"
       },
       {
-        "title": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
-        "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
-        "source": "HuffPost",
-        "published_at": "2026-12-26T15:38:41Z"
-      },
-      {
-        "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
-        "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
-        "source": "Yahoo Entertainment",
-        "published_at": "2026-12-26T15:24:19Z"
-      },
-      {
-        "title": "Ukraine strikes Russia's drone control command",
-        "url": "https://biztoc.com/x/1e9c82a2aedd3eaf",
+        "title": "Suspected Russian Drone Crashes In Poland Just After First Holiday Ceasefire Round Ends",
+        "url": "https://biztoc.com/x/4caecb3187f0d342",
         "source": "Biztoc.com",
-        "published_at": "2026-12-26T15:21:45Z"
+        "published_at": "2026-12-26T22:31:08Z"
       },
       {
-        "title": "Russian strikes kill at least 2, injure 20 in Ukraine as Christmas ceasefire expires",
-        "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-26T13:47:41Z"
+        "title": "Two killed as Russian forces strike Kyiv barely an hour after Christmas ceasefire ends",
+        "url": "https://www.dailymail.com/news/article-16395417/Two-killed-Russian-forces-strike-Kyiv.html",
+        "source": "Dailymail.com",
+        "published_at": "2026-12-26T22:04:15Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Israeli strike targets head of Hamas' West Bank HQ",
-        "url": "https://biztoc.com/x/7c0612da41c70eba",
+        "title": "Israeli fire kills at least 10 people in Gaza as West Asia tensions persist",
+        "url": "https://www.business-standard.com/world-news/israeli-fire-kills-at-least-10-people-in-gaza-as-west-asia-tensions-persist-126122700045_1.html",
+        "source": "Business Standard",
+        "published_at": "2026-12-27T02:47:03Z"
+      },
+      {
+        "title": "Israel says Hamas Judea and Samaria Chief Shakeeb Owewi killed in Gaza airstrike",
+        "url": "https://m.economictimes.com/news/defence/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike/articleshow/137073700.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-27T02:05:56Z"
+      },
+      {
+        "title": "Israeli forces kill 11 in Gaza, including top Hamas official",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/27/israeli-forces-kill-11-in-gaza-including-top-hamas-official",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-26T23:39:30Z"
+      },
+      {
+        "title": "IDF says it killed Hamas official",
+        "url": "https://biztoc.com/x/14984a8d319b8364",
         "source": "Biztoc.com",
-        "published_at": "2026-12-26T17:55:30Z"
+        "published_at": "2026-12-26T23:33:01Z"
       },
       {
-        "title": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
-        "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012",
-        "source": "CBC News",
-        "published_at": "2026-12-26T15:54:48Z"
-      },
-      {
-        "title": "Giant balloons from Egypt land in Israel's Gaza border area",
-        "url": "https://www.israelnationalnews.com/news/439572",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-26T15:46:28Z"
-      },
-      {
-        "title": "Groundbreaking report details Italy’s complicity in the Gaza genocide",
-        "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
-        "source": "Mondoweiss",
-        "published_at": "2026-12-26T14:30:00Z"
-      },
-      {
-        "title": "Israeli strikes kill four people in Gaza",
-        "url": "https://www.rte.ie/news/world/2026/1226/1604065-gaza-deaths/",
-        "source": "RTE",
-        "published_at": "2026-12-26T13:56:22Z"
-      },
-      {
-        "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-26T13:13:59Z"
-      },
-      {
-        "title": "Israel: Two terrorists eliminated in northern Gaza",
-        "url": "https://biztoc.com/x/619860d75fb6dc56",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-26T12:02:18Z"
-      },
-      {
-        "title": "Israel: Two terrorist eliminated in northern Gaza",
-        "url": "https://biztoc.com/x/615873744941c631",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-26T11:31:15Z"
+        "title": "Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
+        "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israel-says-it-killed-head-of-hamas-west-bank-headquarters-in-gaza-strike/000001a2-b45b-da8c-a9e3-feffbf7b0000",
+        "source": "Haaretz",
+        "published_at": "2026-12-26T22:01:42Z"
       }
     ],
     "sudan-civil-war": [
       {
-        "title": "Qatar , five Arab and Islamic states voice deep concern over latest developments on Sudan Eastern Border",
-        "url": "https://thepeninsulaqatar.com/article/27/12/2026/qatar-five-arab-and-islamic-states-voice-deep-concern-over-latest-developments-on-sudans-eastern-border",
-        "source": "thepeninsulaqatar.com",
+        "title": "Ethiopia : Three Dead As Sudan Army Says RSF Attacked From Ethiopia",
+        "url": "https://allafrica.com/stories/202612280010.html",
+        "source": "allafrica.com",
         "provider": "GDELT",
-        "published_at": "2026-12-27T21:15:00Z",
+        "published_at": "2026-12-28T06:00:00Z",
         "language": "English",
-        "source_country": "Qatar"
+        "source_country": "Nigeria"
       },
       {
-        "title": "Sudan declares Ethiopia an aggressor state",
-        "url": "https://www.azernews.az/region/270003.html",
-        "source": "azernews.az",
+        "title": "Pakistan , five countries warn Ethiopia border could become new flashpoint in Sudan war",
+        "url": "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
+        "source": "geo.tv",
         "provider": "GDELT",
-        "published_at": "2026-12-27T21:15:00Z",
+        "published_at": "2026-12-28T03:30:00Z",
         "language": "English",
-        "source_country": "Azerbaijan"
+        "source_country": "Pakistan"
       },
       {
-        "title": "6 countries voice concern over reported RSF crossing from Ethiopia into Sudan",
-        "url": "http://www.bignewsnetwork.com/news/279528358/6-countries-voice-concern-over-reported-rsf-crossing-from-ethiopia-into-sudan",
-        "source": "bignewsnetwork.com",
+        "title": "Sudan declares Ethiopia an aggressor state amid rising border tensions - Xinhua",
+        "url": "https://english.news.cn/20261228/a744c721371848249e45fe4c2cb02d02/c.html",
+        "source": "english.news.cn",
         "provider": "GDELT",
-        "published_at": "2026-12-27T20:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "published_at": "2026-12-28T01:00:00Z",
+        "language": "English"
       },
       {
-        "title": "Arab News | Sudan says it recalled ambassador in Ethiopia after border conflict",
-        "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T20:30:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
+        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-27T02:30:37Z"
       },
       {
         "title": "Ethiopia rejects Sudan’s accusations of backing RSF attacks",
@@ -166,6 +132,30 @@
       }
     ],
     "myanmar-civil-war": [
+      {
+        "title": "AA tells Myanmar junta to halt airstrikes and offensives before calling for disarmament",
+        "url": "https://www.bnionline.net/en/news/aa-tells-myanmar-junta-halt-airstrikes-and-offensives-calling-disarmament",
+        "source": "bnionline.net",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T19:15:00Z",
+        "language": "English",
+        "source_country": "Myanmar"
+      },
+      {
+        "title": "Myanmar Junta Declared a Christmas Truce Days After Destroying Churches in Chin State",
+        "url": "https://www.latintimes.com/myanmar-christmas-ceasefire-church-strikes-603492",
+        "source": "latintimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-27T17:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Burma’s Junta Offers a Territory to a U.S.-Sanctioned Drug Army That Guards Chinese Rare Earth Mines",
+        "url": "https://www.thegatewaypundit.com/2026/12/burmas-junta-offers-territory-u-s-sanctioned-drug/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-27T00:20:20Z"
+      },
       {
         "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
         "url": "https://abcnews.com/International/wireStory/thailand-acts-curb-toxic-runoff-rare-earth-mines-139161750",
@@ -195,21 +185,27 @@
         "url": "https://www.channelnewsasia.com/asia/myanmar-sentences-thais-prison-scams-6729821",
         "source": "CNA",
         "published_at": "2026-12-21T12:00:27Z"
-      },
-      {
-        "title": "Burma’s Junta Leader Tells Rebels to Disarm While Chinese-Built Planes Keep Bombing Them",
-        "url": "https://www.thegatewaypundit.com/2026/12/burmas-junta-leader-tells-rebels-disarm-while-chinese/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-20T01:20:37Z"
-      },
-      {
-        "title": "Manipur CM inspects Indo-Myanmar border fencing amid protests during Churachandpur visit",
-        "url": "https://m.economictimes.com/news/politics-and-nation/manipur-cm-inspects-indo-myanmar-border-fencing-amid-protests-during-churachandpur-visit/articleshow/136811332.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-17T06:15:50Z"
       }
     ],
     "yemen-civil-war": [
+      {
+        "title": "Houthis’ Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
+        "url": "https://www.juancole.com/2026/12/houthis-missile-setbacks.html",
+        "source": "Juancole.com",
+        "published_at": "2026-12-27T05:15:53Z"
+      },
+      {
+        "title": "Houthi Cruise Missile Attack On Riyadh Kills Two Women, Injures 24",
+        "url": "https://biztoc.com/x/22e9840e31154e4a",
+        "source": "Biztoc.com",
+        "published_at": "2026-12-27T01:42:12Z"
+      },
+      {
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies - Al Jazeera",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187158818",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-26T23:32:59Z"
+      },
       {
         "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
         "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
@@ -233,45 +229,48 @@
         "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718",
         "source": "DW (English)",
         "published_at": "2026-12-26T17:20:00Z"
-      },
-      {
-        "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-        "url": "https://m.economictimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-26T14:52:37Z"
-      },
-      {
-        "title": "Fuel vessel struck at Yemen's Ras Isa port amid ongoing Houthi conflict",
-        "url": "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html",
-        "source": "Business Standard",
-        "published_at": "2026-12-26T02:50:12Z"
-      },
-      {
-        "title": "Iran-Backed Houthis Accused of Executing Children in Front of Their Mothers in Yemeni Village",
-        "url": "https://www.thegatewaypundit.com/2026/12/iran-backed-houthis-accused-executing-children-front-their/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-26T01:00:53Z"
-      },
-      {
-        "title": "Air attack kills two at Yemen fuel port",
-        "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-25T17:51:58Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "Thousands expected at anti-government rallies across Israel as police ramp up security",
-        "url": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-live/.premium/pro-netanyahu-rallies-police-double-forces-as-tel-aviv-braces-for-unrest/000001a2-b327-da8c-a9e3-fbff38f60000",
-        "source": "Haaretz",
-        "published_at": "2026-12-26T17:02:56Z"
+        "title": "Israel kills Hezbollah military chief in major attack in Lebanon – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/28/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon-30/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T06:00:00Z",
+        "language": "English",
+        "source_country": "Ghana"
       },
       {
-        "title": "War and inflation define uncertain future prospects for Iranians",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-26T06:26:45Z"
+        "title": "Araghchi reverses course on Iran nuclear weapons fatwa",
+        "url": "https://www.israelnationalnews.com/news/439732",
+        "source": "israelnationalnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T05:45:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "Israel Eisenkot vows a firm hand after violent anti - government protests , and other Mideast news",
+        "url": "https://isp.netscape.com:443/news/world/story/0001/20261228/06b9ffa293c44917b64384025629e09f",
+        "source": "isp.netscape.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T05:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Senior Hezbollah commander killed in Israeli strike",
+        "url": "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/",
+        "source": "RTE",
+        "published_at": "2026-12-27T05:11:54Z"
+      },
+      {
+        "title": "Israeli military kills Hezbollah commander, group says",
+        "url": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-27T04:49:58Z"
       }
     ],
     "libya-fragmentation": [
@@ -302,28 +301,22 @@
     ],
     "syria-transition-crisis": [
       {
-        "title": "The language of Jesus, on the lips of Syria’s children",
-        "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-25T09:28:42Z"
+        "title": "Vandals Burn Christmas Tree, Threaten “Infidels” at Syrian Church a Day After Trump Praises al-Sharaa",
+        "url": "https://www.thegatewaypundit.com/2026/12/vandals-burn-christmas-tree-threaten-infidels-syrian-church/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-26T22:20:01Z"
       },
       {
-        "title": "A Christmas Of Fear For Syria's Ancient Christian Community",
-        "url": "https://www.zerohedge.com/geopolitical/christmas-fear-syrias-ancient-christian-community",
-        "source": "Zerohedge.com",
-        "published_at": "2026-12-25T05:35:00Z"
+        "title": "Syrian mother and toddler daughter deported from Germany",
+        "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655",
+        "source": "DW (English)",
+        "published_at": "2026-12-26T20:30:00Z"
       },
       {
-        "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-        "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-        "source": "OilPrice.com",
-        "published_at": "2026-12-24T16:00:00Z"
-      },
-      {
-        "title": "Several injured in car explosion in Syria’s Damascus",
-        "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-24T15:00:34Z"
+        "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+        "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655",
+        "source": "DW (English)",
+        "published_at": "2026-12-26T20:30:00Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -376,15 +369,18 @@
         "published_at": "2026-12-22T04:00:00Z",
         "language": "English",
         "source_country": "United States"
-      },
-      {
-        "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
-        "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-20T16:57:43Z"
       }
     ],
     "somalia-al-shabaab-insurgency": [
+      {
+        "title": "Somalia : Morning Brief Embassy Warns on Remittance Ban , Biihi Named Land Forces Chief",
+        "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-embassy-warns-on-remittance-ban-biihi-named-land-forces-chief",
+        "source": "garoweonline.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-28T06:00:00Z",
+        "language": "English",
+        "source_country": "Somalia"
+      },
       {
         "title": "Trump moves to ban US money transfers to Somalia over fraud , terror concerns",
         "url": "https://www.israelnationalnews.com/news/439701",
@@ -411,15 +407,6 @@
         "published_at": "2026-12-24T16:00:00Z",
         "language": "English",
         "source_country": "South Africa"
-      },
-      {
-        "title": "UN renews African Union peacekeeping mission in Somalia",
-        "url": "https://www.reporterherald.com/2026/12/24/un-african-union-peacekeeping-mission-somalia/",
-        "source": "reporterherald.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-24T16:00:00Z",
-        "language": "English",
-        "source_country": "United States"
       },
       {
         "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
@@ -495,34 +482,7 @@
       }
     ],
     "colombia-armed-groups-transition": [],
-    "armenia-azerbaijan-peace-process": [
-      {
-        "title": "Armenia in 2026 : Between External Pressures and Strategic Uncertainty - The Armenian Mirror - Spectator",
-        "url": "https://mirrorspectator.com/2026/12/27/armenia-in-2026-between-external-pressures-and-strategic-uncertainty/",
-        "source": "mirrorspectator.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T18:15:00Z",
-        "language": "English",
-        "source_country": "Armenia"
-      },
-      {
-        "title": "Arega Hovsepyan warns of attempts to falsify the Armenian identity of Dadivank , Amaras and Gandzasar",
-        "url": "https://www.pan.am/en/629214",
-        "source": "pan.am",
-        "provider": "GDELT",
-        "published_at": "2026-12-25T12:00:00Z",
-        "language": "English"
-      },
-      {
-        "title": "Azerbaijan completes 97 % of Horadiz – Aghband highway project ( VIDEO )",
-        "url": "https://www.trend.az/azerbaijan/4259952.html",
-        "source": "trend.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-21T06:15:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
-      }
-    ],
+    "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
         "title": "China Uses Spies in Its Hunt for Taiwan’s Chips",
@@ -551,92 +511,31 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief ceasefire ends - and warns Vladimir Putin is stockpiling missiles for new 'massive attack'",
+        "url": "https://www.dailymail.com/news/article-16395309/Volodymyr-Zelensky-Russia-ballistics-North-Korea-Vladimir-Putin-missiles-new-massive-attack.html",
+        "source": "Dailymail.com",
+        "published_at": "2026-12-26T21:15:20Z"
+      },
+      {
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-26T18:44:12Z"
+      },
+      {
         "title": "Kim Jong Un's teenage daughter hits the slopes as North Korea courts tourists",
         "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-opens-ski-033759397.html",
         "source": "Yahoo Entertainment",
         "published_at": "2026-12-26T03:37:59Z"
-      },
-      {
-        "title": "The North Koreans risking all on the perilous journey to reach South Korea",
-        "url": "https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-25T01:47:56Z"
       }
     ],
-    "india-pakistan-kashmir-conflict": [
-      {
-        "title": "Snowfall brings life to a halt in Indian - controlled Kashmir",
-        "url": "https://lancasteronline.com/news/world/snowfall-brings-life-to-a-halt-in-indian-controlled-kashmir/article_6d67c8ef-c8c9-59ef-bc68-c07b296b7ee5.html",
-        "source": "lancasteronline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T18:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      }
-    ],
+    "india-pakistan-kashmir-conflict": [],
     "ethiopia-northern-conflict": [
       {
-        "title": "Arab News | Sudan says it recalled ambassador in Ethiopia after border conflict",
-        "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T20:30:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
-      },
-      {
-        "title": "Sudan says it recalled ambassador in Ethiopia Addis Ababa after border conflict",
-        "url": "https://ksevradio.com/sudan-says-it-recalled-ambassador-in-ethiopias-addis-ababa-after-border-conflict/",
-        "source": "ksevradio.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T20:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Pakistan , five other Muslim countries warn against escalation after reported RSF entry into Sudan",
-        "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
-        "source": "tribune.com.pk",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T18:45:00Z",
-        "language": "English",
-        "source_country": "Pakistan"
-      },
-      {
-        "title": "Arab News | 6 nations warn of escalation after armed incursion on Sudan eastern border",
-        "url": "https://www.arabnews.com/middle-east/6-nations-warn-of-escalation-after-armed-incursion-on-sudans-eastern-border-3017958",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T17:45:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
-      },
-      {
-        "title": "Thousands flee as fighting rages near Sudan - Ethiopia border",
-        "url": "https://www.standardmedia.co.ke/africa/article/2001564969/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
-        "source": "standardmedia.co.ke",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T17:30:00Z",
-        "language": "English",
-        "source_country": "Kenya"
-      },
-      {
-        "title": "Sudan war reaches Ethiopian border as nearly 5 , 000 flee Gallabat",
-        "url": "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat",
-        "source": "middleeasteye.net",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T15:45:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Two killed , 24 injured as missile debris falls on Riyadh after Houthi attack",
-        "url": "https://tradearabia.com:443/News/491803/Two-killed-24-injured-as-missile-debris-falls-on-Riyadh-after-Houthi-attack",
-        "source": "tradearabia.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T04:30:00Z",
-        "language": "English",
-        "source_country": "United Arab Emirates"
+        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-27T02:30:37Z"
       },
       {
         "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
@@ -645,44 +544,7 @@
         "published_at": "2026-12-24T18:01:52Z"
       }
     ],
-    "nigeria-internal-security-crisis": [
-      {
-        "title": "2027 elections : Ex - NANS presidents urge Kaduna residents to shun violence",
-        "url": "https://nationalaccordnewspaper.com/2027-elections-ex-nans-presidents-urge-kaduna-residents-to-shun-violence/",
-        "source": "nationalaccordnewspaper.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T21:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Christmas : Omo - Agege urges end to violence , demands government accountability",
-        "url": "https://www.premiumtimesng.com/regional/south-south-regional/935159-christmas-omo-agege-urges-end-to-violence-demands-government-accountability.html",
-        "source": "premiumtimesng.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T21:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "2027 elections : Ex - NANs Presidents caution Kaduna against violence - Blueprint Newspapers Limited",
-        "url": "https://blueprint.ng/2027-elections-ex-nans-presidents-caution-kaduna-against-violence/",
-        "source": "blueprint.ng",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T17:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "ISWAP fighters invade Cameroon , kill soldiers amid fresh Lake Chad violence",
-        "url": "https://blueprint.ng/iswap-fighters-invade-cameroon-kill-soldiers-amid-fresh-lake-chad-violence/",
-        "source": "blueprint.ng",
-        "provider": "GDELT",
-        "published_at": "2026-12-27T17:30:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      }
-    ],
+    "nigeria-internal-security-crisis": [],
     "afghanistan-governance-security-crisis": [
       {
         "title": "Taliban’s human rights violations increase significantly after morality law imposed - new study",
