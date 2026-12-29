@@ -1,14 +1,78 @@
 {
-  "generated_at": "2026-12-29T02:05:54.994Z",
+  "generated_at": "2026-12-29T07:11:30.501Z",
   "provider": "GDELT + Google News",
   "items": {
     "politics": [
       {
+        "title": "What next for Cuba’s government? - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd09rMkNUb2s4UlVyVTl4c2J4TjlDQkdZdkRpdXNOLVoxV3NOMVM0dlFKaDJjMFd5dnNkZnlxOTk3ZS1DblBaYnFyXzlYeVl1WC0tVnJxUWh3VS1ZNE44aGUxQjJPaS05OTU5X0JOLTZfT3J3bzVfWEpIa2dTOXA3V1pTWUxoYi1JZGZBaGkxTWt4Q2xESUJWZE9zZGpmbV9i?oc=5",
+        "source": "The Guardian",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Beyond the Court: Patients Take Center Stage at Texas Children’s Hoopfest - Texas Children's",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVIwbE85WkZvN0xUaXpnQkNXX2YwMW1xdkE2Q3hRS3ZwVlZiMkh6d2xhVEg1dVZyMXZTUXBIU1ZxekcwbDVDa1BzQ0ZmLTVYY2U5U2VhVTNxeWlQRlJRZmFxMTVZSHdkdDB0aXlGMmVnOXJSVThvRDNHX0NpRWp1VDdsOXFnMngxRWFRSlFpd0xNeWNQdWo3VWZNR1ZBbWR1V1dKbEItMkdpNWxLTmo5OE5XSmhNV3RLSlBB?oc=5",
+        "source": "Texas Children's",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:32:25.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Darrell Steinberg is confirmed for California Supreme Court seat - KCRA",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVRhRHN1OUswdGk0LWxmMjJDOUZhZ0V6UmwtUTh2N2hFNjFaTWhfXzFkQ2dIQ2RHemRFSDNUMDFORVhzR3ROVzM2N3FDNnJNLURnX196Q1BfT0E3WHZwbG5XbThpdTVwQTBtZXBpTGRIX3I3ZjNwTmdPV0stQkliYjZkTzRWcW81enVqRWk1VU9oWGRTSS1jOGhwdElrNU5YMm00?oc=5",
+        "source": "KCRA",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:28:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "District Attorney Dan Dow Supports Motion to Disqualify Justice Steinberg from Death Row Commutation - County of San Luis Obispo (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNUjU4djUxTXp2cWhuaU12WE5FamhDdmJmUXpzWmQyTE1fRi1yWUZOOHRZZkNwYmFQT2ZQb3JqcFhXQjAxUlFOb211QzJGM3FiVmVMenh1bkgwczVBczdud0ZiRlJXcFp2aHFpWXRxMG9nWEo5ZXhWS1ZxY0xSTVFwa0xBWXBCcG02S3Z4dFRCQTdkZUV0LVhMQnFqbnc5N3E3TzdxNGFUSUFWc1RFM3hEN2l3bTB0TkVNbi1QUF9hWkltOF9FdGI0YkZtbTJqZUFWSUFhcksyUHpLX1FuMHlneDlUbEVQRjQya1JpcXhLSlJBeXBTbUtnMWpid0JLTi1HYzNFbUE2eGFISk9YX254T0tZNGgtWkNISmc?oc=5",
+        "source": "County of San Luis Obispo (.gov)",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Former lawmaker, Sacramento mayor becomes California's newest state Supreme Court justice - Courthouse News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORi1SV3NlVGtOWlhwOElwcGhJR0EzTEJYb0thb01fYXpOX25kNVBCUnBBZzVlS0xVeF9UaFNnVGNxbnRtQUw5bWYwTl8zME9YRWdTRVV0Y19TRkFKWVRENGV6aWFMNU1SdTFGdnNaeE05SkU3VW5IZjl2Z2pFWUFFeFBYRUk2R1FzY0lOajdac0FURHk5TzZCeGE3bzVybXo2dllYWEgwVjNCcXpTcnFTa0JjMW1MWUwzRmc?oc=5",
+        "source": "Courthouse News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:10:53.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The election changed who leads, but not what Arizonans want - Arizona Capitol Times",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0JyR1dsNXFoQkcxRmJoR2NIRTBOOEJOTFUtTXlnbVlSRlpHSVcyN0NDVVpTSjVLZDRaSnVyaHFia1ZlUXY5WTdVN1huZHVkZ0JPTmRNN2JnVl9IdkItMXBIZ2NhNmgwbnpxcW53d2FwVVBjOUdXQ2xjOVdabzhYWlZIZW5JRENjNzc2eVhFS0h0bDl1RmJLLUFNOWN1VVUwRnJlUg?oc=5",
+        "source": "Arizona Capitol Times",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:00:23.000Z",
+        "language": "English"
+      },
+      {
         "title": "Court rules Education Department unlawfully ended $50 million grant to Duke - The Duke Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRWNvZC12VmJtSUZyaWlaNjFJOHlfMVRtdjhuQnNxU295dHgyalY1VThzSHViNUdhdER3dlFVc0hSYkRnMk8tMTBxdC14VDBLa3RiVnNyUW5iN01ZdVQ1Nnp5Y2hvMllnc25aaWUwVFhtZFNqaG5SUVgwaDBVQU95TGQ1NVp3TWMyUF9LLV9LbjJTNnJHRVpKQmMtMktqdHc2WjNBT2w4UmhqeGFCQjl4eENCVmlkN3pFY3FXWWljeV9PSFNfRkRIT0Y2SDVXdWR2UkRMNXUxUnZ3R3dUa3YtNUQybWJVSEd2ZWUxTlo3U0kyMDNscjJjVXp1WmNVTTFhMGc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVUpkYnlNb0hlUVRhU1BCR2JkRmlZLUY1NWxQR01YcVFYUDNlQlQ5Y1JiTDlPbHhFcDNkcTA3Z2hPcXN2M0VfdW1wdnVQTmVvcl9yZWJycXJUaEluUkZuY0JxNGx0cHgtek5hei1GWDhWaGhiVGM1MlFGUlRLTk05WFZaZWZKc0Q0blQwR1NpNVR0VTZSdW51Q0xwRjBxeVRhM2pKVk50SE43cHhHLXFrSW9WUU5SQWY5TjdzRWY1dklaMG1ocmxlWnMzb243T1d1RXo1NzJPaGw4UXVfanhMRGMwTzNGb1dxV0IwVXVnVmozWWxUMnpIN3BDd2Y?oc=5",
         "source": "The Duke Chronicle",
         "provider": "Google News",
-        "published_at": "2026-12-29T01:05:21.000Z",
+        "published_at": "2026-12-29T01:28:32.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Steinberg unanimously confirmed to California Supreme Court after contentious hearing - Daily Journal",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZW1pSkJNTnNoWGR2bkxhYmRVZXM3X20wX2liNmwxS25DbEY1TkxpOEhDc2lucWF5aEVsZ0lDZFBiaEpFY01sWWZQdy1VUnF3c0dMbzB2MXpTR0syUVNOd0Q2M0NuTl9UaWowWGpuTzJfalltX3RkMHc3NVI4M1A2Z3luR2duV1RUSTgzMko4WTRvR3NkQXZldGZfR2N3YXQydUUwVEc0dVJ0V093cXJfR2kzaVNxb3FvUTJubGRzN3N1Ym9HVEVLSWZB?oc=5",
+        "source": "Daily Journal",
+        "provider": "Google News",
+        "published_at": "2026-12-29T00:56:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Federal Court Blocks Backdoor Medicaid Work Requirements for People with Disabilities and Chronic Conditions - Democracy Forward",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdXlDT3h0NlhIa0NmM3BNSkp2ek1RdHVZQ0pIdGlzNEZkYnV6d212akliYmFRd2V6alg0cm1uRlF5aWpiN0FMSVphc3k5d3EtWno3elB1ODA1dFB6WHJXS0hyQkJMdHJMeTVuZnBMZk9lcy1raWZ3bE1DbHlkT2VTTHlTV3hYSGlGclBPSG81bF85WmxWOGRfYy0zNnpqSHZuemw4b3ppeTNKbHlXOXdvaVF2d0UwWHdWRGQ0aVJpUlh6NVhQbHMwZm9Jb3ZuQ0QtVm5EMnBhZ0xHNEhBV0RZeXlVYjZjZlEwVkJqTWF6WQ?oc=5",
+        "source": "Democracy Forward",
+        "provider": "Google News",
+        "published_at": "2026-12-29T00:10:20.000Z",
         "language": "English"
       },
       {
@@ -17,14 +81,6 @@
         "source": "AP News",
         "provider": "Google News",
         "published_at": "2026-12-28T22:51:43.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Darrell Steinberg faces confirmation hearing for California Supreme Court seat - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVRhRHN1OUswdGk0LWxmMjJDOUZhZ0V6UmwtUTh2N2hFNjFaTWhfXzFkQ2dIQ2RHemRFSDNUMDFORVhzR3ROVzM2N3FDNnJNLURnX196Q1BfT0E3WHZwbG5XbThpdTVwQTBtZXBpTGRIX3I3ZjNwTmdPV0stQkliYjZkTzRWcW81enVqRWk1VU9oWGRTSS1jOGhwdElrNU5YMm00?oc=5",
-        "source": "KCRA",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:20:00.000Z",
         "language": "English"
       },
       {
@@ -58,71 +114,55 @@
         "provider": "Google News",
         "published_at": "2026-12-28T21:34:44.000Z",
         "language": "English"
-      },
-      {
-        "title": "Federal Court Blocks Backdoor Medicaid Work Requirements for People with Disabilities and Chronic Conditions - Democracy Forward",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdXlDT3h0NlhIa0NmM3BNSkp2ek1RdHVZQ0pIdGlzNEZkYnV6d212akliYmFRd2V6alg0cm1uRlF5aWpiN0FMSVphc3k5d3EtWno3elB1ODA1dFB6WHJXS0hyQkJMdHJMeTVuZnBMZk9lcy1raWZ3bE1DbHlkT2VTTHlTV3hYSGlGclBPSG81bF85WmxWOGRfYy0zNnpqSHZuemw4b3ppeTNKbHlXOXdvaVF2d0UwWHdWRGQ0aVJpUlh6NVhQbHMwZm9Jb3ZuQ0QtVm5EMnBhZ0xHNEhBV0RZeXlVYjZjZlEwVkJqTWF6WQ?oc=5",
-        "source": "Democracy Forward",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:20:20.000Z",
-        "language": "English"
-      },
-      {
-        "title": "MD court denies challenge to closed primary elections - Maryland Daily Record",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZiY2I3ZGdEYWE1M2dFVkJDVUZlWDVkMTlVSnZfNnBJOE9DUHljVHl3R1BXd3VIdkNxRUJsNHBXZHNjUXJ6MmNJV2ZUZlpCeG9faXpybnBsc2otcHA4OTVTWjVRYWN4WDJSVTN1ZTNpYVJnYjFuQUpNckwyZVZmX2FUQmtWMkNR?oc=5",
-        "source": "Maryland Daily Record",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:50:05.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
-        "source": "Reuters",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:49:47.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms - PBS",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2lQRDR0MU42cGY0UGp4N2FFaWJYTXNjbVRmak5GQ3NrUlVQMlA1ZWRwZWZZOGE2SjVNMnpHU0xjNkQxelJ1VDBNb0V4NHJaTExtRHhuaXBNT09kNW5yM1hJUThxZVlpZXRNRWFPWllsN3l4TGhvZmNPS1Q4MEJUYzhOaXZranhUT1l3RFB2Z2NqUEJUYlV5S3FTZ2tsOXRsa3gyUTNpOHU4ZU1EaHRFNUQ2VjY?oc=5",
-        "source": "PBS",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:36:21.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Federal Court Blocks Backdoor Medicaid Work Requirements for People with Disabilities and Chronic Conditions - National Health Law Program",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3JvWm9BeThna3VWS2tPZkgzQ0NFYmx0VTNOTjRKQTZPTlEtQzJfNWdkLTVNMUsyd2JqMmp0dlRjTEdVeWt1dHV5TzVfdUI4dWNxT2wxNWxST0hzaGNaSUMydXdVRUdWNk02MjQ5cGVtckRqMWUteElIR1pMaXRNWTctc0pKUzkzWkx2Q3FJYk9oODZ3MnpySDlhZm0xWHRPRUFxRkVJVjZWVUtDaDRUekh3RzhQbUtzTUhlNWZBMVZHV2YxVS1WSkQxLTUxTDJ0cVE?oc=5",
-        "source": "National Health Law Program",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:33:47.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Malliotakis Celebrates Signing of Historic Veterans Legislation - House.gov",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3lsaHRkSWNsemdjRV9lUnQ5NWp0amJxZFNPUlV1bnhjOFl6MkZ3N2hFTkFpd2FVMWV4OWp3NHdSVjYyTklxSC1jNXpvWFlpb0VnSHZ0S0ZkN0FUVGsxZWdkQWdDY0R5TnVheWt0aWliSUd0QlQ4SnotZEx0TkxDaWVEYmtlbzU5ZVpOSFVhQnlORXRFQ2F4ZHZIMkMxVm5ROS03Rm96OGVXOF9ud3l6Mw?oc=5",
-        "source": "House.gov",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:32:40.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Senate Majority Leader John Thune signals government shutdown is all but averted - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnhWbTRxLUVQMWp1QkxFYVV4Z05TY2JIbzE5RklhN2RFOW94eTFaeS1xWDdQcmxlRkxuaE1VbjFtSzUtbmxsUEtuLXJIaDM1NmlrYnNuY2VEWFJfRFVCcUlfanBtQ3c3OHRtbmZFZzBCelJLcklVeHVUMDBUdzdTOE5zU01iSDBBakVycUZwQlVOZDlDaEJBMmlxUm5aNjM0cThuSUVpczZtSTB6N1HSAbMBQVVfeXFMTWpmSjNiaDNBZ0RBZjBIRW05ZDFpSXgxNXhWSFlwOUlfT2djeUp4d3FxSU5kWVhYTFhtTUZydWRiYkhvQVFyTlZaWFY5NFJLSTloM1VHZ3huRmYtVE5HRFYwYzZteVZMS3NWVC01akdXMjdxZ3VldDZCVjlud3N1LXFmLUgyN1BYSlVNV3l2c0I3ZjFzNlRRWGRBeUhBYXJ3OFRfVDgtYVF6MDFqZlBrYkxMUW8?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:28:28.000Z",
-        "language": "English"
       }
     ],
     "security": [
+      {
+        "title": "Why has the US struck Cuba and what do we know so far? - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+        "source": "BBC",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:18:53.000Z",
+        "language": "English"
+      },
       {
         "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
         "source": "Reuters",
         "provider": "Google News",
-        "published_at": "2026-12-29T01:41:40.000Z",
+        "published_at": "2026-12-29T04:33:43.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cuba defiant as Trump threatens more US attacks - AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vTFpLMk1qQjM3N3FUUmx4c0RCSV94TDdLWjBocGJMdm5GRGlrTWpDQVp4QlRyNzJvU2lCYnZEaV9mZlFDcUE0RFF0Sk1MT1RTMElWNkxmMV8yNy0yZG1TS2NaOUVodVpnd29UeEhhQ1RfSEdFY2c?oc=5",
+        "source": "AFP.com",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:56:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern - AP News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+        "source": "AP News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:51:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+        "source": "The New York Times",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:57:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "U.S. launches military strike on Cuba - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
+        "source": "NBC News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:46:00.000Z",
         "language": "English"
       },
       {
@@ -130,7 +170,7 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
         "source": "AP News",
         "provider": "Google News",
-        "published_at": "2026-12-29T00:58:00.000Z",
+        "published_at": "2026-12-29T02:04:00.000Z",
         "language": "English"
       },
       {
@@ -158,14 +198,6 @@
         "language": "English"
       },
       {
-        "title": "U.S. launches military strike on Cuba - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
-        "source": "NBC News",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:28:00.000Z",
-        "language": "English"
-      },
-      {
         "title": "Global: Likely unlawful US military attack threatens to further deteriorate the rights of the Cuban people - Amnesty International",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVVR5S2ZMc2R4QTZDX2g2ZW1sQlh0Vi0yak4tNmplbGZiMFczdThSN2hzMXpGYlpIODkybmY5OWZHNnZGdWJJUWZzSjNyd1hPM1hWcEMtRk1HdUpTUnF3VTBDUm8zaEk0a29aWVZQNFRJdmdXbnh4Q0cta1NEWGNyeC1MeTN1cmo2SDU1R0p5OGc0SV8yZ3lxaHFpVlZYZjhoY3FMajB3TUhmQXFIbFBnRWllTkpFdEJkdzFKRW9xbEFTMnBUQWxha3hrSFVfRTJmLU1lX05ubnFBVkROWllkTzQ3S0JDbG9NbTYxeGU3M2lmZ0drTkszYkdpTElFYXVralVyOEVvNDdaOGhnbU5ZdUZ4b0s?oc=5",
         "source": "Amnesty International",
@@ -179,14 +211,6 @@
         "source": "PBS",
         "provider": "Google News",
         "published_at": "2026-12-28T21:54:12.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern - AP News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
-        "source": "AP News",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:03:00.000Z",
         "language": "English"
       },
       {
@@ -204,39 +228,55 @@
         "provider": "Google News",
         "published_at": "2026-12-28T19:34:09.000Z",
         "language": "English"
-      },
-      {
-        "title": "World reacts to US military attack on Cuba - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
-        "source": "Al Jazeera",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:25:07.000Z",
-        "language": "English"
-      },
-      {
-        "title": "US launches military attack on Cuba, in what Trump calls ‘precision strikes’ - Breaking Defense",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0RTVDVJLVNTLVV3Qk9PSVFFekdJMVVDR3FvNHNyWkxUMWYtNV9pMXZLVXNPMndRUTk3R1FaWVdEWlJiVmRpZDNkSGtHdW5vN09EajJiZXVTQ2FwU2c3c0NKVVhhVUhYNjFoLVFjNTdldkRJQU1wYTBxV3lDOWlUa0kzZXJSYnNDX3U4VGFEaDF5ZjctRW1YX0d2Y05EYTdKRkpvemh1NE9IY09Rc05ZbA?oc=5",
-        "source": "Breaking Defense",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:09:59.000Z",
-        "language": "English"
-      },
-      {
-        "title": "US launches strike against Cuba, Trump says - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5",
-        "source": "Al Jazeera",
-        "provider": "Google News",
-        "published_at": "2026-12-28T16:02:50.000Z",
-        "language": "English"
       }
     ],
     "economy": [
       {
-        "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-        "source": "Bloomberg",
+        "title": "Wilkes projected to lose 210 jobs in 2027 - Journal-Patriot",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUEJjVFJOUE1JaklRUWo3SWlROG96aUg5QXhPU0s0MnN0RHd0RXRadG16cjRTLWl1bnoyb20tcFJPbGFkLWs4S3J4VWVrU0w5a0xUQW5kdmJDSHVIdk81ODRQN0JWUUQ0MXB5czA1NzlSS19jV00zTGpiZ3lkakMtZktSOURpcXFLSlJCaDhjOWtYcWhEMXk1b2w3aW1halJpSE15aTRfaXFuVlUwMkI0OHRqZ2FnMU1waHkxNGJqdzN3Nmx4c2c?oc=5",
+        "source": "Journal-Patriot",
         "provider": "Google News",
-        "published_at": "2026-12-29T01:44:26.000Z",
+        "published_at": "2026-12-29T06:49:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UK Markets Brief: A Resilient 2026 in Numbers, and What Comes Next In January - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2dOc2xGc0RwUV9FSk42OWpnZVlhN0VtOUpicVRTc2taZmZ4YXFBd0lTWWJrT2hVSmdtd1Z6V0JiM2tyVzdOZjQ0Z2tIWUx1QXJubWtlQzdMTzlHY1lmbTE0YWUwaVhnU1NHU0RXdTNzYlJxMExRRHNncktxSWpldTk1dDR0N2NmcklONE5NRFl0bmpJMTQyd1ZjYl9rNTJUMjZkcmVoUUZBZEZx?oc=5",
+        "source": "Morningstar",
+        "provider": "Google News",
+        "published_at": "2026-12-29T06:10:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+        "source": "Bloomberg.com",
+        "provider": "Google News",
+        "published_at": "2026-12-29T06:03:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+        "source": "CNBC",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:53:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNengzckVvWGV2TWtIYUI5NUJkVm51dy1MVU1Ec2FGd2htMEVHbXZ3YVBtcEcxZlVtUk93MFAwWmJreXlta1k0b2NSckIwbEd4TWQ1XzBWdkdDd2lvUVl5bXRBdllLRnB0Zjk0cVNObExYeWZDeGk5bWNKaGNoc1FuNldBd2h3S1pZRkRELVV3enRka0J6WUN0RDhhSmM3MGRJdVkyZ2NR0gGrAUFVX3lxTE00Y1lrUUNPQTZEdzd0TWpwQWlDb201SW5uZ2tMY21yZF85VGtKUFlfa01xY3p5amhVT0ZseFFlVF9VSFNFMmtqcTFkZmFta0wzMkRtdTdqdExoOHUwMDE5YjUtSUJidU5OOWZPcmVSQTNmR3IxTlM4QWREa3I0azVBTjdZN0xCWmdVM2J6b0F0VkU3SWNpZEQ3Z2lDTV9vQVR2SklZalNvSUVZcw?oc=5",
+        "source": "Al Jazeera",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:38:04.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2026-12-29T01:46:09.000Z",
         "language": "English"
       },
       {
@@ -252,7 +292,7 @@
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVV3OW5XdUZUYjdXV19IS19RYUtib2hUYkpFWDVQQUVaUkNzZlhhRGJIaExobzZLM204TGVZVkEyVW9iRlVoZXNoVUh6cmJJOThlZjNLMnZxREttNmZNN2trNndnZzZFNWgtN0s3WkdLOEh5U2Z3WXEwd2dYcFE0bDdVN3pyUXpXS056NGpOQVBWRVY3RHJ4Zjkzd1dvNGpWelZPTEdB?oc=5",
         "source": "The University of Utah",
         "provider": "Google News",
-        "published_at": "2026-12-28T23:18:44.000Z",
+        "published_at": "2026-12-28T23:28:13.000Z",
         "language": "English"
       },
       {
@@ -302,49 +342,81 @@
         "provider": "Google News",
         "published_at": "2026-12-28T21:50:00.000Z",
         "language": "English"
-      },
-      {
-        "title": "More than 20 education jobs on the chopping block in Champlain Valley School District - VTDigger",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR3JubnlqSGNBXzhxb24zbDcyaldqX1g5Znc0Rms4elRvUXg4R1Z3NU1zWmpoYU9EQXNQU2phWnNmRjFIOVA0OE5CTjctZFVxa3AyVFgxcG55d29LSHp6MlJsdXV1bW5ZMjJOenIyWTlSRXhuZVpQNGRxN3diRFl2dVpFWlk2ZlJKT0ZIZ25vN2tZT0phMy1oS1FhUERLb1BpUjI1aFhXenRJV2lwZUlLQV9fTlpPcDVxa3c?oc=5",
-        "source": "VTDigger",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:27:53.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-        "source": "Bloomberg.com",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:19:43.000Z",
-        "language": "English"
-      },
-      {
-        "title": "NBA Trade Rumors: The Jazz are at it again - SLC Dunk",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3ZjdHdDbUNBTWh3N3ZGdzQ0dkx0akRlbWhVSGZiVlhjWUZQRlFBYmtZcW5fYm15ZTc2SzFKLW9UTWJaejZza0RhclkyeGRadDdjZjJJcGFYTS1Tc0tNVjBUNnl1OWZERU5jT2ZkaUZ0TGM1cG8tNUdmWmI2SEQ5R0NHZ3NNem4yRU1R?oc=5",
-        "source": "SLC Dunk",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:45:31.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Workers fuel our economy — their wages should reflect that - NC Budget & Tax Center",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmRJN3dRM0p2amN2NV9KSE9CZXBYQXotLVVwM1o3MEZ6eFJfU29PeERaRXVqLVVhZlk4T0NhM1B2bXQ5YjhfWWNZaFotR1ZaUDk2UzRXRml2VHNqekRNU0pnQ0swLVhkSzE0SE1MSHA1VWI5ZVE0alZOR09GMER2ZjFTRUY?oc=5",
-        "source": "NC Budget & Tax Center",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:40:20.000Z",
-        "language": "English"
-      },
-      {
-        "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHBHWE02cWczdWN2SngwWWRGMjBYdGlRQ2VRcWxwcUxnZWFZQ1BOdmZOSHN1R0t1NWFPMldIdXVNaWNFbHZfUXJGdHJEakxoQWJLY19oRjJzdHdpRzRqOGw4UUY3R29GWHJ0Vkd1ZS1DSzd2clktVEk5X0lvdHdrMkJYbE9lUGJOS3phdS1rRS1tZ0VBRmx30gGcAUFVX3lxTE5nV3lDU1dkbU5Wc1ZfUHZXX2NZYko2bndwOEotdXJYdDRjaHhpQUFsUnFBVkxDV0JERkNZWUJzcHNWbUp2bUpLODdDTmJvbldVUUxiUERpbldCOXByWXZna1BIUVRRT1diR1NZbUdEYmM0MVhNZlUtRm1wNWMzcy16N2xxMzhvQkY0NTZoSTZWeUdiSUhCSW1FRjYydw?oc=5",
-        "source": "CNBC",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:13:57.000Z",
-        "language": "English"
       }
     ],
     "climate": [
+      {
+        "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkZUdnAxNEU4VTdGVkxJcnhYdlVHMmt3OFdFRGNkS1J5c183YWV1V3J0cVVzYUczVkRfZTVVbjVLWUxZRVBGZThDb2tiWERqU2JMbm4zclRwSkhXVXB0TC1QdkVoYVBrXzJkYTV5OUdiaE1Ya0hINlRUSGlGLUg0UHFFTG1EZS1NYlJHZVFkeTJMNkp6SXlYMkppejd4WWgzOFRwQmdmdFFRWm5IRU11OFF6Y9IBuAFBVV95cUxNaUFEbVdzd2dfb25wdWZZYTRHNUJlYnV6NHJ3WG5IYkZkNmstc0Mwd2pXTFRPcjJST2dfaEs5ZzhoZERJbDdGWWl6RG1Ld0dVU3UwLXNoRDJoaWhqeHZPRVVzRWVjd1B1ZEhZWnVUZE9wZUFQMW52Ulg5aDVMRHMtUGpTd2FuYXhaRUdrdVpVS1lKZTd2bVhqWjBjSzZJbmoyTVVvc0RpekFzemhUN2pNZmhkNjhTc2Jf?oc=5",
+        "source": "Al Jazeera",
+        "provider": "Google News",
+        "published_at": "2026-12-29T06:26:27.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Climate change amplified most extreme weather events studied in 2026 - Mongabay",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3RWQ1JEVm5ERmgzdjdteVA1UlFqUDZyUE9LN1R3Z08yNUVnM2RnZ3NXTUgxSlkwNDRjMWlIX3drblRIcnpDRUw2OHlYeFBOencySndmSUVxNzM3cENqbVQwa25ycmpuczR1UGk1ZlppeTZZTEcyRmo4eDlROEVheWtQVjNERlFmcUljX2kxUnFXMkhrdVNOcGtuczFLMWxtakh4RWd4NlhhMFBBVFI0MnBGZzl1LTh2?oc=5",
+        "source": "Mongabay",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:48:45.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UPDATE: Flood watch issued for Southern California from Wednesday to Saturday - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pdHpqN2QyeWhRWXRpeEF5SE9ER2VIdUtSejBOOFlJaVQzNk5nRnc0d21PUG5WZGt3anU4WEVqcXhUVnRRSWh0OEN3NGgxeEZwRG5rWFV3ZHNKb2o3ZmlTM2hDQ2V6SjdwRmVnVWxBSQ?oc=5",
+        "source": "Sacramento Bee",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:30:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "What goes up must come down: Navigating home elevation after a flood - Cascadia Daily News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJMZC1HektTZ21vQnN0YmEzYVhXanBxOXNBd3ViTzB3VXRMd1VpVlFXQkNrV3VzUm5TcTFXem9ia0pDckVXRFdPNENRWmRtdWxnTmdqUC1iMzJ4akswLS1mMjFibWhFdG9FUnJ6R0pfTHkwSlRRWjlHcEExd005SThyOUhhYnlGZHZKdHR0NFIyMzVyZWNYVWVneXo4c2hxNVN6SVo3akdkMWRXYlFj?oc=5",
+        "source": "Cascadia Daily News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:06:25.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Severe weather prompts flood, high wind and winter storm watches in Madera County - ABC30 Fresno",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3RlcVVudkhBWTJPMVB4N1V6c0U4bzh0em9FYWNWd3BVeTcxTUMybUhNeWdya1U3d3dUM2dyM0RjM05qeHNBb1JNZ3hTN1YxdGxwOGlGeVhyeFh3M1E1QXZteF8wb09OQ0thejVJclZJVHc5UXFMVm5LQkRQYWUyUkRTX3puRDdESG5QWEh0ZWJka0VwNk1LWWRwMTlobEp4QjJhTkl0TzZFd9IBrwFBVV95cUxQSm5aQk5VZ245WVVuemZmT01NUmhZaTJ0Zm9CNjRkblEyeTg0OTczWV9oMXVTMFJOdFRMX1dsRWNreFVWVVNvRkt2VmFnUlZHdWlYZVJRM1BCaTFpT19hcHpWOHd5ZFpZOFZKRm9VRVkwTWg5dVpTNk5NeWs0M0xQUGtubUF3RjJ5bng2VWdUX2VtM0xkZFhVYk5GNHQ3UlZPeWRscWZ3YXhETl96VlEw?oc=5",
+        "source": "ABC30 Fresno",
+        "provider": "Google News",
+        "published_at": "2026-12-29T04:59:20.000Z",
+        "language": "English"
+      },
+      {
+        "title": "2.2 magnitude earthquake detected close to Shasta Lake, CA on Dec. 28 - Fresno Bee",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWEFiMWhLNFBaTHlIMFlGbFRvUFNDYzNuOHdnbHI3czNEV3lCbnJDZG9EUVE0UThtQW1LRVRxZ2NucTJYZWxHTERjRF9Cdl9RUFJYZkQtLXViYWlJZEhlNFhveGx1VUlfeHlJakFyM0tXNG5qdk85QUtTMTdGbzdnSA?oc=5",
+        "source": "Fresno Bee",
+        "provider": "Google News",
+        "published_at": "2026-12-29T04:45:08.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UPDATE: Coastal flood advisory for Ventura County Beaches from Wednesday to Saturday - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YOVJWdWVCUTZybHY0Q2g2dDZ0OWNFRHJGU21MQnFrZnl4LWgxQzRTRHFrak1CTHg1X09XUmVEd0pwcFVjWXVPanNZTVRza0RaTUIzdHAyRFl0aFVNV1BsQ3VHRnBiOHBhYTBnNWVscw?oc=5",
+        "source": "Sacramento Bee",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:19:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Streets flood in Bristol County, Massachusetts - WJAR",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0VTWVl3cUwyYVJIM1pUU0VVQmdiWjdQcG0yY3A3NVhIQlRBWUtCMy1VZ2QzVVphdWlrckI4MjlPX3lRSWhQLVBKSG1ublY0VTEySU5UZV82RXhUYVBuUHVzSmRqTEltVmJyc1NxRFdrVlRjaDdWdGlTeVhCSjBXR0xlTng4Umw5VGtBdWFnRWtHS1ZEUHpRUV94UHlHZHdaV2pCTjFJcjNrWU8wdDJoZV9Ub0NHbEpoV1VsbGdLLTJKckhYX0pHZWJR?oc=5",
+        "source": "WJAR",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:15:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Flood Watch Issued for Santa Barbara County Ahead of New Year’s Rainstorm - Santa Barbara Independent",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdU5zbnRMaldlVGduQnUwZzJ0SGk4eGQ1cnhILUNhUWNjQ2JmdlVCdkRYck5WVmxDdjdxWlI5bW12Z01uRzFDVG9UMVk4ZUY2ekR0VG5KbzdOTkV1Qm5fZ1RpZ1VYNDlhRTdUZmxaWk1tNE94bzhOekVhYXh0aW5UM0s4Rk1zZXRiTTNCaWRXU2RRbXJnb000Q3FJTjJ4eW9MS29sR1ZfaWRpdw?oc=5",
+        "source": "Santa Barbara Independent",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:23:58.000Z",
+        "language": "English"
+      },
       {
         "title": "National Weather Service issues Flood Watch for Carson City, surrounding counties - Carson Now",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTdmcXJ5eGU1b1JqR0puaUNpYWlrdVdNdnlRUGdtRG5uajZjY2pmVk9GTU1zbVVLSVBjZUQ1dWgyVlVHa2NwdWkzeUhlT3ZTRkFrVF9fSVZRdGZVMzNRNHp4RXVKMFRFOThyQmV3YmNRZlVYb1RncDNHek1qRWo5Q3dvc0FaX1JDQ0xhc0ROdnpGeWFuSjMzZFdtenFEYThtOThjQ3dVWktmdHd5SUl5d01vZ2llT250?oc=5",
@@ -354,19 +426,19 @@
         "language": "English"
       },
       {
-        "title": "Streets flood in Bristol County, Massachusetts - WJAR",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0VTWVl3cUwyYVJIM1pUU0VVQmdiWjdQcG0yY3A3NVhIQlRBWUtCMy1VZ2QzVVphdWlrckI4MjlPX3lRSWhQLVBKSG1ublY0VTEySU5UZV82RXhUYVBuUHVzSmRqTEltVmJyc1NxRFdrVlRjaDdWdGlTeVhCSjBXR0xlTng4Umw5VGtBdWFnRWtHS1ZEUHpRUV94UHlHZHdaV2pCTjFJcjNrWU8wdDJoZV9Ub0NHbEpoV1VsbGdLLTJKckhYX0pHZWJR?oc=5",
-        "source": "WJAR",
-        "provider": "Google News",
-        "published_at": "2026-12-29T01:01:15.000Z",
-        "language": "English"
-      },
-      {
         "title": "State feels impacts of long-term drought - 88.5 WFDD",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzluR281d2pSeldhQ2xIVGI1bFd1a0pPdlpLZXlsU1lDNk5OMFRsLWdsY2I2XzFuQzhZeTdoSzdNdjdScTdUcHZRTTVNUmRhMUJodHpURUtZcFJFTEg4WmN0ME56NG94YmJKZm53X2g5TzF0SGVvV201emtDZi1qaHJ3OG1VeTg?oc=5",
         "source": "88.5 WFDD",
         "provider": "Google News",
         "published_at": "2026-12-29T01:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Millions face flood alerts from Virginia to Maine - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWJ0NDNLRThEdFgzY0dtdHpQVnJZWkc1OTNGRm8yWC1ZdWNQbTZWaTltY2lRdDk3RUVJODZLQV9RdHlTWDRzVmIxcFpxZS1JUC1lbk5jZ1hJem5rY1pZU01aeWxkanZ3Z1RXTmVrV1g3N3JQM0hpY3g4T1RGbXAzR3VpMFRNeElxc0FIdVZRajd2cHZZMzlncTkzMlAwNkxsQ1FtenpzVHY?oc=5",
+        "source": "NBC News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T00:15:26.000Z",
         "language": "English"
       },
       {
@@ -384,81 +456,57 @@
         "provider": "Google News",
         "published_at": "2026-12-28T23:33:31.000Z",
         "language": "English"
-      },
-      {
-        "title": "Coastal flood warning issued for Whatcom County Tuesday - My Bellingham Now",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFRERVZsWGxGVW51U1JrQ2tZYWZMZlpCMi1ES1B0UDNLUTdQS1F0Z2xXS1A1QklSUFNyei1id3lPNzZfYzczQ2Q5NzJpRWZFbl92aHVIZEFUNWg5dUpkQ1hkRGJTRWswU3hOM0RJdWU4ZlRva3RQSjFjT01WYnNSZm9leEN1S2xCMnFDNTV1cURoQkFpNUJJeC1fWHM?oc=5",
-        "source": "My Bellingham Now",
-        "provider": "Google News",
-        "published_at": "2026-12-28T23:30:24.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UPDATE: Flood advisory active for San Mateo and Santa Cruz counties early Monday evening - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycUl5LThObkpkeHlaRVBMREVTWlVicXNVdHhiOWlXZlBqS1RCTlRjcjVwT0EwcDBnTkotenIxWU9xTG9jS1BBNHNfVUltdmthbkJpSlRwRHVvWlI2RjktdDd3d1p0TlQ4MFc2WTlYYw?oc=5",
-        "source": "Sacramento Bee",
-        "provider": "Google News",
-        "published_at": "2026-12-28T23:29:08.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Jackson County Sheriff’s Office: Chipola River flood warning extended - WJHG",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnlWNU9PSEZKcXRZcVA3NG9UYkxYdzFJbHhyTGVpMTk1M1BubGYyRWd5VXlGeDJGOWNWUld4ZFFlemxFRmVjOFhybnBvbzFRZlZ2YlFWbWdGVVZnZkR3bFNaOWsyX1JuOEd5RnlEckZhWGNoTU9QT2NfWWkxZk5iWkZyUmctcWhiT2ktTnFyUjZ0aG91ZlZfQ1BaWVYyQ3NCdXc?oc=5",
-        "source": "WJHG",
-        "provider": "Google News",
-        "published_at": "2026-12-28T23:24:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "DEC Announces More Than $23 Million in Climate Smart Communities Grants to Municipalities - New York State Department of Environmental Conservation (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2JBSk5QYjZId28yMGszRE9Sb1ZsYmVPc0tQTWN2Q2NwUVpMdHJNUVZ5V25wSXhtTnN3QkN3bFRVT09KcFdqQmxybDJIb3hOQWwzTFd5RDNweVJFSWpISEprdFpoaU9CbEc0OVYwS2l5RlBNcDdiaThrOXcxai1uYXN6dVNtTy1jS3FoYVJNRTNxbkVJN0RYbU15NEJmd0Y2a3pBakhpWHl4MmJsRnpDdEV6V1hQeHY2YlAxMm5wNXlBeUdnYTh2Ym5CQXNwNXQw?oc=5",
-        "source": "New York State Department of Environmental Conservation (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-28T23:02:26.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Drought relief, church forgiveness and Belichick evasiveness: Today’s N&O headlines - Raleigh News & Observer",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLXZkSkJvTFJwNXFicGQxLUs2SHFEajJxaEU2NVc1SXRIaWhxcEVGY1dPX0dXQjk5MEpZZ2RscUwxOUZuZWo3M2Rvel9IaUZRWGw1bmZDSUoyZlhmUlZjZnhEaExnaFNMMnl0MlhB0gFuQVVfeXFMT1JzV2xPZ0p6aDhqeFZCdlhqZEsxY0VhTm82MHR0NHhYT3pQZ3A1bG1wTWxlRlk4RTU3SVIxdjMwcVNjZHhaRmhOdjU0Y2NqbWdycHFEVFpwS3dpZUp5ZG8zUHBkS3B6MkxPOF94SHc?oc=5",
-        "source": "Raleigh News & Observer",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:54:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "V20-SIF: Scaling climate-smart finance for resilient MSMEs in climate-vulnerable economies - UNEP Finance Initiative",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdVVNVzdZWGZub2VramxHeE1veTJ2cjJjanlBTWNkeGxUQlN4czA2ZDZMS0xTQ1VWYm5seXBWT3VHR3RxREVQRElwZkx3TlBONTljek5kR0gzMDY2bTVJU3VKb1VXaDJ3TXJyb25sUENpTV9VdDNrYnNQRWlCWHljTXVwaFljRnBhcXpzdFI5OTloV29OSktMQ1FIeXNSVV9rVm95aXBtN3VvNjhiLUhiOXY2bUIxUHFaSTZGT0d3QVNrZ1JWUVljN25kNklKblU?oc=5",
-        "source": "UNEP Finance Initiative",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:51:15.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Flood warning in place for Johnston County for Tuesday - minor flooding is expected - Raleigh News & Observer",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pcXJEYzk0cXZCSVdjOGMxdm1mYmdIa3Vnemg3WnI3cHEtM1BEajJ2bk5JMm5sY3gyS1hDZ1ZWY050ZUR4eGw2MllsVlJtMkM4MkxSRWotVlBBb2p3aW9JMV9zLVNqNkxMTTFVQ3lWeDJKeXd5UDBN?oc=5",
-        "source": "Raleigh News & Observer",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:14:06.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Flood warning issued for Montgomery County - PhillyBurbs",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRExvZ1JCOHJTYzRKQjkwSmdybXJPcnR2MDJsdGJwQ1B1cGNyM0hqSHc2c2gtRThqOUVWcndOZERNRC0xcDBqNHd1WmFsWWN2UEZPWU9YalZhRGFTbUJETl9VdVNNXzhGOEJ0TVdkNGhMTGhBQnA4VEhPb3NJZlFCY1BQRmlXQXNnbjcxckFIZVoybUYtTEtTOTJCTlM4QjdLbERfWjk4UzdxTFo4bklEVzlCbkpFUk5UMEE?oc=5",
-        "source": "PhillyBurbs",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:06:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Flood watch in place for Southern California from Wednesday to Saturday - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pdHpqN2QyeWhRWXRpeEF5SE9ER2VIdUtSejBOOFlJaVQzNk5nRnc0d21PUG5WZGt3anU4WEVqcXhUVnRRSWh0OEN3NGgxeEZwRG5rWFV3ZHNKb2o3ZmlTM2hDQ2V6SjdwRmVnVWxBSQ?oc=5",
-        "source": "Sacramento Bee",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:48:12.000Z",
-        "language": "English"
       }
     ],
     "health": [
+      {
+        "title": "Responding to Loneliness in Cardiovascular Disease - Medscape",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnprSXZKSEVReGxrZS1rTzJ4SkdfVzl1Rk96Y0NCME1KM1VCR1R5YmNUc1BrcWtLVUZDS18yOXhDUXpyMFBDUnBkTzRfLXdKSXZ1eXozd2gzRFpVRC1pSS1WaXdCQkdrVGVMTUVhYjNyM0NRX195bjdHVnotdG8xNDBEck5lSTVkTno1LUdmcFN1XzFYRW1UTjR3?oc=5",
+        "source": "Medscape",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:54:18.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Lions DB Brian Branch transported to hospital for evaluation of back injury - NBC Sports",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUDFCRks1TW5fYl95NnFIUGdPUElPOFhXdktsZEFWTzNVcmpLaUdQUEh6ZkxONk55eTU0UERmdXRXVVZkTzdHeDBoX04ydVdaa1VRUXRhYVcwenJXV1l4X0x2UjJjQ3UzeGhZM1JTYlkxVVdjN3FZaTNWaXhtQi10T0R6MVd2YXd3dVBDeGxfQ2F3WjhCVDFOSGt5bGZoSnRkWWp6cGsxT183bHNKRkNZVTdveHJaWlhTb2JkVjFFakFtb1J6bzI4a2FzRmN0aWtpUWtj?oc=5",
+        "source": "NBC Sports",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:37:15.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Lions DE Brian Branch taken to hospital after injury at end of first half against Giants - WXYZ 7 News Detroit",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMGVGZlUwSzJlUExzeDhNZUFvdzN5ZWkxSXFjRWJmSGlRYVg4UGZCWW9WM3JqWE1MMU5XcjdvLUR0dWVBekRXaVFKM1VPV2NrN0VGV19GTlI1WWhWTTMyNHN1bW5KdHBvaTlBMW04eXY4OWd4dzlKR0hNQjB6Zm53MGlsSDBNRHMzblEzVnMyX3d5aXotenlQMzl4VVltcXEyOU1KLUJlTW1uaF9Xcl94akhsVGd3d2s?oc=5",
+        "source": "WXYZ 7 News Detroit",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:34:54.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid - Fierce Healthcare",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0syaVNMelFVa2lkMGI4N2dVbXg0cTBVM0ZrZ0NTcU9xZzY2dUVlZkpJbUg1NV9XSUIzcWtpT2ZacGFEZzA5eF80OFFSTlRQLVpmNWVXRHphUVhHcWVmcFpsWGpMQjRadUE5WlpibzQ4VzlvOWRFcENTbTN5OU9CNnZKb0V4eXJfbmd2a29yUlA4Nkx2TjdIQmFQLWtpY054cGhDVzduWUZUZms?oc=5",
+        "source": "Fierce Healthcare",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:24:33.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Veteran finds new possibilities in Parkinson's care - VA.gov",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN1RqeWlfcmR6LTUteGpSaFZsTS1iVTZPdGUtUm1DUnN5bzBWZlZhNmdYQWpnVFd5VThMMExQNHBnS1BqVjl0WEtGb3hpUEtqck1DNDhKNnF1cEw3YVRXQmFsM0R0eFU3QXY5TmVkS3ZGVEdTLVVGbWkwZDlnNlkxLXZRNTJRMk1lV1h0RHZZZXdHbnpxRWxfbzdWajJBbUE0b2F6NEFHYw?oc=5",
+        "source": "VA.gov",
+        "provider": "Google News",
+        "published_at": "2026-12-29T01:55:03.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5",
+        "source": "Cancer Health",
+        "provider": "Google News",
+        "published_at": "2026-12-29T01:30:46.000Z",
+        "language": "English"
+      },
       {
         "title": "Ending long-term corticosteroid use requires tapering - UCLA Health",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWdPSFNVcFo1RE5waV9GQzVNZzVlSDZWSXVSLUFKNDJGbWtvYkxjX3ZjQlBKYVRtZm9yeG5kbTcwMzJ6WEdyMGlmUkE3QWlSdHpOVENTTUlsUUt4UlhhQlNtWmlBVzNXZkpKaU9jYlFydXR0WDV0WXVuVFhuUzNnUTBibUxYVURMX29ZOVNrclFJdTIyMi1aTA?oc=5",
@@ -468,19 +516,19 @@
         "language": "English"
       },
       {
-        "title": "The Standard of Care in Heart Disease Prediction May Downplay Risk Among Breast Cancer Survivors - Cancer Health",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVhGNXFGQlVyT2tTMlZrandHRDlKVlJfOTJlc0s1Y1EwYUJXejYxcTNzbUVHVEdhTUdZcEVfeE1WWmdXMjRfSEg0dWVlLWxfS2ZpWHdFT1RzM000UnlvX0lRZFIxQVZSTmJqNWxhMktFUlRKREczM1lQblFMZi1HZ2tlYm1lUlBBcEc3ZW5zU0dmdm1wV21OVWlnSXk5SmQ0YUxsU1h3T3pzbkFrZHkzZGpGNXM1TnpNLUNDcExNYlY?oc=5",
-        "source": "Cancer Health",
-        "provider": "Google News",
-        "published_at": "2026-12-29T01:07:55.000Z",
-        "language": "English"
-      },
-      {
         "title": "Respiratory Virus Update: Dec. 28, 2026 - San Mateo County Health",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ENVlqUjg5cktoWWFmeE1SZ0JwY2pyeFEwWEp5U0RHMDJRQUxOay02aHBlZ0VFeHU3cnBLN3hYUzROd2pkVGs0cUV4dFFKeDFJN1Fvay1WRGo1TjM1NnNBaWpLTmswWEhXSzM4?oc=5",
         "source": "San Mateo County Health",
         "provider": "Google News",
         "published_at": "2026-12-29T00:40:47.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Federal Court Blocks Backdoor Medicaid Work Requirements for People with Disabilities and Chronic Conditions - Democracy Forward",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdXlDT3h0NlhIa0NmM3BNSkp2ek1RdHVZQ0pIdGlzNEZkYnV6d212akliYmFRd2V6alg0cm1uRlF5aWpiN0FMSVphc3k5d3EtWno3elB1ODA1dFB6WHJXS0hyQkJMdHJMeTVuZnBMZk9lcy1raWZ3bE1DbHlkT2VTTHlTV3hYSGlGclBPSG81bF85WmxWOGRfYy0zNnpqSHZuemw4b3ppeTNKbHlXOXdvaVF2d0UwWHdWRGQ0aVJpUlh6NVhQbHMwZm9Jb3ZuQ0QtVm5EMnBhZ0xHNEhBV0RZeXlVYjZjZlEwVkJqTWF6WQ?oc=5",
+        "source": "Democracy Forward",
+        "provider": "Google News",
+        "published_at": "2026-12-29T00:10:20.000Z",
         "language": "English"
       },
       {
@@ -496,7 +544,7 @@
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmF6X1AtR2hCTzlIQzFYWUh2MDE1enh0RjhXaEVsdXNDWnFrNUdSRWtqdm93Zm93NDZfRlFZTm1wdVdrMW5Pb1RpWVVLcFZ6dTVJT1pTSjExbEpDci11OTFFa3EtcEF3ZVdtekVvNkVnRjRRS3hkazliVTNnRTZNS3BIbTVEeElfNHZaalBzTWdLTXdTU1RkTGdvZ0x1VWh3ZER5MjN4MXlZVDBaZ2tyNA?oc=5",
         "source": "Northside Hospital",
         "provider": "Google News",
-        "published_at": "2026-12-28T23:22:44.000Z",
+        "published_at": "2026-12-28T23:32:15.000Z",
         "language": "English"
       },
       {
@@ -516,63 +564,23 @@
         "language": "English"
       },
       {
-        "title": "Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid - Fierce Healthcare",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0syaVNMelFVa2lkMGI4N2dVbXg0cTBVM0ZrZ0NTcU9xZzY2dUVlZkpJbUg1NV9XSUIzcWtpT2ZacGFEZzA5eF80OFFSTlRQLVpmNWVXRHphUVhHcWVmcFpsWGpMQjRadUE5WlpibzQ4VzlvOWRFcENTbTN5OU9CNnZKb0V4eXJfbmd2a29yUlA4Nkx2TjdIQmFQLWtpY054cGhDVzduWUZUZms?oc=5",
-        "source": "Fierce Healthcare",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:45:50.000Z",
-        "language": "English"
-      },
-      {
         "title": "DeWine vetoes ‘anti-vax’ bill, citing measles outbreak - NBC4 WCMH-TV",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWlwUmdhT0M0QUJQMVNEUnEzLUY4Qm4wbXFJbjg0YWFGQ1hiZmVPZ1gyc1lTYWpaNkM4NVVOb01MUUxyMUZYc3FOa1I1aW1UZ2EwS3FJQlBkUTNzNjBwR0VtX1NXS2FzRWotaDJvNHI1Z1JhLWJMQlBwSXA4U2wwNi13cXZsQjBhby1raGFxNEZ6Z9IBlwFBVV95cUxQUlYyVkhvYTBiM0VjYmFtYjVhc0FqaEhpSjRvc2w0V2IzTVM5SGx5SWxXWjZtV0JrTGQtN1ctcUllQXB2VUpVLVJNc01qNHNXMEJqTFV3dHdYQm1ndjhZOWpISG9HTk5IbVc0NUU3dk1CU3k3dWY5bHpQY25tWjRrWlBsN2FWcmdiZ3VFNFhzcE5FT1RiSWRV?oc=5",
         "source": "NBC4 WCMH-TV",
         "provider": "Google News",
         "published_at": "2026-12-28T22:30:00.000Z",
         "language": "English"
-      },
-      {
-        "title": "New blood test can detect changes associated with Alzheimer’s disease - NPR",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPai1GeVprdkgyNmRTS0NQODQ4eUNRd1M0WF9WQUttdnE3MkpUTjhnUzZrOXhRWUZTb09fWG9uOF9odldEMWFmRC1udkdNdFBwajNJdy03NWtjTWZtYUtJVzJKSlJoN19jVWpyZ0pLMG5Qalh0eUYydFpiaXg3Sk1OVWM4VEcyZ2RtMmJncUdsbVJzemFaNV95V1JZcmtGSk94YmhjLWhnQWJGZHZpaFZWN1QzNXY3dWc?oc=5",
-        "source": "NPR",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:04:32.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Best of 2026: A Year of Global Health Analyses - Think Global Health",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGFvaUxteUxqNWxiQk1mSGlHemlTbmpxWFNOaWFJWHZvb2ZjY0tpbV9maWZPaGV1dFRZcTcwN29zQXItaGFzNUNSS1BjRUtLd3ZDZnZNYnZYRGpwSTRuT1NtUmNUZ2tsUVRmSF9jNFI1bnBzem1sLUZaVXZfQ1Z0NHA4X2poaXNGQ2w3TXBCdW0?oc=5",
-        "source": "Think Global Health",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:56:47.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Looking ahead with optimism for sleep medicine - American Academy of Sleep Medicine | AASM",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HcGNNTXBwLXV0Y3QyTEpzdDh2NVoyOFBXTTNLakVoNE1seFhfV1VsaE5Mb0ZNVkcxZ3R1TTJfRnBvajYwMlhhUFpyU3diVng1SDBJVUUxekY2MXZSUlMzdi1fQ0k5d1ZxckNFcnNORDBOdw?oc=5",
-        "source": "American Academy of Sleep Medicine | AASM",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:33:34.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Health Insurance Execs’ Pay Disclosures Kept Secret - Honolulu Civil Beat",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEZLczBZSjNwTXVRY2dPWXpuQkZSeklQb1k2Y25odHVhRmZZLXZDbTBJRlZDTkVOdlNxWFJwYjVvTnlMSjJxZS1qS0Y2aUFFVUNGR0JmSnRMemVxYXhzRTdyVWJhMElmNHZRaHZfNUhNU0ppNW1zbUJKaFV2dGJFQzY3SzNxenpiUTZobm13?oc=5",
-        "source": "Honolulu Civil Beat",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:30:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Los Angeles Rams head coach Sean McVay provides a health update on wide receiver Davante Adams - NFL.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOG5CcHdzOF9paVZhTFJ5dFp2eHVwZ3packZfR0JQcHpZTUN0Nll5NXZUaFM3TThoYnFJem5ud3ZZOWRYY1hQZnF1VjBqRnhmc2dpZERDVno2QkJJSUliSGtLcVprbzVKbFhULTJiM21YdHFTLTNCeUo3eU1iVWdWck0tVEM5Zw?oc=5",
-        "source": "NFL.com",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:59:51.000Z",
-        "language": "English"
       }
     ],
     "technology": [
+      {
+        "title": "Artificial Intelligence: Billions in Investment, Economic Gains Still Being Tested - ASHARQ AL-AWSAT English",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzNCcTZsWWxIczZ4c2lsVjhjUHhSVXE0c2lhZzZqU2dWY0lrT1p0ZFBPUkMwTUFZS2RPbFpaX0lhUXF1QXpaTk1HWDdhXzE3blNnbFdudDRkVnBxcUVpX0tJRC1kejBqSTI1anpjeXJWZ19WU0ZhQklONW11WEZCLUNwV2VxVDU4QklIV3I4cXQ5eWNfM2F5dmdDOWIwNF9SNmVWZXNnQmMwMXN3UDJNRm92aUZuY2lRZmN6cElB?oc=5",
+        "source": "ASHARQ AL-AWSAT English",
+        "provider": "Google News",
+        "published_at": "2026-12-29T06:58:07.000Z",
+        "language": "English"
+      },
       {
         "title": "SCO Secretary General delivers an open lecture on Artificial Intelligence - www .sectsco.org",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4RlJFMm5MWGxUcjlxUXQ5OHFPRDd4aElCQjgtdlNXSzFDRTBYSS16ZnFhYlZ0RmFRN1pKRjJ3WHd4MWNlV3QxZkdvWk9qSE9yeG1rQXdRcEM?oc=5",
@@ -594,7 +602,7 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5",
         "source": "Elon University",
         "provider": "Google News",
-        "published_at": "2026-12-28T22:30:00.000Z",
+        "published_at": "2026-12-28T22:30:32.000Z",
         "language": "English"
       },
       {
@@ -610,7 +618,7 @@
         "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
         "source": "Consumer Finance Monitor",
         "provider": "Google News",
-        "published_at": "2026-12-28T21:25:45.000Z",
+        "published_at": "2026-12-28T21:46:05.000Z",
         "language": "English"
       },
       {
@@ -676,23 +684,87 @@
         "provider": "Google News",
         "published_at": "2026-12-28T18:51:26.000Z",
         "language": "English"
-      },
-      {
-        "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors - Cure Today",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5",
-        "source": "Cure Today",
-        "provider": "Google News",
-        "published_at": "2026-12-28T18:26:08.000Z",
-        "language": "English"
       }
     ],
     "society": [
       {
+        "title": "BOS 134, CLE 120: Paul George Postgame Media Availability - NBA.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZThHV3ZqWUpvcWl5Mk1pTUZzWXF3V3dDcVpPaFRmcmZGZzFBcl9GRWhEZDNpTGxXOWhfM1dHNWZzakVxb3BmdV9LZ1AwSFc0Qy1jbnR4QXo3bm92V0RpSEhNLUdfNGhnS0g1c1dySWxXUmppYVA1Uzl3SElzTEdIWUVlel9IX19lQU9aNVNTSlhNUExVMy16aWJmSTdXOWNVMF9MalprbmpBSUFKTTZBNWdLM3RwSnpxYlp4NQ?oc=5",
+        "source": "NBA.com",
+        "provider": "Google News",
+        "published_at": "2026-12-29T06:49:54.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByOG1LUjZxaG5jTHhKRXUtQmJqcGhFLW1UTGhZRlc5RlhCTXQxcjFyTUhrblhNODVXV3g2UGdCYzdFdUg3ZGRKVE56TFhlY2xXRExZOVVXWW9vd0p2WVdSVEp5Q2QxMXJrZHhhX0hHMldOWVJ6?oc=5",
+        "source": "WSJ",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:46:34.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Department of Education transparency-talk trickles to ‘career schools’ - Florida Phoenix",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXRIOTZxajEwS1hDWkR0ME9OTjdyZFgyZU5MaHlQNzhYdmhVQ1ZlY2tpcHMyYkljSHJKSzF3UERVYkRWQ0xxTWhiakhWdmFoRnRka2ZqcEhUZlpxOUpaQlhuUk9DQjUwWDVPM0QzZHR3LTVQdmxpRmJ0a0NZT0llSHVGUnFOSWtqMEUwTlJJSl9DMmsxRHdLQ1hKS0V5SGItNWoySmZhc0JlSkU?oc=5",
+        "source": "Florida Phoenix",
+        "provider": "Google News",
+        "published_at": "2026-12-29T05:08:20.000Z",
+        "language": "English"
+      },
+      {
+        "title": "In Durham, hundreds protest U.S. strikes on Cuba - ABC11 News",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NMkQtY3RyZHd3YmJfWml3emdTdldwUTdoSHRsNXNCYTVCMTBoZ2Jvc1BiLTctVWotcW9EQkljZlhtMzdJT2lJWG1hTjdOZGFSMkhxVE5YTHNLUlZMSTdGd2toQTJWcjNqNnpfNmNWd0t1WHJiTUxmZ2tyTDPSAYIBQVVfeXFMTmxNcDhWNXlNeVJfOElyYUxETHAxNFNrTnEzbGRZeU9UaWNQaXdQRnRULXY5VFBBQ0ZLRURmYzNDN0ZJTVV6NDVLS2kteTF4VTJOakFkMDBYUE9ZZFVWQWUzbzA1ckY3TnBhb0dBdFpDRWhtYUZ1VDFvQjdTT3hTcmZqUQ?oc=5",
+        "source": "ABC11 News",
+        "provider": "Google News",
+        "published_at": "2026-12-29T04:55:22.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Thousands of Cubans march in Havana to oppose US attack - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS285aGF6Y2RBQVRXYUVZOXBiM09fM29lMmxnaEduUUlJWUhwcUNsclQzUGFxbV9FbzdYVzlTMXJ2dVB3QVhrRndraWhIVkVrTE9UblJja3hxdHE2NHpEV0VfMTVwck9IYmE3VUhQRm9KakZudzRURnl3STBrakk2OFdZcHQyQ1Z5VFNxd3laaWhFbFNPQnpYTXBDUnAwQQ?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2026-12-29T04:17:59.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Media - U.S. Central Command (.mil)",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OV2Q5RXFkVFZINHZSOVE5VlhuUzZsNlg0MWZHVTRhWmh1cVNCdGlhalhCbFVJMEJaZzhobmctODZIS043dUdPUDRBSUlkbWpxMURtYWRoYUhTX2xhekJudVQyb1htVTZoY2xWbmpOUk8?oc=5",
+        "source": "U.S. Central Command (.mil)",
+        "provider": "Google News",
+        "published_at": "2026-12-29T03:20:43.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UCLA Football Media Availability – Coach Kennedy & Coach Hitschler (Dec. 28, 2026) - UCLA Athletics",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPclZOUUgwTDZtbGdkZmhocjExODNoQkExVXZHaDlmb1U0Y19ZdHd3YkFTQ3hHdWxTRmZRN2swR2JZQjZMaFlOY0wza1NxNTRKYUNIVHYzQzhqYWxlYmhKVVgwMGtmcWJkMHlvMDFraXlNaUV4aG5RbV9aTnFldjZPbEpzYTZ1aTdGLWFLaUtyekloRWV2TC1iLWs5aTRrVUxTZEhTYTBqMTRmWHhLeFBVSVl1UQ?oc=5",
+        "source": "UCLA Athletics",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:22:43.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Commentary: Investments in public education are working, now's not the time to back off - Maryland Matters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXdFZjA2UUp0V0pnTnlEbUpVUDBEY0IzM0NfVktUQ1IwVHRDb2RlbjFIMFdtcHMxX2w5dk9xb3AyX05hM0Q3WXVpNmlrUDF0R1dzblZzTVdoYWs2dFhqa1JaRzUzYndhNlo2UUZGR1lOeGlpYVV1VHhWQk14OFZydGE4UTViUzNwQnYzQ1A5UmV5VWt6ZGZmYTU3bUFvb25fNzRuTG1sc3pOb1lNMHFJbWJjaw?oc=5",
+        "source": "Maryland Matters",
+        "provider": "Google News",
+        "published_at": "2026-12-29T02:06:09.000Z",
+        "language": "English"
+      },
+      {
         "title": "Court rules Education Department unlawfully ended $50 million grant to Duke - The Duke Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRWNvZC12VmJtSUZyaWlaNjFJOHlfMVRtdjhuQnNxU295dHgyalY1VThzSHViNUdhdER3dlFVc0hSYkRnMk8tMTBxdC14VDBLa3RiVnNyUW5iN01ZdVQ1Nnp5Y2hvMllnc25aaWUwVFhtZFNqaG5SUVgwaDBVQU95TGQ1NVp3TWMyUF9LLV9LbjJTNnJHRVpKQmMtMktqdHc2WjNBT2w4UmhqeGFCQjl4eENCVmlkN3pFY3FXWWljeV9PSFNfRkRIT0Y2SDVXdWR2UkRMNXUxUnZ3R3dUa3YtNUQybWJVSEd2ZWUxTlo3U0kyMDNscjJjVXp1WmNVTTFhMGc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVUpkYnlNb0hlUVRhU1BCR2JkRmlZLUY1NWxQR01YcVFYUDNlQlQ5Y1JiTDlPbHhFcDNkcTA3Z2hPcXN2M0VfdW1wdnVQTmVvcl9yZWJycXJUaEluUkZuY0JxNGx0cHgtek5hei1GWDhWaGhiVGM1MlFGUlRLTk05WFZaZWZKc0Q0blQwR1NpNVR0VTZSdW51Q0xwRjBxeVRhM2pKVk50SE43cHhHLXFrSW9WUU5SQWY5TjdzRWY1dklaMG1ocmxlWnMzb243T1d1RXo1NzJPaGw4UXVfanhMRGMwTzNGb1dxV0IwVXVnVmozWWxUMnpIN3BDd2Y?oc=5",
         "source": "The Duke Chronicle",
         "provider": "Google News",
-        "published_at": "2026-12-29T01:05:21.000Z",
+        "published_at": "2026-12-29T01:18:45.000Z",
+        "language": "English"
+      },
+      {
+        "title": "12/28 Media Availability: Noah Cates - NHL.com",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRE1CTWM5NlFwUUJFdEd5MUxWUjlyT2FmR2NwMjFhRm81Z0RSNEE3aFdQcTdnemVud1QzdUh3djVIQkVzcmN2OTd6QzZOMWlhNEk2WkxBMHdkbnBZNm1BcU5PSzFmamZpM0JaUjNnYkJYdWhuWVJmdGhMNlhXM3R3THFqSmc3YkNaVnc?oc=5",
+        "source": "NHL.com",
+        "provider": "Google News",
+        "published_at": "2026-12-29T00:26:59.000Z",
         "language": "English"
       },
       {
@@ -725,78 +797,6 @@
         "source": "Amnesty International",
         "provider": "Google News",
         "published_at": "2026-12-28T22:15:56.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Dems reshape NC House committees with focus on environment, education - NC Newsline",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEhnSWlDVDJFNDV6Z3FLVkRRX0lSZFExLVJCSXl0Nld5VWN4d2Rob0g2WTZ1QVFvY05ObFF2WUx5d2ktMEYxZWx4X1phUEN3TE4xRThDMHBTeEY1N3RrNHdPaWZRRno2UkNHRnlJNTlhX0hCc0ZyUzc0SlRLTjRNYURLSkQ0Z3U3b2hsMEl0ZFBlM2VfZmRNUkJiVHlpWFBsRTFnNXFR?oc=5",
-        "source": "NC Newsline",
-        "provider": "Google News",
-        "published_at": "2026-12-28T22:09:58.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Attack on Cuba criticized by Philadelphia-area elected officials as activists hold City Hall protest - WHYY",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qel8yZGZLd3prUUlBVXBVQURuenNNWmwtaXVhWm03WmtXZThEa1ZQU3JSNmh4SjVtVGo4QXBSamhKX1k5YjFySjBjVGpXYjRGV0NVcEtQRXFYbG9PcEtURmtMNGxzNHhDbUs1YlVuZzQ1SEFfLWU0LQ?oc=5",
-        "source": "WHYY",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:40:54.000Z",
-        "language": "English"
-      },
-      {
-        "title": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana - Euronews.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3FuM0lkbHBVams1cEJTNVNvNlUtdDZEVHNvYjE3bG9HM2lLTkFkRnhmSUlrTnBCUXVVY2FSQmZ0dzJCNTBGaGVYbHBwVVRHcXVPbVVZdzZDUWVaZVE2ZDE3RzJCbTh5NHJiYV91eFU0eGZhS0Q4NE9fajVral9qaDVHb2FsT0lpdkNDbzk2di1nRzRNTG1kOTladnJGLU94eFZvZVRNZEhHdFdrUERGVFUyT1kwMDR4?oc=5",
-        "source": "Euronews.com",
-        "provider": "Google News",
-        "published_at": "2026-12-28T21:27:58.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Kasparas Jakučionis Practice Media | 12.28.26 - NBA.com",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzRPY2NZRGgtcGk0dUFkYm8xblVHNFFrQjhGQW9RLU10NDBtaFBhamYyd1kzRVYzb3pmV2xBY19oOWthWmstemszRDBhUEhkTktyd1RVbFBKQUhWUmR5R25HREtzSXNhRVRNaVNaYzhhcnpkakU2ekdZc2dwUWhEaC13?oc=5",
-        "source": "NBA.com",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:47:32.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UNCF and Higher Education Leadership Foundation Partner to Train Next Generation of HBCU Leaders - UNCF",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjVDejluSThmRkI4VTlxNHJVbGdwQm5wT2NfRVF5YUQ0N2tXZDVlU3o5WU1GalQzYjNraVE0Rk1pX2xReHJuZXd3Mk5Bdnc5bkI5QTNQX18tWDh5LWJpYU5UQzdneFRaRVpaQUwyZWR0SVhVRUNjdlN6QUljS0lMaUZwVWVWSDJZUndabmtBZi1fbGZNbEZyWTlpMy1jbjA1MVg2aWVzQ09rTExTTW0wSmNPdWNrMzRRcG1KZFVFajlGUQ?oc=5",
-        "source": "UNCF",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:45:18.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Easton Mascarenas-Arnold Press Conference: December 28th, 2026nference.mp4 - Cleveland Browns",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1VSZldTM3dVRks4YU91RHBWNHlMckxYYVRPU2l0ekwwUW9aZVlNamFPYkNWRGZNejBHYThsbkpYbFZxcTF4THNCZW9VX0U2bGg5Q0llVnBvZlhNbkhxV1ljZVdWSmpPMDBZdjZsZS1PcmNBYmJPcEVJVFhqdG9mWkhueWRTOVBOMDdHcmpfY2I2d0tuQW9oaW9yMmxjVlplWlRGZkN0d1dsRFZRSnBR?oc=5",
-        "source": "Cleveland Browns",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:42:32.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Liam Coen Speaks to the Media | Dec. 28, 2026 | Press Conference - Jacksonville Jaguars",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdE00VVQwS29RLTFUSzM2WEVkTlM3YVJoSk0zaXRacGxIVU03TWJZcTVndFRRXzR0ckhYamhnQ3hIYVhLSUR5V1o5SFhpSmdtLXZ2QkZPeEJhaGdpMVZoQ1FMSC1IbXh1eGxXQVZTUFlSLU1WRXdlUFBvelloWHUwSnRGUHp5d0piOVh4Sl9kQ29UZw?oc=5",
-        "source": "Jacksonville Jaguars",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:38:42.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Demonstration Alert: Planned Protest at U.S. Embassy, December 28, 2026 - U.S. Embassy in Colombia (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb19SSGNWTFVJWEVVN1gxYkJoMHhIZFQ1TmJoU2Z0WEQyN251dFdEY1AxLWxwd1lrWXlsaVp2RHdfWmwteDRoS1I3WEFHbmEybWRPTUJCZlRHYzMwR2FPcmdwZlFBSjV6d0JTd0E3LUNVb081dEVMa1pOZTJxc2plMUhsUE5DdzJIVVREc2RtWGV4R0VIQ0tteA?oc=5",
-        "source": "U.S. Embassy in Colombia (.gov)",
-        "provider": "Google News",
-        "published_at": "2026-12-28T20:33:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Things You Need to Know About the New Section 25F Education Freedom Tax Credit - Holland & Knight",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUElIQ0o3UUhpYWlvUjY4dnI3X2EwUGJmUkpZZU5FUG5zajZ2dURZbTdwVVVKeXlXZmJLYk5lVzFMSG1MSmdzV2pzU0kwVm1CZmo0RTZKY0VHdkFCcEJrMnNnUFBFd1NuaUxKM0ZUbUpQZlBTN2x1ekJubl9IWVk1dlpqb2xBNzZuTWF1bzIwck81OUpFSFIyaVhadGE4Y3ptanVJc293?oc=5",
-        "source": "Holland & Knight",
-        "provider": "Google News",
-        "published_at": "2026-12-28T19:54:03.000Z",
         "language": "English"
       }
     ]
