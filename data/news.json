@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:33:01.110Z",
+  "generated_at": "2026-12-29T02:04:05.270Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -54,6 +54,24 @@
       }
     ],
     "israel-gaza-war": [
+      {
+        "title": "Explainer : What behind Israel latest strikes in Lebanon and Gaza ?",
+        "url": "http://www.middleeaststar.com/news/279530404/explainer-what-behind-israel-latest-strikes-in-lebanon-and-gaza",
+        "source": "middleeaststar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T01:30:00Z",
+        "language": "English",
+        "source_country": "Syria"
+      },
+      {
+        "title": "Palestinian death toll from Israel - Hamas war at 75 , 000",
+        "url": "https://www.juneesoutherncross.com.au/story/9414745/palestinian-death-toll-from-israel-hamas-war-at-75000/",
+        "source": "juneesoutherncross.com.au",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T01:30:00Z",
+        "language": "English",
+        "source_country": "Australia"
+      },
       {
         "title": "U. Hawaiʻi English Course Challenges Holocaust’s Centrality, Calls Gaza ‘World’s First Livestreamed Genocide’",
         "url": "https://legalinsurrection.com/2026/12/u-hawai%CA%BBi-english-course-challenges-holocausts-centrality-calls-gaza-worlds-first-livestreamed-genocide/",
