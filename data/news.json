@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:02:51.976Z",
+  "generated_at": "2026-12-29T23:49:35.237Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -205,8 +205,54 @@
         "published_at": "2026-12-28T08:55:14Z"
       }
     ],
-    "south-china-sea-dispute": [],
+    "south-china-sea-dispute": [
+      {
+        "title": "The South China Sea cauldron threatens to boil over",
+        "url": "https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/",
+        "source": "defensenews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T14:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Philippines sees joint shipbuilding , bigger India role in defence buys : envoy",
+        "url": "https://www.livemint.com/industry/philippines-india-joint-shipbuilding-defence-cooperation-11798515592289.html",
+        "source": "livemint.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T06:00:00Z",
+        "language": "English",
+        "source_country": "India"
+      }
+    ],
     "israel-iran-confrontation": [
+      {
+        "title": "Trump weighs fresh military action against Iran in coming weeks , reports Axios",
+        "url": "http://www.heraldglobe.com/news/279532428/trump-weighs-fresh-military-action-against-iran-in-coming-weeks-reports-axios",
+        "source": "heraldglobe.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T23:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Netanyahu is No Longer Israel Prime Minister . But He Still Refusing to Vacate the Official Residence .",
+        "url": "https://www.ibtimes.com/netanyahu-refuses-leave-former-official-residence-3811404",
+        "source": "ibtimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T22:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Trump Says U . S . on One Yard Line With Iran Blames Democrats for Delaying Deal",
+        "url": "https://www.breitbart.com/politics/2026/12/29/trump-says-u-s-on-one-yard-line-with-iran-blames-democrats-for-delaying-deal/",
+        "source": "breitbart.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T22:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "'Iran sold them out': Lebanese Shiites voice disillusionment with Hezbollah",
         "url": "https://www.israelnationalnews.com/flashes/701798",
@@ -386,6 +432,33 @@
     "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
+        "title": "What Trump Cuba strike could mean for China Taiwan plans",
+        "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+        "source": "cnbc.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T23:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "US Strike on Cuba Raises Questions Over Trump Taiwan Policy",
+        "url": "https://www.wtma.com/2026/12/29/us-strike-on-cuba-raises-questions-over-trumps-taiwan-policy/",
+        "source": "wtma.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T22:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "US Strike on Cuba Raises Questions Over Trump Taiwan Policy | Ann Arbor Talk 1290 ( WLBY - AM )",
+        "url": "https://www.1290wlby.com/2026/12/29/us-strike-on-cuba-raises-questions-over-trumps-taiwan-policy/",
+        "source": "1290wlby.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T21:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Taiwan Rebukes Trump for Suggesting It’s Part of China",
         "url": "https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/",
         "source": "Politicalwire.com",
@@ -414,18 +487,6 @@
         "url": "https://www.fark.com/comments/14305698/Stinky-refers-to-Taiwan-as-part-of-China-just-like-Marines-are-part-of-Navy-Mar-a-Lago-is-part-of-Russia",
         "source": "Fark.com",
         "published_at": "2026-12-28T18:01:38Z"
-      },
-      {
-        "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
-        "url": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/",
-        "source": "New York Post",
-        "published_at": "2026-12-28T15:01:52Z"
-      },
-      {
-        "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
-        "url": "https://biztoc.com/x/41493af4f8d0dc3c",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-28T14:59:01Z"
       }
     ],
     "korean-armistice-standoff": [
@@ -444,6 +505,42 @@
     ],
     "india-pakistan-kashmir-conflict": [],
     "ethiopia-northern-conflict": [
+      {
+        "title": "Ethiopian soldiers attacking Sudan Gedaref alongside RSF , witnesses say",
+        "url": "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say",
+        "source": "middleeasteye.net",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T22:15:00Z",
+        "language": "English",
+        "source_country": "Israel"
+      },
+      {
+        "title": "RUTA MAVE : Reflecting on global conflict and local blessings",
+        "url": "https://www.cookislandsnews.com/internal/opinion/editorials/ruta-mave-reflecting-on-global-conflict-and-local-blessings/",
+        "source": "cookislandsnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T21:30:00Z",
+        "language": "English",
+        "source_country": "Cook Islands"
+      },
+      {
+        "title": "Arab News | Saudi Arabia condemns cross - border attacks on Sudan , urges neighbors to curb armed incursions",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-cross-border-attacks-on-sudan-urges-neighbors-to-curb-armed-incursions-3018201",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T20:15:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
+      {
+        "title": "Explosions reported near Ethiopian military base amid tensions with Sudan",
+        "url": "https://aa.com.tr/en/africa/explosions-reported-near-ethiopian-military-base-amid-tensions-with-sudan/4174854",
+        "source": "aa.com.tr",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T15:45:00Z",
+        "language": "English",
+        "source_country": "Turkey"
+      },
       {
         "title": "Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of Tigray region, Ethiopia, 2021- 2024: Retrospective cross-sectional study",
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365006",
@@ -467,18 +564,6 @@
         "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/28/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-27T21:34:47Z"
-      },
-      {
-        "title": "Thousands flee as fighting rages near Sudan-Ethiopia border",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-27T16:11:27Z"
-      },
-      {
-        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-27T02:30:37Z"
       }
     ],
     "nigeria-internal-security-crisis": [],
