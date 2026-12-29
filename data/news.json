@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:09:36.475Z",
+  "generated_at": "2026-12-29T15:11:00.636Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -414,6 +414,42 @@
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "Turkey tests Tayfun ballistic missiles as defence ties with Pakistan deepen , a worry for India ?",
+        "url": "https://timesofindia.indiatimes.com/defence/international/turkey-tests-tayfun-ballistic-missiles-as-defence-ties-with-pakistan-deepen-a-worry-for-india/articleshow/137139198.cms",
+        "source": "timesofindia.indiatimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T13:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
+        "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
+        "source": "timesofindia.indiatimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T10:15:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "North Korea stole virtual assets worth $6 . 9 billion in 2026 , Seoul says",
+        "url": "https://www.emirates247.com/business/north-korea-stole-virtual-assets-worth-69-billion-in-2026-seoul-says/9339",
+        "source": "emirates247.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T10:00:00Z",
+        "language": "English",
+        "source_country": "United Arab Emirates"
+      },
+      {
+        "title": "North Korea stole record $6 . 9 billion in virtual assets in 2026 , Seoul claims",
+        "url": "https://news.az/news/north-korea-stole-record-69-billion-in-virtual-assets-in-2026-seoul-claims",
+        "source": "news.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T09:30:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
       {
         "title": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief ceasefire ends - and warns Vladimir Putin is stockpiling missiles for new 'massive attack'",
         "url": "https://www.dailymail.com/news/article-16395309/Volodymyr-Zelensky-Russia-ballistics-North-Korea-Vladimir-Putin-missiles-new-massive-attack.html",
