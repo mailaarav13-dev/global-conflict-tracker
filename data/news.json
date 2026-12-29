@@ -1,55 +1,103 @@
 {
-  "generated_at": "2026-12-29T15:11:00.636Z",
+  "generated_at": "2026-12-29T20:02:51.976Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Ukraine reports 197 Russian airstrikes overnight",
-        "url": "https://biztoc.com/x/afad415032478341",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-28T06:31:19Z"
+        "title": "The Next Chapter Of World War 3 Has Begun, And Trump Warns That Cuba Could Soon Be Bombed Again",
+        "url": "http://theeconomiccollapseblog.com/the-next-chapter-of-world-war-3-has-begun-and-trump-warns-that-cuba-could-soon-be-bombed-again/",
+        "source": "Theeconomiccollapseblog.com",
+        "published_at": "2026-12-28T18:22:41Z"
       },
       {
-        "title": "Russian strike kills three in Ukraine",
-        "url": "https://punchng.com/russian-strike-kills-three-in-ukraine/",
-        "source": "The Punch",
-        "published_at": "2026-12-28T06:25:56Z"
-      },
-      {
-        "title": "Zelensky Warns Of \"Massive Attack\" Before New Year's As Ukraine Fires Its Own Ballistic Missiles Into Russia",
-        "url": "https://biztoc.com/x/f3ef100354c92cd9",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-28T01:23:43Z"
+        "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+        "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-28T18:15:48Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "IDF kills two Hamas commanders in Gaza strikes",
-        "url": "https://www.israelnationalnews.com/news/439744",
+        "title": "Gaza death toll from Israeli attacks reaches 75,000",
+        "url": "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/",
+        "source": "RTE",
+        "published_at": "2026-12-28T19:27:26Z"
+      },
+      {
+        "title": "IDF sharply reduces troop levels in Gaza amid manpower shortage",
+        "url": "https://www.israelnationalnews.com/news/439813",
         "source": "Israelnationalnews.com",
-        "published_at": "2026-12-28T06:22:27Z"
+        "published_at": "2026-12-28T19:17:12Z"
       },
       {
-        "title": "U. Hawaiʻi English Course Challenges Holocaust’s Centrality, Calls Gaza ‘World’s First Livestreamed Genocide’",
-        "url": "https://legalinsurrection.com/2026/12/u-hawai%CA%BBi-english-course-challenges-holocausts-centrality-calls-gaza-worlds-first-livestreamed-genocide/",
-        "source": "Legalinsurrection.com",
-        "published_at": "2026-12-27T18:00:59Z"
+        "title": "Gaza death toll reaches 75,000 since 2023, health ministry says",
+        "url": "https://en.protothema.gr/2026/12/28/gaza-death-toll-reaches-75000-since-2023-health-ministry-says/",
+        "source": "Protothema.gr",
+        "published_at": "2026-12-28T18:16:33Z"
       },
       {
-        "title": "Israeli forces kill four in Gaza including girl: civil defence",
-        "url": "https://www.channelnewsasia.com/world/israel-force-kill-four-gaza-girl-6738491",
-        "source": "CNA",
-        "published_at": "2026-12-27T17:40:25Z"
+        "title": "Gaza death toll reaches 75,000 since October 7, Health Ministry says",
+        "url": "https://www.haaretz.com/gaza/2026-12-28/ty-article/.premium/gaza-death-toll-reaches-75-000-since-october-7-health-ministry-says/000001a2-bd8d-df37-aff6-bfbfad5f0000",
+        "source": "Haaretz",
+        "published_at": "2026-12-28T17:52:47Z"
       },
       {
-        "title": "Gaza Still Cannot Recover Its Dead",
-        "url": "https://www.fairobserver.com/politics/gaza-still-cannot-recover-its-dead/",
-        "source": "Fair Observer",
-        "published_at": "2026-12-27T15:45:47Z"
+        "title": "Death toll from Israel’s war on Gaza rises to 75,000",
+        "url": "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
+        "source": "TheJournal.ie",
+        "published_at": "2026-12-28T17:34:18Z"
+      },
+      {
+        "title": "Palestinian Death Toll From the Israel-Hamas War Has Reached 75,000, Gaza’s Health Ministry Says",
+        "url": "https://www.military.com/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+        "source": "Military.com",
+        "published_at": "2026-12-28T14:53:23Z"
+      },
+      {
+        "title": "Death Toll in Gaza Hits a Terrible New Milestone",
+        "url": "https://www.newser.com/story/402371/death-toll-in-gaza-hits-a-terrible-new-milestone.html",
+        "source": "Newser",
+        "published_at": "2026-12-28T14:29:00Z"
+      },
+      {
+        "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+        "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553",
+        "source": "CBC News",
+        "published_at": "2026-12-28T13:45:59Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+        "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-28T16:58:49Z"
+      },
+      {
+        "title": "Can Sudan’s war finally end in 2027?",
+        "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-28T14:37:38Z"
+      },
+      {
+        "title": "Sudan declares Ethiopia an ‘aggressor state’",
+        "url": "https://rt-english.com/africa/650673-sudan-declares-ethiopia-aggressor-state/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-28T13:19:54Z"
+      },
+      {
+        "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+        "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo",
+        "source": "BBC News",
+        "published_at": "2026-12-28T06:34:34Z"
+      },
+      {
+        "title": "Sudan recalls ambassador to Ethiopia over alleged RSF support",
+        "url": "https://www.bbc.com/news/articles/crwyywj9gn5lo",
+        "source": "BBC News",
+        "published_at": "2026-12-28T06:34:34Z"
+      },
       {
         "title": "Türkiye, five others warn of escalation on Sudan-Ethiopia border",
         "url": "https://www.hurriyetdailynews.com/turkiye-five-others-warn-of-escalation-on-sudan-ethiopia-border-231084",
@@ -63,40 +111,10 @@
         "published_at": "2026-12-27T21:34:47Z"
       },
       {
-        "title": "S. Arabia, Turkey, Qatar warn of Sudan escalation",
-        "url": "https://biztoc.com/x/7bc5df4315481bf6",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-27T17:58:20Z"
-      },
-      {
-        "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-        "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-27T08:23:42Z"
-      },
-      {
-        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-27T02:30:37Z"
-      },
-      {
-        "title": "Ethiopia rejects Sudan’s accusations of backing RSF attacks",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-26T14:00:35Z"
-      },
-      {
-        "title": "What’s happening along the Sudan-Ethiopia border?",
-        "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-26T09:48:32Z"
-      },
-      {
-        "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-        "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-26T07:55:15Z"
+        "title": "Sudan declares Ethiopia ‘aggressor state’",
+        "url": "https://punchng.com/sudan-declares-ethiopia-aggressor-state/",
+        "source": "The Punch",
+        "published_at": "2026-12-27T19:25:34Z"
       }
     ],
     "myanmar-civil-war": [
@@ -145,88 +163,79 @@
     ],
     "yemen-civil-war": [
       {
-        "title": "Saudi Arabia: We intercepted three drones launched by the Houthis",
-        "url": "https://www.israelnationalnews.com/flashes/701712",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-28T04:42:55Z"
-      },
-      {
-        "title": "Sanctioned Tankers Carry Iranian Gas and Russian Diesel to Houthi Port as Saudi Coalition Acts Against Four Ships",
-        "url": "https://www.thegatewaypundit.com/2026/12/sanctioned-tankers-carry-iranian-gas-russian-diesel-houthi/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-28T01:40:45Z"
-      },
-      {
-        "title": "Houthis claim four new operations against Saudi Arabia",
-        "url": "https://www.israelnationalnews.com/news/439727",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-28T01:14:51Z"
-      },
-      {
-        "title": "Saudi-led coalition downs 3 Houthi drones",
-        "url": "https://biztoc.com/x/6618a3a6e4d76b5d",
+        "title": "Yemen reports 204 Saudi attacks in 24 hours",
+        "url": "https://biztoc.com/x/d7a219392cabbc98",
         "source": "Biztoc.com",
-        "published_at": "2026-12-27T23:21:18Z"
+        "published_at": "2026-12-28T18:19:26Z"
       },
       {
-        "title": "Houthis say 18 killed in Taiz strike, Yemen govt denies blame",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/houthis-say-18-killed-in-taiz-strike-yemen-govt-denies-blame",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-27T22:39:31Z"
+        "title": "Trump 2024 \"Under Trump, we will have no more wars, no more disruptions, and we will have prosperity and peace for all.\" Trump since then has ordered military strikes in Somalia, Iraq, Yemen, Iran, Syria, Nigeria, Venezuela, and Cuba [Followup]",
+        "url": "https://www.fark.com/comments/14305704/Trump-2024-Under-Trump-we-will-have-no-more-wars-no-more-disruptions-we-will-have-prosperity-peace-for-all-Trump-since-then-has-ordered-military-strikes-in-Somalia-Iraq-Yemen-Iran-Syria-Nigeria-Venezuela-Cuba",
+        "source": "Fark.com",
+        "published_at": "2026-12-28T17:06:03Z"
       },
       {
-        "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-        "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+        "title": "Houthi Missile Attack on Riyadh Kills Two Women as Trump Keeps U.S. Truce With Iran-Backed Group",
+        "url": "https://www.thegatewaypundit.com/2026/12/houthi-missile-attack-riyadh-kills-two-women-as/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-28T16:45:18Z"
+      },
+      {
+        "title": "Sanaa Health Ministry: 12 civilians killed, wounded in Saudi airstrikes on Yemen",
+        "url": "https://en.ypagency.net/415397",
+        "source": "Ypagency.net",
+        "published_at": "2026-12-28T15:05:30Z"
+      },
+      {
+        "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+        "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
         "source": "Al Jazeera English",
-        "published_at": "2026-12-27T20:37:26Z"
+        "published_at": "2026-12-28T14:40:10Z"
       },
       {
-        "title": "Houthi strike sparks fire at Saudi power plant (VIDEOS)",
-        "url": "https://rt-english.com/news/650633-houthis-saudi-power-plant/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-27T19:58:59Z"
+        "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+        "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-28T10:15:52Z"
       },
       {
-        "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
-        "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
-        "source": "CNA",
-        "published_at": "2026-12-27T19:08:46Z"
+        "title": "Houthis call for Cuba to target Florida",
+        "url": "https://www.israelnationalnews.com/flashes/701744",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-28T08:55:14Z"
       }
     ],
     "south-china-sea-dispute": [],
     "israel-iran-confrontation": [
       {
-        "title": "Iran rules out uranium transfer as US seeks direct talks",
-        "url": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-28T06:10:47Z"
-      },
-      {
-        "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=187167860",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-28T05:32:46Z"
-      },
-      {
-        "title": "Israel killed Hezbollah's Chief of Staff, now Lebanon must decide who controls the guns",
-        "url": "https://www.israelnationalnews.com/news/439734",
+        "title": "'Iran sold them out': Lebanese Shiites voice disillusionment with Hezbollah",
+        "url": "https://www.israelnationalnews.com/flashes/701798",
         "source": "Israelnationalnews.com",
-        "published_at": "2026-12-28T05:20:00Z"
+        "published_at": "2026-12-28T18:58:54Z"
       },
       {
-        "title": "Iran Believes US Not Ready for Serious Negotiations - Reports",
-        "url": "https://sputnikglobe.com/20261228/iran-believes-us-not-ready-for-serious-negotiations---reports-1125311312.html",
-        "source": "Sputnikglobe.com",
-        "published_at": "2026-12-28T03:38:00Z"
+        "title": "WATCH: Israeli major charged with using classified war secrets to make Polymarket bet on Iran strikes",
+        "url": "https://www.wnd.com/2026/12/watch-israeli-major-charged-using-classified-war-secrets/",
+        "source": "Wnd.com",
+        "published_at": "2026-12-28T18:43:30Z"
       },
       {
-        "title": "Iran denounces Israeli strike that eliminated Hezbollah commander",
-        "url": "https://www.israelnationalnews.com/news/439724",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-27T23:13:29Z"
+        "title": "Israeli Reservist Charged For Allegedly Using Classified Information To Make Polymarket Bet On Iran Strikes",
+        "url": "https://dailycaller.com/2026/12/28/3-israeli-soldier-charged-for-allegedly-using-classified-information-to-make-polymarket-bet-on-iran-strike/",
+        "source": "The Daily Caller",
+        "published_at": "2026-12-28T17:17:02Z"
       }
     ],
     "libya-fragmentation": [
+      {
+        "title": "Brazil President Lula condemns US military action against Cuba , urges UN Security Council to convene",
+        "url": "http://www.argentinastar.com/news/279531086/brazil-president-lula-condemns-us-military-action-against-cuba-urges-un-security-council-to-convene",
+        "source": "argentinastar.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T10:45:00Z",
+        "language": "English",
+        "source_country": "Argentina"
+      },
       {
         "title": "Libya reopens Tripoli airport after 12 years",
         "url": "https://rt-english.com/africa/650574-libya-reopens-tripoli-airport/",
@@ -254,16 +263,16 @@
     ],
     "syria-transition-crisis": [
       {
+        "title": "Syria says it is not seeking to join the Abraham Accords after Trump's remarks",
+        "url": "https://www.israelnationalnews.com/news/439792",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-28T13:44:00Z"
+      },
+      {
         "title": "‘Syria for everyone’: Christmas in a monastery that welcomes all faiths",
         "url": "https://www.irishtimes.com/world/middle-east/2026/12/28/syria-for-everyone-christmas-in-a-monastery-that-welcomes-all-faiths/",
         "source": "The Irish Times",
         "published_at": "2026-12-28T06:00:00Z"
-      },
-      {
-        "title": "Israeli forces bombard several areas of southern Syria",
-        "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-27T13:09:16Z"
       }
     ],
     "sahel-jihadist-insurgency": [
@@ -282,6 +291,12 @@
     ],
     "drc-eastern-conflict": [],
     "somalia-al-shabaab-insurgency": [
+      {
+        "title": "CAIR Calls Trump’s Somali Money Ban “Racism” After Nearly $700 Million in Cash Left Minneapolis",
+        "url": "https://www.thegatewaypundit.com/2026/12/cair-calls-trumps-somali-money-ban-racism-after/",
+        "source": "Thegatewaypundit.com",
+        "published_at": "2026-12-28T15:45:54Z"
+      },
       {
         "title": "‘SCAMMERS looted BILLIONS’: Trump bans money transfers from U.S. to Somalia",
         "url": "https://www.wnd.com/2026/12/scammers-looted-billions-trump-bans-money-transfers-u/",
@@ -323,12 +338,6 @@
         "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
         "source": "Thegatewaypundit.com",
         "published_at": "2026-12-21T01:40:33Z"
-      },
-      {
-        "title": "Somalia strikes kill Al-Shabaab commanders",
-        "url": "https://rt-english.com/africa/650321-somalia-strikes-kill-al-shabaab-commanders/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-18T14:05:46Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -340,6 +349,12 @@
       }
     ],
     "mexico-cartel-conflict": [
+      {
+        "title": "Baby girl died after mother decided to try fentanyl to help her post-partum depression and left foil wrap out which curious infant put in her mouth",
+        "url": "https://www.dailymail.com/news/article-16397495/Baby-girl-died-mother-decided-try-fentanyl-help-post-partum-depression-left-foil-wrap-curious-infant-mouth.html",
+        "source": "Dailymail.com",
+        "published_at": "2026-12-28T15:30:37Z"
+      },
       {
         "title": "‘A contract with the devil’: Inside the Mexican music industry’s relationship with drug cartels",
         "url": "https://nypost.com/2026/12/27/world-news/a-contract-with-the-devil-inside-the-mexican-music-industrys-relationship-with-drug-cartels/",
@@ -357,18 +372,6 @@
         "url": "https://www.military.com/video/cartel-extortion-persists-in-mexican-retreat-for-the-wealthy-despite-government-crackdown",
         "source": "Military.com",
         "published_at": "2026-12-23T16:47:25Z"
-      },
-      {
-        "title": "AP: At Least 39 Influencers Killed by Cartels in Mexico in a Decade",
-        "url": "https://www.borderlandbeat.com/2026/12/ap-at-least-39-influencers-killed-by.html",
-        "source": "Borderlandbeat.com",
-        "published_at": "2026-12-22T01:03:30Z"
-      },
-      {
-        "title": "Report: Cartel-Connected Mexican Governor Wanted by U.S. Protected by Police, Military Detail",
-        "url": "https://www.breitbart.com/border/2026/12/21/report-mexican-cartel-governor-wanted-by-u-s-has-mexican-police-and-military-detail/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-21T16:31:19Z"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -383,129 +386,69 @@
     "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
-        "title": "Taiwan rejects Trump’s claim of imminent Chinese invasion",
-        "url": "https://punchng.com/taiwan-rejects-trumps-claim-of-imminent-chinese-invasion/",
-        "source": "The Punch",
-        "published_at": "2026-12-28T06:37:18Z"
+        "title": "Taiwan Rebukes Trump for Suggesting It’s Part of China",
+        "url": "https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/",
+        "source": "Politicalwire.com",
+        "published_at": "2026-12-28T19:33:46Z"
       },
       {
-        "title": "Trump caves to China at last minute and throws Taiwan under the bus yet again [News]",
-        "url": "https://www.fark.com/comments/14305172/Trump-caves-to-China-at-last-minute-throws-Taiwan-under-bus-yet-again",
+        "title": "Did Trump Just Trade Cuba for Taiwan?",
+        "url": "https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/",
+        "source": "Rolling Stone",
+        "published_at": "2026-12-28T19:05:38Z"
+      },
+      {
+        "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China - Al Jazeera",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187171968",
+        "source": "Slashdot.org",
+        "published_at": "2026-12-28T18:33:43Z"
+      },
+      {
+        "title": "WATCH: Reporter Shouts Question About Trump’s China-Taiwan Gaffe as President Flees Presser",
+        "url": "https://www.mediaite.com/media/news/watch-reporter-shouts-question-about-trumps-china-taiwan-gaffe-as-president-flees-presser/",
+        "source": "Mediaite",
+        "published_at": "2026-12-28T18:18:40Z"
+      },
+      {
+        "title": "Stinky refers to Taiwan as part of China, just like the Marines are part of the Navy, or Mar-a-Lago is part of Russia [Obvious]",
+        "url": "https://www.fark.com/comments/14305698/Stinky-refers-to-Taiwan-as-part-of-China-just-like-Marines-are-part-of-Navy-Mar-a-Lago-is-part-of-Russia",
         "source": "Fark.com",
-        "published_at": "2026-12-28T06:20:00Z"
+        "published_at": "2026-12-28T18:01:38Z"
       },
       {
-        "title": "Trump calls Taiwan part of China in social media post",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/trump-calls-taiwan-part-of-china-in-social-media-post",
-        "source": "Free Malaysia Today",
-        "published_at": "2026-12-28T04:44:00Z"
+        "title": "Trump’s ‘made in China’ comments about Taiwan chips spark policy debate",
+        "url": "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/",
+        "source": "New York Post",
+        "published_at": "2026-12-28T15:01:52Z"
       },
       {
-        "title": "Taiwan gray-zone crisis could trigger cascading economic shocks: Nikkei panel",
-        "url": "https://biztoc.com/x/7104a44252bb3859",
+        "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
+        "url": "https://biztoc.com/x/41493af4f8d0dc3c",
         "source": "Biztoc.com",
-        "published_at": "2026-12-28T03:42:11Z"
-      },
-      {
-        "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
-        "url": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html",
-        "source": "Digitimes",
-        "published_at": "2026-12-28T00:16:54Z"
+        "published_at": "2026-12-28T14:59:01Z"
       }
     ],
     "korean-armistice-standoff": [
       {
-        "title": "Turkey tests Tayfun ballistic missiles as defence ties with Pakistan deepen , a worry for India ?",
-        "url": "https://timesofindia.indiatimes.com/defence/international/turkey-tests-tayfun-ballistic-missiles-as-defence-ties-with-pakistan-deepen-a-worry-for-india/articleshow/137139198.cms",
-        "source": "timesofindia.indiatimes.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T13:45:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
-        "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
-        "source": "timesofindia.indiatimes.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T10:15:00Z",
-        "language": "English",
-        "source_country": "India"
-      },
-      {
-        "title": "North Korea stole virtual assets worth $6 . 9 billion in 2026 , Seoul says",
-        "url": "https://www.emirates247.com/business/north-korea-stole-virtual-assets-worth-69-billion-in-2026-seoul-says/9339",
-        "source": "emirates247.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T10:00:00Z",
-        "language": "English",
-        "source_country": "United Arab Emirates"
-      },
-      {
-        "title": "North Korea stole record $6 . 9 billion in virtual assets in 2026 , Seoul claims",
-        "url": "https://news.az/news/north-korea-stole-record-69-billion-in-virtual-assets-in-2026-seoul-claims",
-        "source": "news.az",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T09:30:00Z",
-        "language": "English",
-        "source_country": "Azerbaijan"
+        "title": "North Korean Escapee Explains Why Kim Jong-Un’s 13-Year-Old Daughter’s Rise As Possible Heir Terrified Her",
+        "url": "https://www.boredpanda.com/north-korean-escapee-kim-yumi-expose-truth-kim-jong-un-daughter-ju-ae/",
+        "source": "Boredpanda.com",
+        "published_at": "2026-12-28T10:00:39Z"
       },
       {
         "title": "Volodymyr Zelensky accuses Russia of using ballistics from North Korea in power plant blast as brief ceasefire ends - and warns Vladimir Putin is stockpiling missiles for new 'massive attack'",
         "url": "https://www.dailymail.com/news/article-16395309/Volodymyr-Zelensky-Russia-ballistics-North-Korea-Vladimir-Putin-missiles-new-massive-attack.html",
         "source": "Dailymail.com",
         "published_at": "2026-12-26T21:15:20Z"
-      },
-      {
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-        "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-26T18:44:12Z"
-      },
-      {
-        "title": "Kim Jong Un's teenage daughter hits the slopes as North Korea courts tourists",
-        "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-opens-ski-033759397.html",
-        "source": "Yahoo Entertainment",
-        "published_at": "2026-12-26T03:37:59Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [],
     "ethiopia-northern-conflict": [
       {
-        "title": "Libya Condemns Attacks on Sudan Border",
-        "url": "https://www.riotimesonline.com/libya-condemns-attacks-sudan-eastern-border-ministry/",
-        "source": "riotimesonline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T06:15:00Z",
-        "language": "English",
-        "source_country": "Brazil"
-      },
-      {
-        "title": "Ethiopia : Political and Civil Forces - Scope of Sudan - Ethiopia Fighting Could Widen",
-        "url": "https://allafrica.com/stories/202612290031.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T06:00:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Ethiopian Hospital Treats 150+ Wounded , Including RSF Fighters , After Sudan Border Clashes",
-        "url": "https://allafrica.com/stories/202612290028.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T06:00:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "UN warns of alarming reports from Sudan as fears rise over cross - border conflict",
-        "url": "https://cedarnews.net/newstasks/1362964/un-warns-alarming-reports-sudan-fears-rise/",
-        "source": "cedarnews.net",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T05:45:00Z",
-        "language": "English",
-        "source_country": "Lebanon"
+        "title": "Magnitude of tuberculosis and its associated factors among war affected under-five children with severe acute malnutrition in general hospitals of Tigray region, Ethiopia, 2021- 2024: Retrospective cross-sectional study",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365006",
+        "source": "Plos.org",
+        "published_at": "2026-12-28T14:00:00Z"
       },
       {
         "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
@@ -530,6 +473,12 @@
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/thousands-flee-as-fighting-rages-near-sudan-ethiopia-border",
         "source": "Free Malaysia Today",
         "published_at": "2026-12-27T16:11:27Z"
+      },
+      {
+        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-27T02:30:37Z"
       }
     ],
     "nigeria-internal-security-crisis": [],
