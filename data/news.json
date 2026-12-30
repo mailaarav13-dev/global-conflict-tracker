@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:28:48.451Z",
+  "generated_at": "2026-12-30T14:31:26.191Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -329,6 +329,33 @@
       }
     ],
     "haiti-gang-crisis": [
+      {
+        "title": "Ivory Coast deploys troops to Haiti for anti - gang mission",
+        "url": "https://news.az/news/ivory-coast-deploys-troops-to-haiti-for-anti-gang-mission",
+        "source": "news.az",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T08:30:00Z",
+        "language": "English",
+        "source_country": "Azerbaijan"
+      },
+      {
+        "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+        "url": "https://jamaica-gleaner.com/article/world-news/20261229/ivory-coast-starts-sending-750-troops-fight-gangs-haiti",
+        "source": "jamaica-gleaner.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T19:15:00Z",
+        "language": "English",
+        "source_country": "Jamaica"
+      },
+      {
+        "title": "Arab News | Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+        "url": "https://www.arabnews.com/world/ivory-coast-starts-sending-750-troops-to-fight-gangs-in-haiti-3018196",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-29T18:15:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      },
       {
         "title": "As Haiti's anti-gang push intensifies, residents see hope — but questions remain over long-term strategy",
         "url": "https://www.cbc.ca/news/world/haiti-anti-gang-push-explainer-9.7466301",
