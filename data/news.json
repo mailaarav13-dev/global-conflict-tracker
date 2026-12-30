@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:36:13.606Z",
+  "generated_at": "2026-12-30T23:46:21.614Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -346,6 +346,42 @@
     "armenia-azerbaijan-peace-process": [],
     "taiwan-strait-tension": [
       {
+        "title": "Direct flights resume between mainland Wuhan and Taiwan Tainan",
+        "url": "http://www.taiwansun.com/news/279533973/direct-flights-resume-between-mainland-wuhan-and-taiwan-tainan",
+        "source": "taiwansun.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T23:00:00Z",
+        "language": "English",
+        "source_country": "China"
+      },
+      {
+        "title": "Honduras Prepares Path to Cut Ties with China , Restore Ties with Taiwan",
+        "url": "https://www.breitbart.com/national-security/2026/12/30/honduras-prepares-path-to-cut-ties-with-china-restore-ties-with-taiwan/",
+        "source": "breitbart.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T22:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "US Strike on Cuba Raises Questions Over Trump Taiwan Policy | News Talk WBAP 820 AM and 93 . 3 FM",
+        "url": "https://www.wbap.com/2026/12/29/us-strike-on-cuba-raises-questions-over-trumps-taiwan-policy/",
+        "source": "wbap.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T22:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Taiwan confirms its F - 16 jets collided at Tucson International Airport",
+        "url": "https://www.kvoa.com/news/top-stories/taiwan-confirms-its-f-16-jets-collided-at-tucson-international-airport/article_673879fd-e5cb-4502-b7a1-ca09b9992d71.html",
+        "source": "kvoa.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T21:45:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
         "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
         "url": "https://biztoc.com/x/f49e9009c535c8b1",
         "source": "Biztoc.com",
@@ -371,6 +407,24 @@
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "Kim Jong Un Says US Strikes On Cuba Justify North Korea Nuclear Buildup . Two Missile Units To Go On Alert In January .",
+        "url": "https://www.ibtimes.com/kim-jong-un-defends-north-korea-nuclear-expansion-3811448",
+        "source": "ibtimes.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T23:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Kim Jong Un say US military aggression justifies North Korea arms build - up",
+        "url": "https://morningstaronline.co.uk/article/kim-say-us-military-aggression-justifies-north-koreas-arms-build",
+        "source": "morningstaronline.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T22:45:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
+      },
       {
         "title": "South Korea Says North Korea Stole Record $6.9 Billion in Crypto",
         "url": "https://biztoc.com/x/7d330ceb59881714",
