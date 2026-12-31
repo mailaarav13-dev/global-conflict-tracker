@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:23:55.862Z",
+  "generated_at": "2026-12-31T14:43:42.217Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -57,6 +57,24 @@
     ],
     "sudan-civil-war": [
       {
+        "title": "Ghana demands withdrawal of external actors fuelling Sudan , South Sudan conflicts – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/31/ghana-demands-withdrawal-of-external-actors-fuelling-sudan-south-sudan-conflicts-15/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T14:15:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
+        "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-115/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T14:15:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
+      {
         "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
         "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger",
         "source": "Al Jazeera English",
@@ -91,18 +109,6 @@
         "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
         "source": "Al Jazeera English",
         "published_at": "2026-12-28T16:58:49Z"
-      },
-      {
-        "title": "Can Sudan’s war finally end in 2027?",
-        "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-28T14:37:38Z"
-      },
-      {
-        "title": "Sudan declares Ethiopia an ‘aggressor state’",
-        "url": "https://rt-english.com/africa/650673-sudan-declares-ethiopia-aggressor-state/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-28T13:19:54Z"
       }
     ],
     "myanmar-civil-war": [
@@ -390,6 +396,33 @@
     ],
     "korean-armistice-standoff": [
       {
+        "title": "Cryptohack Roundup : North Korea Estimated $7B Annual Haul",
+        "url": "https://www.bankinfosecurity.com/cryptohack-roundup-north-koreas-estimated-7b-annual-haul-a-33855",
+        "source": "bankinfosecurity.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T13:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea",
+        "url": "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/",
+        "source": "nknews.org",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T13:00:00Z",
+        "language": "English",
+        "source_country": "North Korea"
+      },
+      {
+        "title": "Cambodia detains North Korean on $1 . 2 billion cryptocurrency fraud charges",
+        "url": "https://www.asiaone.com:443/asia/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges",
+        "source": "asiaone.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T07:30:00Z",
+        "language": "English",
+        "source_country": "Singapore"
+      },
+      {
         "title": "North Korea Stole $6.96 Billion in Crypto During 2026, South Korean Intelligence Agency Says",
         "url": "https://www.naturalnews.com/2026-12-30-north-korea-stole-crypto-2026-sokor-intelligence.html",
         "source": "Naturalnews.com",
@@ -418,27 +451,28 @@
         "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-condemns-us-cuba-strike-trump-good-feelings-6742111",
         "source": "CNA",
         "published_at": "2026-12-30T01:58:09Z"
-      },
-      {
-        "title": "Kim Jong Un condemns US strikes on Cuba, says nuclear expansion will protect North Korea",
-        "url": "https://m.economictimes.com/news/international/world-news/north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country/articleshow/137155490.cms",
-        "source": "Economictimes.com",
-        "published_at": "2026-12-30T01:31:03Z"
-      },
-      {
-        "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-        "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-30T01:10:37Z"
-      },
-      {
-        "title": "South Korea Says North Korea Stole Record $6.9 Billion in Crypto",
-        "url": "https://biztoc.com/x/7d330ceb59881714",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-29T16:25:07Z"
       }
     ],
-    "india-pakistan-kashmir-conflict": [],
+    "india-pakistan-kashmir-conflict": [
+      {
+        "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+        "url": "https://wset.com/news/nation-world/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
+        "source": "wset.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T14:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Kashmir Avalanche Leaves at Least 65 Feared Dead",
+        "url": "https://www.khaama.com/kashmir-avalanche-65-feared-dead/",
+        "source": "khaama.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T14:15:00Z",
+        "language": "English",
+        "source_country": "Afghanistan"
+      }
+    ],
     "ethiopia-northern-conflict": [
       {
         "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
