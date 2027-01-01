@@ -1,147 +1,72 @@
 {
-  "generated_at": "2026-12-31T23:46:07.474Z",
+  "generated_at": "2027-01-01T06:57:52.163Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "New round of trilateral Ukraine peace talks to be held in Abu Dhabi in January : Kremlin aide",
-        "url": "https://news.webindia123.com/news/Articles/World/20261231/4538814.html",
-        "source": "news.webindia123.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T19:15:00Z",
-        "language": "English",
-        "source_country": "India"
+        "title": "Ukrainian prisoner of war proposes to girlfriend on camera after 2 years in captivity",
+        "url": "https://nypost.com/2026/12/31/world-news/ukrainian-prisoner-of-war-valentyn-zubriychuk-proposes-to-girlfriend-on-camera-after-2-years-in-captivity/",
+        "source": "New York Post",
+        "published_at": "2026-12-31T05:45:40Z"
       },
       {
-        "title": "Russia , Ukraine swap 700 prisoners as New Year truce begins",
-        "url": "https://www.omanobserver.om/article/1201910/world/europe/russia-ukraine-swap-700-prisoners-as-new-year-truce-begins",
-        "source": "omanobserver.om",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T19:15:00Z",
-        "language": "English",
-        "source_country": "Oman"
+        "title": "Putin’s Ukraine War Defies Reality",
+        "url": "https://peoplesreview.com.np/2026/12/31/putins-ukraine-war-defies-reality/",
+        "source": "Peoplesreview.com.np",
+        "published_at": "2026-12-31T05:10:00Z"
       },
       {
-        "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
-        "url": "https://www.thewestonmercury.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
-        "source": "thewestonmercury.co.uk",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T19:15:00Z",
-        "language": "English",
-        "source_country": "United Kingdom"
+        "title": "Everything we know about Howard Buffett's philanthropy for Ukraine",
+        "url": "https://www.snopes.com/news/2026/12/30/howard-buffett-ukraine/",
+        "source": "Snopes.com",
+        "published_at": "2026-12-31T04:00:00Z"
       },
       {
-        "title": "Russia and Ukraine enter 2 - day New Year ceasefire and swap hundreds more prisoners | World News",
-        "url": "https://jamaica-gleaner.com/article/world-news/20261231/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds",
-        "source": "jamaica-gleaner.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T19:15:00Z",
-        "language": "English",
-        "source_country": "Jamaica"
-      },
-      {
-        "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
-        "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392",
-        "source": "CBC News",
-        "published_at": "2026-12-30T19:30:49Z"
-      },
-      {
-        "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-        "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116",
-        "source": "Associated Press",
-        "published_at": "2026-12-30T18:54:00Z"
-      },
-      {
-        "title": "Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine - Politico",
-        "url": "https://slashdot.org/firehose.pl?op=view&id=187197602",
-        "source": "Slashdot.org",
-        "published_at": "2026-12-30T18:52:47Z"
-      },
-      {
-        "title": "Ukraine and Russia exchange more prisoners",
-        "url": "https://biztoc.com/x/9bab8fb27c53319b",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-30T18:51:19Z"
+        "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-31T02:25:41Z"
       }
     ],
     "israel-gaza-war": [
       {
-        "title": "Chicago Mayor Brandon Johnson Gaza Remarks Anger Jewish Leaders",
-        "url": "https://globemagazine.com/chicago-mayor-brandon-johnson-accused-of-coded-antisemitic-language-in-17-6-billion-budget-fight/",
-        "source": "globemagazine.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Gaza and West Bank : Palestinians still facing death and violence",
-        "url": "https://www.globalissues.org/news/2026/12/31/44956",
-        "source": "globalissues.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Gaza farmers slowly return to damaged fields",
-        "url": "https://www.globalissues.org/news/2026/12/31/44955",
-        "source": "globalissues.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Mansour Abbas Tells Italian Newspaper Hamas Is Absolutely a Terrorist Organization",
-        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/mansour-abbas-tells-italian-paper-hamas-is-absolutely-a-terrorist-organization/000001a2-cc98-de77-a7e7-feb928050000",
-        "source": "haaretz.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:15:00Z",
-        "language": "English",
-        "source_country": "Israel"
-      },
-      {
-        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-30T19:32:35Z"
-      },
-      {
-        "title": "Fearing right-wing backlash, Netanyahu government halted Gaza housing approvals ahead October elections",
-        "url": "https://www.haaretz.com/gaza/2026-12-30/ty-article/.premium/netanyahu-government-froze-gaza-housing-approvals-ahead-of-israeli-elections/000001a2-c7e0-d9fe-a1b3-dffa969f0000",
-        "source": "Haaretz",
-        "published_at": "2026-12-30T18:36:27Z"
+        "title": "Gaza resurfaced enduring realities of urban warfare",
+        "url": "https://www.isegoria.net/2026/12/gaza-resurfaced-enduring-realities-of-urban-warfare/",
+        "source": "Isegoria.net",
+        "published_at": "2026-12-30T22:02:44Z"
       }
     ],
     "sudan-civil-war": [
       {
-        "title": "Suspected Islamic State Group Loyalist Seen With SAF In Sudan",
-        "url": "https://www.eurasiareview.com/01012027-suspected-islamic-state-group-loyalist-seen-with-saf-in-sudan/",
-        "source": "eurasiareview.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T23:30:00Z",
-        "language": "English",
-        "source_country": "United States"
+        "title": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-31T04:38:39Z"
       },
       {
-        "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-152/",
-        "source": "ghanamma.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T23:30:00Z",
-        "language": "English",
-        "source_country": "Ghana"
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+        "source": "BBC News",
+        "published_at": "2026-12-31T04:03:45Z"
       },
       {
-        "title": "Sudan Burhan promoted to field marshal",
-        "url": "https://www.radiotamazuj.org/en/news/article/sudans-burhan-promoted-to-field-marshal",
-        "source": "radiotamazuj.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T22:30:00Z",
-        "language": "English",
-        "source_country": "South Sudan"
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+        "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-31T00:40:46Z"
+      },
+      {
+        "title": "Why does Gadarif matter in Sudan’s war?",
+        "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-31T00:06:23Z"
+      },
+      {
+        "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-30T21:48:32Z"
       },
       {
         "title": "Fears of a wider war grow as fighting escalates along Sudan-Ethiopia border",
@@ -160,18 +85,6 @@
         "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
         "source": "Www.gov.uk",
         "published_at": "2026-12-30T09:35:43Z"
-      },
-      {
-        "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-        "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-29T18:43:30Z"
-      },
-      {
-        "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-        "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-29T11:55:12Z"
       }
     ],
     "myanmar-civil-war": [
@@ -214,52 +127,34 @@
     ],
     "yemen-civil-war": [
       {
-        "title": "Houthis claim attacks on Saudi ports, power plant and airport",
-        "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218",
-        "source": "Hurriyet Daily News",
-        "published_at": "2026-12-30T18:43:55Z"
-      },
-      {
-        "title": "U.S. Envoy Condemns ‘Houthi Thugs’ as Drone Hits School Sheltering Displaced Yemenis",
-        "url": "https://www.thegatewaypundit.com/2026/12/u-s-envoy-condemns-houthi-thugs-as-drone/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-30T15:45:41Z"
-      },
-      {
-        "title": "The Houthis are developing ambitions beyond Yemen",
-        "url": "https://biztoc.com/x/58488510a7f946d5",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-30T15:00:33Z"
-      },
-      {
-        "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-        "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+        "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+        "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives",
         "source": "Al Jazeera English",
-        "published_at": "2026-12-30T13:51:50Z"
+        "published_at": "2026-12-31T04:28:35Z"
       },
       {
-        "title": "\"When Will This Nightmare End?\" Former Gitmo Detainees Face Deportation to War-Torn Yemen",
-        "url": "https://www.democracynow.org/2026/12/30/guantanamo_yemenis_face_deportation_from_oman",
-        "source": "Democracy Now!",
-        "published_at": "2026-12-30T13:49:37Z"
+        "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+        "url": "https://m.economictimes.com/markets/commodities/news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/articleshow/137185869.cms",
+        "source": "Economictimes.com",
+        "published_at": "2026-12-31T02:01:25Z"
       },
       {
-        "title": "Houthis: Saudi attacks kill 12 in southern Yemen",
-        "url": "https://biztoc.com/x/120cbf88f8c3d9bd",
+        "title": "Saudi-led coalition intercepts Houthi missile",
+        "url": "https://biztoc.com/x/da8f3fa7c8687d2d",
         "source": "Biztoc.com",
-        "published_at": "2026-12-30T13:27:28Z"
+        "published_at": "2026-12-31T01:17:09Z"
       },
       {
-        "title": "Houthis claim new strikes on Saudi energy facilities",
-        "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-30T11:23:55Z"
+        "title": "Saudi-led coalition: We intercepted a Houthi ballistic missile fired at Riyadh",
+        "url": "https://www.israelnationalnews.com/flashes/702074",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-31T00:50:53Z"
       },
       {
-        "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
-        "source": "OilPrice.com",
-        "published_at": "2026-12-30T10:45:00Z"
+        "title": "Sirens sound, explosions heard in Riyadh after Houthis issue ‘evacuation warning’",
+        "url": "https://www.israelnationalnews.com/flashes/702070",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-30T23:18:27Z"
       }
     ],
     "south-china-sea-dispute": [
@@ -270,22 +165,15 @@
         "published_at": "2026-12-30T13:09:03Z"
       }
     ],
-    "israel-iran-confrontation": [
-      {
-        "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-        "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-30T19:08:05Z"
-      },
-      {
-        "title": "Israel fears Iran is planning a surprise move as security officials see a shift",
-        "url": "https://www.israelnationalnews.com/flashes/702047",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-30T18:32:07Z"
-      }
-    ],
+    "israel-iran-confrontation": [],
     "libya-fragmentation": [],
     "syria-transition-crisis": [
+      {
+        "title": "Ayoub Kara warns of genocide against Druze in southern Syria",
+        "url": "https://www.israelnationalnews.com/news/440049",
+        "source": "Israelnationalnews.com",
+        "published_at": "2026-12-31T06:17:37Z"
+      },
       {
         "title": "Syria’s weapons-smuggling networks pose new test for Israel’s northern border",
         "url": "https://www.israelnationalnews.com/news/439998",
@@ -303,27 +191,18 @@
         "url": "https://en.protothema.gr/2026/12/30/he-told-me-that-i-belonged-to-him-now-women-in-syria-describe-the-horror-of-sexual-slavery-after-assads-fall/",
         "source": "Protothema.gr",
         "published_at": "2026-12-30T06:55:00Z"
-      },
-      {
-        "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-        "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-        "source": "Abcnews.com",
-        "published_at": "2026-12-30T06:52:00Z"
-      },
-      {
-        "title": "Report: Hezbollah Plundered Syrian Weapons Stockpiles After Assad’s Fall",
-        "url": "https://legalinsurrection.com/2026/12/report-hezbollah-plundered-syrian-weapons-stockpiles-after-assads-fall/",
-        "source": "Legalinsurrection.com",
-        "published_at": "2026-12-29T19:00:49Z"
-      },
-      {
-        "title": "Syrian women reveal rape and torture ordeals since fall of dictator Assad including victims passed around as sex slaves by new Islamist regime guards",
-        "url": "https://www.dailymail.com/news/article-16399503/Syrian-women-rape-torture-Islamist-regime-guards.html",
-        "source": "Dailymail.com",
-        "published_at": "2026-12-29T16:20:44Z"
       }
     ],
     "sahel-jihadist-insurgency": [
+      {
+        "title": "Ukraine Training Al - Qaeda - Linked Separatist Militants Fighting Russians In Mali",
+        "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/",
+        "source": "news.antiwar.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T05:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
       {
         "title": "Nigeria : The Mahmid Arab - Nigeria Test of Border Security and State Responsibility",
         "url": "https://allafrica.com/stories/202612310228.html",
@@ -367,6 +246,12 @@
     "drc-eastern-conflict": [],
     "somalia-al-shabaab-insurgency": [
       {
+        "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+        "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+        "source": "NBC News",
+        "published_at": "2026-12-31T04:29:23Z"
+      },
+      {
         "title": "Trump seeks to ban US remittances to Somalia",
         "url": "https://rt-english.com/africa/650774-trump-seeks-ban-us-remittances-somalia/",
         "source": "Rt-english.com",
@@ -407,12 +292,6 @@
         "url": "https://www.gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
         "source": "Www.gov.uk",
         "published_at": "2026-12-23T16:10:23Z"
-      },
-      {
-        "title": "Rubio’s State Department Says Somali Fraud Money Flows to Somalia: What the Court Records Show",
-        "url": "https://www.thegatewaypundit.com/2026/12/rubios-state-department-says-somali-fraud-money-flows/",
-        "source": "Thegatewaypundit.com",
-        "published_at": "2026-12-21T01:40:33Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -431,42 +310,6 @@
     ],
     "mexico-cartel-conflict": [
       {
-        "title": "The Top Ten International Drug Policy Stories of 2026",
-        "url": "https://stopthedrugwar.org/chronicle/top-10-international-drug-policy-stories",
-        "source": "stopthedrugwar.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "New Mexico biggest 2026 stories : Meta , fentanyl , datacenters and DWI corruption",
-        "url": "https://www.abqjournal.com/news/more-stories-that-shaped-new-mexico-in-2026/3190509",
-        "source": "abqjournal.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T15:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Five Ways Trump Could Hit Mexican Cartels After Cuba Strikes",
-        "url": "https://www.newsweek.com/five-ways-trump-could-hit-mexican-cartels-cuba-strikes-12902671",
-        "source": "newsweek.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T14:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "At Least 31 Killed in Sinaloa in 48 Hours as Mexico Deploys 100 Special Forces Personnel",
-        "url": "https://www.latintimes.com/mexico-deploys-special-forces-mazatlan-amid-killings-603703",
-        "source": "latintimes.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-30T19:45:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
         "title": "Baby girl died after mother decided to try fentanyl to help her post-partum depression and left foil wrap out which curious infant put in her mouth",
         "url": "https://www.dailymail.com/news/article-16397495/Baby-girl-died-mother-decided-try-fentanyl-help-post-partum-depression-left-foil-wrap-curious-infant-mouth.html",
         "source": "Dailymail.com",
@@ -480,24 +323,6 @@
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
-      {
-        "title": "Guyana Awaits World Court Ruling on Border",
-        "url": "https://www.riotimesonline.com/guyana-expects-icj-border-ruling-venezuela-january/",
-        "source": "riotimesonline.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-30T09:15:00Z",
-        "language": "English",
-        "source_country": "Brazil"
-      },
-      {
-        "title": "GUYANA SHOULD BE CAREFUL – FM GREENE DELIVERS BLUNT MESSAGE TO PRESIDENT ALI",
-        "url": "https://abstvradio.com/guyana-should-be-careful-fm-greene-delivers-blunt-message-to-president-ali/",
-        "source": "abstvradio.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-29T06:15:00Z",
-        "language": "English",
-        "source_country": "Antigua and Barbuda"
-      },
       {
         "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
         "url": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
@@ -516,85 +341,49 @@
     ],
     "taiwan-strait-tension": [
       {
-        "title": "Honduras Prepares Path to Cut Ties with China, Restore Ties with Taiwan",
-        "url": "https://www.breitbart.com/national-security/2026/12/30/honduras-prepares-path-to-cut-ties-with-china-restore-ties-with-taiwan/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-30T18:40:09Z"
+        "title": "Why Trump's remarks on Taiwan may have more to do with AI chips",
+        "url": "https://www.yahoo.com/news/politics/articles/analysts-trump-aims-soothe-china-064400765.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2026-12-31T06:44:00Z"
       },
       {
-        "title": "China getting firepower necessary for Taiwan invasion — as US ‘decline’ emboldens communists: Pentagon",
-        "url": "https://nypost.com/2026/12/30/us-news/china-getting-firepower-necessary-for-taiwan-invasion-as-us-decline-emboldens-communists-pentagon/",
-        "source": "New York Post",
-        "published_at": "2026-12-30T18:33:47Z"
-      },
-      {
-        "title": "‘Almost All Chips Are Made in China (Taiwan!),’ Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward",
-        "url": "https://biztoc.com/x/4ecd21e764779d3f",
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://biztoc.com/x/e6a69898eae84853",
         "source": "Biztoc.com",
-        "published_at": "2026-12-30T18:05:20Z"
+        "published_at": "2026-12-31T05:54:12Z"
       },
       {
-        "title": "50% Off In Thailand: Asia's Data Center Fire Sale Gets A Price Tag, And Taiwan's Server Makers Get Stuck With The Servers",
-        "url": "https://www.zerohedge.com/technology/50-thailand-asias-data-center-fire-sale-gets-price-tag-and-taiwans-server-makers-get",
-        "source": "Zerohedge.com",
-        "published_at": "2026-12-30T17:15:00Z"
+        "title": "Commentary: Taiwan's IC design industry slips to third globally; can ASICs win back second place by 2030?",
+        "url": "https://www.digitimes.com/news/a20261231PD216/taiwan-ic-design-2030-asic-2026.html",
+        "source": "Digitimes",
+        "published_at": "2026-12-31T01:39:50Z"
       },
       {
-        "title": "Taiwanese F-16s Damaged After Ground Collision at Morris ANGB",
-        "url": "https://theaviationist.com/2026/12/30/taiwanese-f-16s-damaged-ground-collision-morris/",
-        "source": "Theaviationist.com",
-        "published_at": "2026-12-30T15:40:19Z"
+        "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+        "url": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
+        "source": "Fox News",
+        "published_at": "2026-12-31T00:17:20Z"
       },
       {
-        "title": "Pentagon Warns a Sense of ‘US Decline’ Is Giving China ‘Growing Confidence’ to Take Taiwan",
-        "url": "https://www.mediaite.com/media/news/pentagon-warns-a-sense-of-us-decline-is-giving-china-growing-confidence-to-take-taiwan/",
-        "source": "Mediaite",
-        "published_at": "2026-12-30T15:00:41Z"
-      },
-      {
-        "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-        "url": "https://biztoc.com/x/10b62a1dd88a1d4a",
+        "title": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+        "url": "https://biztoc.com/x/0372177bd2c258d2",
         "source": "Biztoc.com",
-        "published_at": "2026-12-30T14:59:36Z"
+        "published_at": "2026-12-30T22:42:46Z"
+      },
+      {
+        "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
+        "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
+        "source": "ARTnews",
+        "published_at": "2026-12-30T21:26:55Z"
+      },
+      {
+        "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-30T21:00:10Z"
       }
     ],
     "korean-armistice-standoff": [
-      {
-        "title": "North Korean leader condemns U . S . over Cuba , says nuclear weapons expansion protects his country",
-        "url": "https://www.texarkanagazette.com/news/2026/dec/31/north-korean-leader-condemns-us-over-cuba-says/",
-        "source": "texarkanagazette.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T23:00:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Cryptohack Roundup : North Korea Estimated $7B Annual Haul",
-        "url": "https://www.bankinfosecurity.com/cryptohack-roundup-north-koreas-estimated-7b-annual-haul-a-33855",
-        "source": "bankinfosecurity.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T13:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea",
-        "url": "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/",
-        "source": "nknews.org",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T13:00:00Z",
-        "language": "English",
-        "source_country": "North Korea"
-      },
-      {
-        "title": "Cambodia detains North Korean on $1 . 2 billion cryptocurrency fraud charges",
-        "url": "https://www.asiaone.com:443/asia/cambodia-detains-north-korean-12-billion-cryptocurrency-fraud-charges",
-        "source": "asiaone.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T07:30:00Z",
-        "language": "English",
-        "source_country": "Singapore"
-      },
       {
         "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
         "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
@@ -618,6 +407,12 @@
         "url": "https://www.naturalnews.com/2026-12-30-north-korea-stole-crypto-2026-sokor-intelligence.html",
         "source": "Naturalnews.com",
         "published_at": "2026-12-30T06:00:00Z"
+      },
+      {
+        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-30T04:59:25Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
@@ -658,12 +453,6 @@
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0365006",
         "source": "Plos.org",
         "published_at": "2026-12-28T14:00:00Z"
-      },
-      {
-        "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
-        "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo",
-        "source": "BBC News",
-        "published_at": "2026-12-28T06:34:34Z"
       }
     ],
     "nigeria-internal-security-crisis": [],
