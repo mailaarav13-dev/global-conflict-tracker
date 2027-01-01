@@ -1,9 +1,44 @@
 {
-  "generated_at": "2027-01-01T19:57:55.495Z",
+  "generated_at": "2027-01-01T23:49:12.678Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
+      {
+        "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+        "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-ceasefire-violations-zelensky-putin-trump-20270101.html",
+        "source": "inquirer.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T23:00:00Z",
+        "language": "English"
+      },
+      {
+        "title": "US intelligence chiefs warn Congress of Cuba drone buildup ; allege China role in supplying components",
+        "url": "http://www.irishsun.com/news/279537929/us-intelligence-chiefs-warn-congress-of-cuba-drone-buildup-allege-china-role-in-supplying-components",
+        "source": "irishsun.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T23:00:00Z",
+        "language": "English",
+        "source_country": "Ireland"
+      },
+      {
+        "title": "Missile alerts across Ukraine minutes after U . S .- brokered New Year ceasefire ends",
+        "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+        "source": "nbcnews.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T23:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "European Leaders Back Ukraine as New Year Ceasefire Faces Strain - Novinite . com",
+        "url": "https://www.novinite.com/view_news.php?id=242274",
+        "source": "novinite.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T23:00:00Z",
+        "language": "English",
+        "source_country": "Bulgaria"
+      },
       {
         "title": "New Year ceasefire begins as Russia, Ukraine swap POWs",
         "url": "https://biztoc.com/x/59e1f0d49cf71ad9",
@@ -27,18 +62,6 @@
         "url": "https://biztoc.com/x/16672ca553ddd49d",
         "source": "Biztoc.com",
         "published_at": "2026-12-31T19:00:23Z"
-      },
-      {
-        "title": "The world has one New Year’s resolution: Avoid another world war",
-        "url": "https://rt-english.com/news/650860-between-war-and-peace-2026/",
-        "source": "Rt-english.com",
-        "published_at": "2026-12-31T17:29:38Z"
-      },
-      {
-        "title": "2026 in review: Wars, elections and the year’s biggest stories",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-31T17:06:28Z"
       }
     ],
     "israel-gaza-war": [
@@ -173,7 +196,17 @@
         "published_at": "2026-12-31T18:06:00Z"
       }
     ],
-    "libya-fragmentation": [],
+    "libya-fragmentation": [
+      {
+        "title": "Arab News | Egyptian foreign minister : we are open to security coordination with Syria",
+        "url": "https://www.arabnews.com/middle-east/egyptian-foreign-minister-we-are-open-to-security-coordination-with-syria-3018474",
+        "source": "arabnews.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T09:45:00Z",
+        "language": "English",
+        "source_country": "Saudi Arabia"
+      }
+    ],
     "syria-transition-crisis": [
       {
         "title": "Ayoub Kara warns of genocide against Druze in southern Syria",
