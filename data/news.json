@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:57:52.163Z",
+  "generated_at": "2027-01-01T15:06:11.634Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -416,6 +416,42 @@
       }
     ],
     "india-pakistan-kashmir-conflict": [
+      {
+        "title": "India spending ₹31 , 000 crore to boost underground assets along border regions : Defence Ministry",
+        "url": "https://www.thehindubusinessline.com/news/india-spending-31000-crore-to-boost-underground-assets-along-border-regions-defence-ministry/article71880068.ece",
+        "source": "thehindubusinessline.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T13:45:00Z",
+        "language": "English",
+        "source_country": "India"
+      },
+      {
+        "title": "Rescuers search for survivors after avalanche buries village in Kashmir , killing at least 65",
+        "url": "https://www.wsbradio.com/news/world/rescuers-search/O43GRDNBWY75PGLSZIGUAGUIY4/",
+        "source": "wsbradio.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T13:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+        "url": "https://www.ketv.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+        "source": "ketv.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T12:30:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Indian Kashmir avalanche toll at 31 , at least 26 missing - Asia & Pacific",
+        "url": "http://www.thejakartapost.com/world/2027/01/01/indian-kashmir-avalanche-toll-at-31-at-least-26-missing",
+        "source": "thejakartapost.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T12:30:00Z",
+        "language": "English",
+        "source_country": "Indonesia"
+      },
       {
         "title": "Pakistan's music finds listeners beyond political borders",
         "url": "https://www.dw.com/en/pakistans-music-finds-listeners-beyond-political-borders/a-80320484",
