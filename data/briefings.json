@@ -1,8 +1,48 @@
 {
-  "generated_at": "2027-01-01T23:51:43.450Z",
+  "generated_at": "2027-01-02T06:16:36.652Z",
   "provider": "GDELT + Google News",
   "items": {
     "politics": [
+      {
+        "title": "PUBLIC NEWS SERVICE: Study finds majority of Americans favor government-run health care - the indiana citizen",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0lCaWswa1hXTGxQNlZ1cHgzNldNNVdaQ05LSVljeTBZWlp0OVhOWm9xQndGNUtsRnV4REZzOThpYXoyV0ZraGxCRTdtc2NOOU5IQmhNTFlWc1lIUkpvX3FzdHJOc2ZkVlBjWW9sSmlKTU1KX1JyeUlEMEZKUjVucVg1VVlfNENXU2V1Nl83ZnlESW9zOE5PekIwREpWaGpRWG1pVlhtOUxfd2J1cHJJdVBCRmw?oc=5",
+        "source": "the indiana citizen",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:39:44.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Game of Chicken at the Center of France’s Election - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Fva3Q2X0ZKUHB1d1JMTHZSQUt2eEEyQnNHRjI0WTRiaWlpUjdGRmRIRmRDUXY3Z2YtUm5qNjdPUXkxNG1GdkVYSUd1aGJnMFFrTGpPTHl2SS1MVHBxSWJzckJKc2hRWjRUUkhIVmZiUFJvTU5RTzZDLTN1MF9vMGtOR3o0QWp6VFZkaUFPOW5qZnZKYmdqY3J5WQ?oc=5",
+        "source": "WSJ",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:00:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "14 Texas Democrats begin taking office after historic election wins - The Texas Tribune",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd29iNlRKYW9taWNZczRISzR4Z2xzVzhTZDd0RDFYN0VjS1F6SHBaOG42Sy1IWFZ6b2p0bF9lNmN5QmdwdVpmRVdCdS03OFJQcW02akRaSWFzLXZyYUxkOGpya0NScVhmU2NGRUtnc05IS2YzVms3ZDVPdW9YUWVmaWlzT1ZpUFh0Q2JGNmw3Z0JybFdjU3FrcElFaw?oc=5",
+        "source": "The Texas Tribune",
+        "provider": "Google News",
+        "published_at": "2027-01-02T00:17:56.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US Supreme Court hears citizenship voter case - AFP.com",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5UDhqbE5uRExWLWF6YTZQbnlCOTlha09kUzdUYWlQRnJLMXM1TTBhMFJCT1dZRWRfQW41ZEpkVUJDSlB0SXhnLXMxcw?oc=5",
+        "source": "AFP.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T00:00:07.000Z",
+        "language": "English"
+      },
+      {
+        "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more - Los Angeles Times",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+        "source": "Los Angeles Times",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:38:00.000Z",
+        "language": "English"
+      },
       {
         "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row - The New York Times",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2lyS0V4YzF6WU5WOXMtd05KYjZvS0JscjU3WXpsZ1I4M1FSMnlwOG14eDkxNGFkbm5GaFlJa0VOMkFYSWljYTNDWlQyWGtPQWpIYUFtMDY4d3BTXzhEMVBVNmJHMmt5bTRSdWZCTDBsVmRuWENIZE96UUxqY19yb2VuNjhtcVRxV0lrNEdSaE0?oc=5",
@@ -13,7 +53,7 @@
       },
       {
         "title": "House rules package reflects Democrats' priorities on oversight, legislation, conduct - Roll Call",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak9HZ1dFeUN5TTZGczcxdVJBQk9lNEd2ZElwZWh2RGtpRTJLZ2w4WWEyMjk2dmt2ZlNHY0ZFY3VMdjEwSmFYOXY3Smo4ZElrZVh5SDFlS3hDRXdIRXVLdmxrWXpqRkpybVdnVFlYQVhENTJtUTE4ekZQVG9pVnZUSW1tTGp6NnhiNy1kbi1zazNEYTJEdXRyVF9CbVlIc25Xd2I3U0YzQUlrRXlNRHBWREFVSTVJUF9Y?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGVvR3VsT1pQN014aWxTT21jaThBcmFmMXBudnNjQUJ5TXVaQ1RiNC12bzZ0cjcyXzlCM3VBbFFOMmlYOEdiYkFmMU80LVF2ZE1tR1hrUGVzRXdJekhxWlBlMlQwQnEwcF94UU5Hb0YtQ0Q0TWdlcDMwamNnTURqd3hzU08tMGFXUmgwTDd4dktuRkxGcUY3TVgzY2p4Vm9nZzFtYUUtbXExY29yLTNabFBPcDhDQUdYZWc?oc=5",
         "source": "Roll Call",
         "provider": "Google News",
         "published_at": "2027-01-01T22:46:42.000Z",
@@ -29,18 +69,10 @@
       },
       {
         "title": "When Supreme Court Advocates Speak the Most: Anatomy of the Ten Longest Arguments Over the Past Decade - Adam Feldman | Substack",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFNoNEJ3RUlDNUw0SEltYWJwVWtOeVhOajFhTUtZTVM1LV9uZ1VzWFZ4OU9aY3NQN0w5cWE0Y0VuWmR1WEtINTNoZk54QUVWdTQybkRQeENBbzRoemZvbm9sQkhyMnVjOVBrYkpabFFYNDFob0g2N3I4UzU1QWdjS2R6SGFvODQwbTRzdUhiSjB2ZWUweER3aWl3blNTMy10MHI0MndNLWVIQ0o1eDdOQk90M1dvbV8tTFlfdEo5T25CQjdUQkFSZ3NROVU1dDJNYnc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aZWZHV0NJVnQ3WFBnVGpRWnVpTGh0dnV2a040ZEtWcks2Q0pidVFMNjRacWRFc0RLdDNXbTAyb1Fyd1FtV2RzcGF4MC11dXIyV1JUVHVCSVExR2Q5V1B0dW1LVGgtZ3hhZGN1Q1l1TGpYSkRBb2Jr?oc=5",
         "source": "Adam Feldman | Substack",
         "provider": "Google News",
         "published_at": "2027-01-01T22:00:32.000Z",
-        "language": "English"
-      },
-      {
-        "title": "14 Texas Democrats begin taking office after historic election wins - The Texas Tribune",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd29iNlRKYW9taWNZczRISzR4Z2xzVzhTZDd0RDFYN0VjS1F6SHBaOG42Sy1IWFZ6b2p0bF9lNmN5QmdwdVpmRVdCdS03OFJQcW02akRaSWFzLXZyYUxkOGpya0NScVhmU2NGRUtnc05IS2YzVms3ZDVPdW9YUWVmaWlzT1ZpUFh0Q2JGNmw3Z0JybFdjU3FrcElFaw?oc=5",
-        "source": "The Texas Tribune",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:38:35.000Z",
         "language": "English"
       },
       {
@@ -82,41 +114,113 @@
         "provider": "Google News",
         "published_at": "2027-01-01T19:14:31.000Z",
         "language": "English"
-      },
-      {
-        "title": "The California Supreme Court on Dec. 31, 2026, rejected Governor Newsom’s bid to commute hundreds of death sentences, affirming that no single elected official can override the law and the will of California voters. In early December, District Attorney Hoch - Instagram",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yaEtlci1sRURzUHJwbVNLN0daWGU1RVFPLXJUOXc5VHJEdFNwWm9qRkJfWVhsZ2RIWXFjSnlLR3ZLQ3lDYmkyN3JiRXdVQmI5bkE?oc=5",
-        "source": "Instagram",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:04:22.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Court pauses DEA’s controversial audio-video visit mandate for hospices - McKnights Home Care",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDZxY1VWS2dReFBYWmpucWJ1LUQ4ZmlBaWJfdmYzS21vUnVNZ202V2pSR0gtbmpOMjFfM0txWHFReHBha01qRVE0RjNQc2NUUmR0TmdVLXNETHdJcXB4QWw2ejFjSVIyaDNPWWViQXVJdzlFUG9zc0FqbTRwMFREcHl3MVFLM1lOYVlFVzBTengzcWlRaERIQlgzaHRRUVZkczhqbUU4UWdvWDlSUE13?oc=5",
-        "source": "McKnights Home Care",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:01:38.000Z",
-        "language": "English"
-      },
-      {
-        "title": "California Court Rejects Newsom Bid to Commute All Death Sentences - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVctcDJRZXNlWkZJQWVZazBBNFE1U3h3T3AzaDZZdkhaemdOZ0ZnTXlGTXpxalVSR0puMEp0MElib3ViazRVdkVONUx1bHFDdVNpOUFZSExCbEp2V0diOU5kU3ZWV3FOaXdOdFBtYWFiY1VsY3VFT0FYZUYxWGQ2eDhMajdtN1dsNTRJNEROcEZEbXB4Q3hMMmpMdUN0UTkwVUlDSmRoOW51SE0?oc=5",
-        "source": "WSJ",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:01:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Knicks on the Court: Thursday, December 31 vs. Phoenix Suns - NBA.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHNIeW5yQ2IxZUJEYmdOTU1rc0lnRlRzbGtFMzF3NzlGbjd6TkxMWkxQR2R0U052ZUlHSktNMEdXaVA3MGU0aGFuZUVRbUFfb3BTdnNyV3NncTJKQTlLaHZyTDkzTWZXLWYtUEhWZDlVQ1ZKdmE1cWp5NlpIcUlCbzVQb1hEeDUxcTNaNEJGX2xmY2pz?oc=5",
-        "source": "NBA.com",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:46:15.000Z",
-        "language": "English"
       }
     ],
     "security": [
+      {
+        "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:54:38.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says - CNN",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
+        "source": "CNN",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:59:35.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US and Israel launch attacks across Iran, Trump and Israeli military say - DW.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdi1BWlUwT05TLTY1aVlmcDNQUlVUOFZiai1EajhDT2tGQ3JIUTFfMUgwTkdtQ1YzMEI4azZYektmTW5KYVJ0bjA4R3BqTHV1S2dMa0dELXNHbkkzQ1MwVlI2RWNLOU8tVGd6bVJwdWl3Z1BzcG9UZVM5Mmo5bTRYTk1uNEhheEZHT1l4ZHN4Q2JFYmY4X0JiWTJuS2TSAZwBQVVfeXFMTWJmeGNMTU90ek9WSlZRT3YtSzREakNmSE1IUW9SVkhxOGJfOFM2YUFQWHJxZlBacEZRbmV3NnZzb0NtMEpvb0pVbmNjS2IxamZpamVweEVTb2NaeThfUWVXWmFDX0wxaUVwVFFoUkVJSTNTN2hWNFNFX1VNX1NSTXY0MXZfRlJjbjE1N2o0Ry1ELThaNjk4ZWdnTTBh?oc=5",
+        "source": "DW.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:59:26.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US and Israel attack Iran again: What we know so far - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+        "source": "Al Jazeera",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:47:57.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Video - U.S. Forces Aggressively Strike Iranian Military Targets - DVIDS",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnViUzdXRnVDVGg2LUpkSlA4SXphZ3lYQ3NlbFFYX0NxNlZnRExSNWRfZWtoYzl5cG9UeS0wdWo1alBOOXdqTjlGaUUxRm80c096dGdfajNxSGlFYXZJNDEtUGFEaWZyQ2FnS0w3RE9QWUhEeDhUb2RuS2d5V2xxTTljZmlQSmxTR1ZVTmFqbWFmcVY4Wk5ydg?oc=5",
+        "source": "DVIDS",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:34:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US unleashes 'mother of all bombs' on Iran as military operations escalate - Scripps News",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1FrWXp3ZUVVU3RoMmpMamdXTURGRHZkSUVwMnM1TUNIczJkQVVfczNzUlctdXJVUEdWclJ4X0hnRl9UM0dldTAzcHBnNVlBYVVYalV3bE9yMzNoOUd1UEdyYzVua3BvdGxLSmR4RnpMbkxsemdDbFdSQlNlOGJ5UU1wNWtyRFFMVlNxMmJEZXZoX0Z5NjhJaGg3cENBdHdydTQxNVhjbHpGb01FaEk3NUJ3?oc=5",
+        "source": "Scripps News",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:27:14.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year - Breaking Defense",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDZQTG1mVDI2QkllY2JTNG4wakVuMl9XM04tZjU3dGtZNDNjNElydkdQNE5PNU9UMGZTUUpUVlhPaXZMUm1saXVBb28wVFBDYkpmWk5YdHFoRkNRVmo4QXJ3TGN1NkZCTjZManp4TFVLcEt6aEl5a0ZXNnNLUFZGQ0MtYm1tYWtIeFZnQW05T0JMeEY4Tjh0M3BwZER5Y18weUJwcmR3QjZrck9sc1NRRHNR?oc=5",
+        "source": "Breaking Defense",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:58:35.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment - NPR",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVTUm03a2RsUWVDMlg3UTlKamxQclp6elY4QUdpSndSS3I0Q09laUlpNVU1S3N0bGtUd05COWU1X0FLbTd5di1BR2kybFNfOWNpY2o0aXFEakdKMzNrT29qNUhfU0xCbkNQQ3lQMlpBZVdGc2w5WTBQN1prQUpHSml0M05UbVNUZG41RXliX3FiNUVZaXNzVXBOVjRrdw?oc=5",
+        "source": "NPR",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:38:24.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5",
+        "source": "The Guardian",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:36:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Rep. Mfume's Statement on Donald Trump's Additional Military Strikes on Iran - Representative Kweisi Mfume | (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdm9qN2dKTTFMVWp1UUFVS0Y3UFI4ZWhXZTN4UnN5TG1jeF9HX2hWbzJnaWtuTmVPZDRCa1pWU0FHdkhtNDZPTW0yZm9TQkl0RUpLNzFVazJuOF85VnY2TFNHVk0tbFc3bFNDZERRU3REX3pyOWtUcFlTV0FMM0c0bFNhOE9YeWtVTVVVZTV5eDVMb3FvSF9iQnBOeWN5bEQtQmpjSnNlTGlhOENJSVhLR2xfNnJOQ21PM0xNMw?oc=5",
+        "source": "Representative Kweisi Mfume | (.gov)",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:53:11.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Local leaders react as U.S. and Israel launch major new attack on Iran - NBC10 Philadelphia",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHFFaC11TXRpalJVN2twYjB4SU4ydWZWaXBYNVFFalU0a0xSWTBUYXhOQmROUkw2cjF0V2pQZmhOSm9qUExreUt4TzQxUWVCcTYtcEF4WUxSMzBXcnNxSElJbl95NEZRaVFlTG9yUmI3REpTX0RGdVgwWG1mUklpM1JvZWlnT0JHVURFSVlRYjRnMml4RS1sUTN4RHhTQdIBpgFBVV95cUxQa19TT19tdTJPVS1PeVJ4TUlPMm9xaVBlcTBLOENCT1JqMGhwZ1I2RjZCVGxNdVZDbXlJbm9nellUX2UwV05Eakd1ZkFZTlBMSVRrSUxfTWJVZGlONzhPeDlaeWFuN1hCNHVHQV9XT1B4MGxEZ0tiZEF5VlZLWnc2V1g5NTZYU3AxWWltS3Y4eVBsRUtYVGszYWp5bzhSeXg3aVhyNEl3?oc=5",
+        "source": "NBC10 Philadelphia",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:41:49.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLThsaTNLd0R5d1dUTXVMeUktZVlSZzJPOUFhaWFjMVNnOXJXVDh4eHJsZmJ4RDhEcWhaMFVHbXJJY19BXzFFcm9uUTF5eW1WaWY2c1o5VUhsaGQwRTlWbG5semhsSEVVeFNiQjZKSmVJcW93NEJxMHRTX3ZmUUlFdldqV1dvY25sWE9zY0RMb3d5RW1ET0paN9IBngFBVV95cUxNeVJ2YWFLYUJfWGpSX3Zyc250VGlsQzdjU251bmJKcDBZQ1pLTjZONFJWOWNjTG96ZWtCdHUyTW92OFZPemo5dWJ1VWxqYm8wamQzc2VoOWVuVFpuNTlvRmh5NVdlVHlNdzdoc1UxbUZLbndrYWZoeS0tNC1WbkQ0cmpFSmZ5bXFiYndxZE1FdkpRTTJSWDhKNXMyNXd3Zw?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:04:28.000Z",
+        "language": "English"
+      },
+      {
+        "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026 - NBC News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
+        "source": "NBC News",
+        "provider": "Google News",
+        "published_at": "2027-01-02T00:28:00.000Z",
+        "language": "English"
+      },
       {
         "title": "Trump launches new strikes on Iran - Politico",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5",
@@ -124,119 +228,95 @@
         "provider": "Google News",
         "published_at": "2027-01-01T23:28:00.000Z",
         "language": "English"
-      },
-      {
-        "title": "Trump considers more military action against Cuba, NBC News reports - WLRN",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmxjN1BiampqZGhPX2ZfZEZMei1KNFVvRkRmZlVhOVF0SjBxYVhxbUdUeXVNZXFkT0tJNmhSamdvWUd0THZ5LTVlYW5QT1VTdzhXV0lkeWJmUS05c3d4azZCVUJiRzd2NlFXb1FpdzRNWkVuamFaQ3p3NkdUM2dCQjJzbUhhZTRTMWJ1Sk1OdWd2QVVwUHgtcTJaTjRBUWpOSmMwVEd6MV9Hbmc?oc=5",
-        "source": "WLRN",
-        "provider": "Google News",
-        "published_at": "2027-01-01T23:05:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Mideast escalation • Explosions reported in Iran's Mashhad - Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnpvbEFYdEhqU0VkUHNPaTJwZHh4SXRUQS1CUVl4Mi1fQVRtZEVwR2UzY3N2Ny1hTnh4SXdqRGNyc3VtaEFjMHEwcVZRQXY1YVdoRHZmNy04cUJ2VDEwWWdiZnV2SjJWVWdiX2EtZWdUSGh0VzFqcGVCV1UzX1otRldSUFVfekhiNmF6X3NNcDJPUnZNVDBFNXJOLUtFaDR1YlpQbW02SFJVSjNCRXpFYkhSOFFtZUxlWU45RUZjTHJGODh5dWx0aXhBYWI0QnhGV0hiV0NvY2tzaFBNSkZOQzduS2tfRklaX3hEM1VxNUhEVFRnRVg3NlgzSVBRcllJZndMT2VCYndGekpLNDU3eEln?oc=5",
-        "source": "Haaretz",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:25:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5",
-        "source": "WSJ",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:21:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
-        "source": "NBC News",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:03:58.000Z",
-        "language": "English"
-      },
-      {
-        "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmxVNlR1Ykl6cFZOZWtESXFOdjVRT25SOS1aQ0RuSlZqYjk4RUE5XzEtcm12bk1OR2p5Z0dLUGR4emZrYi1MUDY3SjdYSjFKOE03Vmt6NDU1MGNyWWFnVU5wWkplTFQ3MjEtbF9jQ2tsWVZINHpjQVpTd0RuRkYzdkRn?oc=5",
-        "source": "The Guardian",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:08:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
-        "source": "CNBC",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:58:33.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Senior security official: Israel has no choice regarding Iran attack, will follow US lead - The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT09wLVpzQ19oMjkxaGRmVG5MdHZHTGViLWM0LUpnby0ycWttd1BCRnlZSzZfbWxWM2x1XzlVZHhuVzBncWtEa0s4VEduMjVOWTNBOVdjN1RhQ3NpZXVfbXltOF9sTHpsVVlHWnh6UjMzRndWYU96Z2dfQlZ6cUJzTEZfeVVXZ2VKWWJSdlV6YTlNal9ZSHNEWXp3dW5RNGdSR3Z2YTlLNVR4WXNmN3JpeV9OSTZ4V18wQ2ZpT0U2Y3FJMDd5MFhrd1BhZF8?oc=5",
-        "source": "The Times of Israel",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:49:58.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-        "source": "Reuters",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:16:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Basketball Begins 2027 With Trip to Western Carolina - Virginia Military Institute - VMI Keydets",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNkQtb25VVmJ6Xy04SFY1T3pFM0R6VkhxSEFfdXhJVHVqSWlNOFJuQ1JnYkpfcnZFRlUxSXFLMXVicEpsa1I3WUJkU2RvaHMyVmZINEZFQ1U3NVZCTHRDVXROU3FvUGRLNjdwRlBfdG56T1k2VjRMdGtMYTgwTER2RnhPRm43WVA2QjhkcnFUT0hsbEwtNzJvcU9iRVdELTdyUEkzOFhuQTlCWk5vNWxJ?oc=5",
-        "source": "VMI Keydets",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:06:06.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Israel’s military action against Iran hinges on US decision: Report - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHRUQnJ5NWhzZVdYb2VwTk9ITUNBdmtIcTlfUlV4WGkwZmZSVjVXVnFfWTJXQU4zS2toWnAwa2VUdUttLWNyeVMybjl4WktkRHVsdC1ueG5PODlraE1wWk9NQzJDclZGcVdobFhIcnVBMURWQmFXYzI2TDJwYmFjNkk4Ti1zZkdhaGJqNG1pQkhiemdjTTFrMFl0RmJzejZMME9JRFo1c3lHb0RFbU9mQg?oc=5",
-        "source": "Anadolu Ajansı",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:59:46.000Z",
-        "language": "English"
-      },
-      {
-        "title": "1/1/27 National Security and Korean News and Commentary - Small Wars Journal",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BqRXQwZ21DRnVFV3BTQktPZnRMdl9WUThxMjh5REgyLVZWZElpeEhoRzFRLUZ3TmJFYzh4Y3oyUlJSOEdZcVVWZHdqY1NNSkdIb2NCNjlGZlpGOHFOUEFUNW9WM0NpX2NjUkJsdldSNTIwRUZZaFJlWXJ2ZmJXSW5GeXo5YjA2RkdGdGdrVGhjbElSZHVoYkpxREo?oc=5",
-        "source": "Small Wars Journal",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:45:23.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Soldiers and military families celebrate New Years in Times Square [Image 6 of 6] - DVIDS",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1ZlMkJWd25CcGQ0MzBvb0lacWpwNEk3V2dOcV9CYUMxNnJtQ1FsSmQ4MWlfM0ViTTg3am9tcXh1NTBFZUw2dG9BUGtSb0UwbGNHNEV4dVpFYzVmVEd6WTRZcEFXYUJ4VGw5YXJkVXdvd0wzYkt5VFhWQ3dVd2hRcDRLSHptT3Q3ZUI2cnVnU0FyeXk4ODlHeGJLYlVzZS1FR2hTMkRB?oc=5",
-        "source": "DVIDS",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:38:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-        "source": "The Guardian",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:26:00.000Z",
-        "language": "English"
       }
     ],
     "economy": [
       {
-        "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+        "title": "Warriors introduce Anthony Davis after blockbuster trade - ABC7 Bay Area",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQVotOHBtTWp6ZjNRdmtkX0JPRGYyOEliSndxZ1VETmUwY01keHJ6aEZ5eWphdmpGRVY2SlROREdtT3diRkxhUXdxeUZRQVVZemdxVDZBbXBDTXFUMng4WnUza2ZkRzc4MmRMVlVPdDlyMlFhb0JKVTh2T09DQThvS1MyOHp1YjJRbE5mVUhpXzQ?oc=5",
+        "source": "ABC7 Bay Area",
+        "provider": "Google News",
+        "published_at": "2027-01-02T06:03:01.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US restricts China's access to AI chips following Nvidia scandal - Reuters",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
         "source": "Reuters",
         "provider": "Google News",
-        "published_at": "2027-01-01T22:45:17.000Z",
+        "published_at": "2027-01-02T05:49:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
+        "source": "WSJ",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:27:44.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Morici: Fed’s misplaced optimism on inflation - Toledo Blade",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeklFR0lsYzVqWUdLS2pDVjVKcXZRMnhzOGVtaDNhR2s3bmx4bjFGNENIUmdHLTJ5LVBQamxINzNNX2xhTjBUVWhuWldMakJyOEwydkZkOVdDVkFtbzNRZTZVMHZ1aDBuSW14UjVkeGpJVkJRWExfZkxyRFJVOHBDNGx0RjUxbmxVbjFIck05V2x4T1M3NEJ5YzNCUDNfN2QtTlpyeGNFZ1lKampSTUhJTG1kdEY4MkloWVFNSF9B?oc=5",
+        "source": "Toledo Blade",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:09:03.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Domain experts: How industry experience can help you land your dream AI job - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBOMVliZkJHWVJYa3BJbmZBNWpQVjBhRXBCOWNqVVdORmh1eXQzdzgzSDZleEdvZ0luQmRybzk0LVV3bWFiYUJtN0VqRm1feGZTdWVLdGFraGVEdk4xYkxtY2NqYWpIMjU2ckF0TV9pNHhacVJMcENoQWJLdkxyTzJwTlZrQdIBiwFBVV95cUxPcFMzVVZGWGphWVEydmVGWVlSekVZLW5kaDhSTXRvZTM3TzFvRnlvYV9Sajc5RFUwUnhkR21oTV9TMHc4QVYzRFFyVXI3QzdKVHZxTE1pOVhvOW9WWEllaU8yd19Ob244T2NOSmdtN1FJb0RwZk15TkNYLXdBV3dxbUowZlVfdm0zUnhR?oc=5",
+        "source": "CNBC",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:01:01.000Z",
+        "language": "English"
+      },
+      {
+        "title": "NBA rumors: Knicks’ DeMar DeRozan interest comes with trade caveat - ClutchPoints",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUtab0lNNEQ5WURiaHFCc25qd0ZOTkFObmhnb2hySy1renEyeG53em94MjY2ZVFyY19TRVhuTnQ4ZUE3WUpIZGNCdmxrLTMwcnVzMnNsRXYzUW15emxIT0h5SkVvUkhrYXJ2bnNzQmsyNGVSQ2RCY3pKeXJTNWxSdXZHVXEwdlpzVjNiZ0I0eFV4ZHJZTTB1bm9UMlVaSGJjZ3A4Tmhsbw?oc=5",
+        "source": "ClutchPoints",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:10:57.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjBGa1BvMlpKbEVmVHJieE1HNjRvMDgyWjd1U2x6MzZWTFFxQkxTajVNUENfbXo4SXZURWhjbkxmblQ0djZpM2NKbXU0UnVCWlpFU3kxak1OUnNxVTVhVldlcW9qYUFmMnRwaU1TNnM2RmFpajVuRHFiYThoZVNUZWNQMHV3NS1fdkpEdzE3QWFacXBXMjV0SHlZSVYzUQ?oc=5",
+        "source": "ESPN",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:27:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Phoenix Suns: 3 Trade Targets To Consider After Missing Out on Anthony Davis - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnhxdGhJZG9nYTRrMWh1Mmplb1hLV19MT0hkVXptSTBaRWJTbV81QnBPa2t0UUNtQm9seEZfWG96R3BUVms1YjBoaExMQTBWV3NqNVVlNmFkZENzeDZIQ1NFWDhFWm1kY3pKWWNyZThPNi1YRklRQ0FpU25JMjBmVlUtcEhWREYy?oc=5",
+        "source": "Yahoo Sports",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:29:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "US removes South Africa and Rwanda from Africa trade deal - TRT World",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3Y2I5QWZCZGF6bTNrVjJQR0xUT29RSUdkNGlMUDFRaThnRWh1ZjVkVnVpS0tVaW5rYVVuUzJQZjhUbEVUUTlKQmd1YU1mZ0RydXdaeDVXYzI?oc=5",
+        "source": "TRT World",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:28:01.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil? - HousingWire",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84eDlyODVYbG9uSWFZeXdiSm5YTVNLaUFyVWtxd2dNcU1lR1RnaE1DTXpxMXFCYkNjQWR5QTFlS1lRX1Z0WEpsbFJZU21DWmtjSmR0Z1JxbmkyR1pEYkk3cFlndmtwVXZsT201T3ZQa1dWeHpO?oc=5",
+        "source": "HousingWire",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:21:29.000Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+        "source": "Reuters",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:14:45.000Z",
         "language": "English"
       },
       {
@@ -262,89 +342,97 @@
         "provider": "Google News",
         "published_at": "2027-01-01T22:14:00.000Z",
         "language": "English"
-      },
-      {
-        "title": "New emergency rule causes confusion within Oklahoma's medical marijuana industry - KOKH",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXQ5NG9mODdtMGFudEFTNnRoeW5SYnZDNDVmNzFGcXhyLVFrbDE5SmxEeGZNS2lhbU43VEtwTnlSSEc4d2wxVW1HQjNndXo5X2oyZTdaVmxxQlVUV0pyQ1hGR1A4VTdSR1VBbWs0Vjc5eUZMcHFBZ0h1MzY2YktGN1pMcy1yLVdQdWdBMHJtNEY0SklhdkxZZ29tTVBYNW03RFhCdTJza0ZubFpJYVE?oc=5",
-        "source": "KOKH",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:07:44.000Z",
-        "language": "English"
-      },
-      {
-        "title": "China-US trade truce extended, Beijing repeats warnings on chip curbs - AFP.com",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dzdyOTVlVnJ2R0JYYkZiM2QxMy1RS2E2LVhBOTd4RDFxVndaMUE5OVpUdmhvbzFxRExyYm9LaWlvWnpTeW9nMkh6UQ?oc=5",
-        "source": "AFP.com",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:28:40.000Z",
-        "language": "English"
-      },
-      {
-        "title": "How the Miami Heat Trade for a Big Target to Leap Into 2027 - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOEVRd1F1ZTY0TnFVQ3p3VEJwbXlSR3lRS19Fa0paSENYdF9uSXMtY1AzS2pWU0FtRmgtT3hxdWVfMmp1YzhhRnNqaVZiM3ROcmRYNWRvMFRkYl9qbW1CT1NwX3U0bkJYMzl4ZUc3cWdxYzExNFVNUm90aVR1VmtwU19oZXUwT0R3SFpWZ245cW5YQ1ItMlBzVUNDUXRoUVpjaTlLN01vMFY?oc=5",
-        "source": "Sports Illustrated",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:54:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Hundreds of Metro Detroit auto workers lose jobs as Dakkota Integrated Systems prepares to close - WXYZ 7 News Detroit",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2JwNVppU1hKSkZnTDhMX21aU0VHdTI2ZTFCLUFicWd1WWY2UFpkM1dUZVlscEJUVU9reGYzZ3BBUjg2cVFqeHhtZlBHZmFXWnVNRnhfUlJfVHRyejRQYVprWXlCTUVIRmlJUGVhaU9wWDRFODhoenNhOWkza3lSa2pFTWFvRDVhQ0RhY3M2Uk5KOGtxVkhxcDJhTzEyZ3JtZVhsdFRjUnV6TzB6N2U2cnp6Rm80cmZrODg1QUpCWQ?oc=5",
-        "source": "WXYZ 7 News Detroit",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:24:53.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-        "source": "The New York Times",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:19:33.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Oregon nursery industry announces new leadership, honors members - Capital Press",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZkRnb3BmeHkwcjd0cHhDVzlabVp1OF9zLXFzaHdUR3VqRmRaTnRTT1IxLVV5MEplRTJUYm5NbUM3ZjM2eUVWalJKSnlqV25MblZlaGVSdDZib3hZQ25oNXg4OEllWi1ITzcwS2M5YmJSWjBxaDhXME15TGxNaEo4ZmphZDc1a1V6QkRkb1llZkFLcThpMF9VY0pIYWNxVHl0cXc?oc=5",
-        "source": "Capital Press",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:04:14.000Z",
-        "language": "English"
-      },
-      {
-        "title": "New NBA Trade Rumors as Insider Dishes on Blazers' Approach After Damian Lillard's Return - Bleacher Report",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMDR1N3lXOEYyWTdUWldiUjIzckZxcm94TE9DRlRZOHFLNHZ2MVJack1ab0R2MldxQmZuMkNGdFpmeEhLUm5TVU1KaUZ1a09IOFJRbGFPSG12Wkc4dGo2NU11RWMxakw3cGJVSHlVbUxMOUlfbmNwU0RLYk1nbzd6X3k0Tm4zeXpWX2ZRTWR2TEw5OTFNM0FOdVV0cDFOSGlNc2lKMnJicWkxSzBfZGJTc29ZMlY3N1J6ZHgxUkVNbk91aGg1?oc=5",
-        "source": "Bleacher Report",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:00:15.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - PBS",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFlGenhzS0taT25HMl9yeDJxT1U0RjRhemF1RHdtbi1yQlptX1FUOGQ1N0JCSEF5QTVsSXBGa2g3dFUzRkxZMDlaRzN3NGNSZnlWa19ScHlTU3NmeTUtWVBGc1FVNmVPNW1NNFRUamJPRVhXSnBiQmtDMFdmUk56Z1BlZWRTTHJ2NkVVMFhuX2xDeVFXcWRXbkFidGxoRUd3blZBaS1nRDFXNF9SQ0gxTS1fWXA1alAtZTF6UzhBTmpqeVZv?oc=5",
-        "source": "PBS",
-        "provider": "Google News",
-        "published_at": "2027-01-01T17:15:55.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-        "source": "Axios",
-        "provider": "Google News",
-        "published_at": "2027-01-01T17:00:16.000Z",
-        "language": "English"
-      },
-      {
-        "title": "URFC Acquires Washington Spirit Forward Ashley Hatch Through 2029 in Trade for International Roster Spot - Real Salt Lake",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ3E2Wl9vTzMyRlNpRVdVdWFmXzJZemsxSk5sWHZPQjZ6QnlLMnY2aERjSjRjNm5yVURIZnRnTlpOSUtGeXpLME9Ldkp1YTlzTzFTSHJ4cWh6RjVNVWJhbmpTMTI4QXJHLThLZ2k4c2RBZ0U2a1Bwc2VwbGpldldNVFpROVJ5aHYzUHR3QTU5aUdMNWFzcDJIWnc3Uk5EeW1tT2ZpSVdiNnRiSG1NUUxkSDNoRjJkM3ZIZ3hva2RJMk8xUmluX3lRVVZienU2d19IcHBaY183UQ?oc=5",
-        "source": "Real Salt Lake",
-        "provider": "Google News",
-        "published_at": "2027-01-01T17:00:07.000Z",
-        "language": "English"
       }
     ],
     "climate": [
+      {
+        "title": "San Diego's Weather Forecast for January 1, 2027: Rain and flood concerns continue into Friday night - 10News.com",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZzJsanMwQ1pralFWa01FX01tS0NRc0t5Vlp5S1kwb05iWUNkSGNFVGt1SVVXME1HYmVqQ092bXVHUHM4ZW1ZMFBDX2t2OWVEV2dWRHVvRXA2NHNrRTJNZWpmWHB2UFQ4NEh2MXRrM1JSMm5iRUNiZ3FYM0hFb3ZtNktJUHY5UHl4Slp6VjlERGJwb3JkUGtVSC1FaDB6dVVmd1Y4T2JhaEJnSmR5UGxUYTVmT3NBYlZPT3FpbDlqOVNGaGNyZVVN?oc=5",
+        "source": "10News.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:21:44.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Flash flood emergency declared as Mojave River overtops levees near Victorville - NBC Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVdSQlVGRjVBTmRHWTZLRDBBNk5zVTk5cDNCME9xYlVndHdtMUFmWl9wU25XZWNHQy1Qc3pOdkQ0dWhocExQTzdjNmVNamZ1UVYzZFZIZmo1RWZmZnRHWUtBcGFYVG1ZTEtEWU9OcjI1bHp2X2lIRi1jRVVQc1o3ZFR5dWtGcnZlRUhXS2xtd3V6c2xmNE5GNlo0aHUzMVhmMGNNaF9xa1JFSXp5NTJja0JnRnA3dWRRU2VObnFKaXl3bmFyRmR5UFFGVdIB0wFBVV95cUxOV3BvVXRVVGwwd3FTalBzVWVCdC02OEFzUk1fNDlpQm5UUUhqb0xXV25NV1dkanZkVm1CRXlVREs0c2M1eWVZT3NSR0FmM2VqZmRtWDNjNXNSZERyRVFzcExFZU1HZHlQdkdMNmh5bzdCdFFqSm9KcmlvblBua01Od2VsTE5rREduOHhzRVV1MFJsemJkYUI2X3RPc2drLS04TW1Rb3duR0dFWUtDNmFiNzkzYjhjM2xyXzVWaUVIUXV6RklteUNoRGZkYTVYM0FSVTVF?oc=5",
+        "source": "NBC Los Angeles",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:21:38.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UPDATE: The current flash flood warning for Los Angeles will expire at 8 p.m. - San Luis Obispo Tribune",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsR0FyQkhhMkdvZXQ4Z3FOWk5QeEduVEFybW5Ea3ZSZm50YmpzOUZrT0tDdHEtVF9vWmJZUmVDM3FTMUlKdGtPa2k2TjFkSTY2VDFJMWdlcmMxVVlLdXRQaURNVi14SDk3d3R0cllCTmdKc1VwUzdncg?oc=5",
+        "source": "San Luis Obispo Tribune",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:18:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "City monitoring flood-prone Southcrest neighborhood - NBC 7 San Diego",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3ljRkxrM1R4MmE1YlVLNEZJclZjNUhrYWFlZmNjYmhaYzJRRWYxTk82T1hsZ3hEYVZyV1o5ZFhJR1N0cnd1dEVSbmtPMTZIMFk3RXI4UTZXNTNEWk5aOUFCS1FHRUd3Y2EwVVRhLUpqZTVfd0NtSHNnRWZfcjFxQ25kM3IyenlLWmJPTUZuQmJnbV9WNUpNbkxMWmlRTTRjb0Nn0gGrAUFVX3lxTE5ZQm52VXNkT2lQUU9kLUJGeDNZZnBKdm1sOG9rRVkwQUlNWU1YeVN1WXNLLUVhOTNYR3BOWXBmMzE0RE5QMXNpeDhGWTkxcklUdy1SMVBOLTdWSWxoVlJtdnNSRnRtc0dLOVh3eUg0TWRkei0zSEZNVnR5djNqNzFwaG93Y3otZkI3Rm5oTU12NGE4b2toenZURWxKZjFZWGd3NGZTczltRVM3Zw?oc=5",
+        "source": "NBC 7 San Diego",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:53:22.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Hesperia and Victorville Flash Flood Emergency: Mojave River Flows Over Levees - Digital Boom",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hRXpwZFgyVVVoVzQyS1hReWV1RkR1QzdndHNFeWJ5TC1sSkpFT1pUQXZ3aVZNSWxfbEs5MlF3RTIxLVQ4ek5VQ1ZVTGZyQjdObGl6UmZwOHZZaElYVHlVT1VQbDZlRy1Rd0Noa1dn?oc=5",
+        "source": "Digital Boom",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:47:44.000Z",
+        "language": "English"
+      },
+      {
+        "title": "UPDATE: Flood warning affecting San Diego County until early Sunday morning - Sacramento Bee",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQ2JoMWFHajVWM2FyZnNhSkVVME1XVTZxTHpKWmtGRzBhVHc3WUNvZEw0OVpBU1g0Smp0WENubWwzMzJkay1jLUd3UnBqMGRpVGlsNmE5cjdYa0Q4U2Q4MmdNV2ZDaUNaTF94aTR2NA?oc=5",
+        "source": "Sacramento Bee",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:46:07.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Los Angeles Flood Control System Confronts a Deluge - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDUtUmwwQmpqUFpoQUZDTVpuWnlKUXRxQzNLWlBCcWhoMEdSeFpMU2JfWlB4NDQ4ajByQXJwVDJpVTZVeTBOUjdXNUNCb3dxemRMbHk4aVNPUTdJRjFNdEJJRkVoMHdyQzhkSHU1cFVINDAxcGVWMVhSRTVTWlVxUWFGb2Q?oc=5",
+        "source": "The New York Times",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:45:05.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
+        "source": "The Guardian",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:31:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "6PM: Fashion Valley, Sports Arena areas flood as powerful storm hits San Diego - cbs8.com",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV2F1aUt2dElCNFcwLVVhM3ZvREo0dF82RUh0VXd6enZEZTduMnd4YlRJZmlxWFpsWXNFeWFMbTdJbVg3S3J1THZiOVI3emNMeF96MEQ3ZE1BZUJiUFZhcW1SN2I4UjBSMEpLWktrbXZPS190OFd3Z1A3Tl9KSzQ0V3IxSkxHMzdPZHNOemRfaEpaa3V3M0N4YmJEZE9CU1ZVS2JVbkpqNUtHdWdiMXkzOXFkV2hnc1dwZFpkS3gtV1Ywc0dsbzhoMW5yZmNXOGFoRG1qZEh5Ymk5UVZkS3FFMllnalE1Q1VkcGE5RUY4MTdGekJ0cGQtemlNOA?oc=5",
+        "source": "cbs8.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:24:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Is there a flash flood warning in San Diego? Not now, but river flood warnings run into Saturday - Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGdZNkJMZWNud2t0ZDlhYV9kMVBlb3ljSDlpS181QkdWY2JnTS1OeW5iWWtIdi0zNDV4THl5OXRUZzBaejBzb0gtaXo4MnFLcWhxa1ZiV3NlRHQ0TDlpTXRUbW12Q0QzS2xjdUg1NW05T1VUTDBQUHV6bDdhWDU1bHVZYkNkRFdsUmhibDFTMVdVakstYXVIbWg0Z3dLTlFIc3FRMzE0M2ptSjhKZ3hlT2VtV0NSeTFVaHA0THROblpJQQ?oc=5",
+        "source": "Nacionale",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:47:41.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Flash flood warning issued for Redlands; city urges residents to stay off roads - Community Forward Redlands",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmVYV2MwRTZJWDduMXBhTzNDTTRiR1g2aU40alRabGZ5alNVOEE0Z3hNLTlBYzY4VzBWTlpQYXFYeDh5ZXdPYlpGWkNkRnZOVUpHOU51UUpNM093YkNSclhUZzU1eXZ3R0FSWjdHc01oQXJGSEdzVGhMLW1UbG45Y0lvVF9FUUk2YXdV?oc=5",
+        "source": "Community Forward Redlands",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:39:45.000Z",
+        "language": "English"
+      },
       {
         "title": "Preliminary 3.0-magnitude earthquake strikes near Hermosa Beach, USGS says - ABC7 Los Angeles",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXZJY0RNNkVzWE9BNmc1OHoyVWN4bFYwUlQxbEVqTGdHeGtfWmpoQ1U2SHVuR2w4ZlJiTjYxWXM1dWRvOHlxeDlxUVhLNGpGemFGeG9xQlBrVlNFby1mNVVKcExnY01iRHdFcWlENFhqSTJJTmk5T1Y2OVNpaGRaMW9CaDJFcmVFUWtkSjRtNGtzMDV1cmtCbHV3Z1hTdkpK0gGmAUFVX3lxTE1ybmdCVjUzck0zOHhLNXhWcTRLaVRJWlVOY0RQSmNHN3p2NzR4TlprMXBnYUNPWkhYQ0NKOGxqWGJpMFhnZHhib0dIZFdsMnNkVjhUcHNCWXRJYTRLeFpoT21xYnp5OXhqeHpGejhFd3BGSUVGTVJnUE4tUWRWMVRHVFprY1l2M3Q5c1NybFVkcnpSaXkxOUZWX3VCbnFJbWRYcEI4NEE?oc=5",
@@ -362,109 +450,109 @@
         "language": "English"
       },
       {
-        "title": "Major atmospheric river triggers flash flood warnings across Southern California - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kdXJ3WFM5YWZFRFN0RW1NMGlWVmFKSHZUNWF4NGJsNUhiMGEtTUR4OWRia1FrSjFhcFNfVGhHV2tKbkFUcnAxMWFPZ09ZdmpmTVR1Q0xxRjZldnUzLVR0X2NtWQ?oc=5",
-        "source": "FOX Weather",
+        "title": "3.0-magnitude earthquake strikes near Hermosa Beach coast - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTY3VC1XT3ZZVEJfVlNwaVdMWGZPZXVPSlRKenE5bDJ3ODNsSm5XclcyVk1LVmJMTE8zelhPUzAtVW9uTk5EQ3UzaWltVzZyV0YyTXEzaWRyZXBCdENFTXc5V190NWVOakVMU28tUWM0QmNqQlhUTE0wXzZ0bk9sZ09DOW02a3gtbDd4SU9WUDZpRG4ySWNnekU1Q29acmc?oc=5",
+        "source": "CBS News",
         "provider": "Google News",
-        "published_at": "2027-01-01T22:46:39.000Z",
-        "language": "English"
-      },
-      {
-        "title": "San Diego police issue evacuation warning as storm hits - Axios",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2V2d0M3LUZUQVpUSlFuelRfelJReUt2Qy1ldjRPdnpzSm1MemplWUV3TmZqdlN4ajlzNnFJZkw2TTZySXlSXzRxazZmd29aWEcwQUY4TDVhMndWMUVZaTh4ODJMTVlwd1JTZ0V5NkloTUZ0dmxpMG9jTW5COVlJRjVPQ05fODVHTjRzZ3lsdS1PaGd6aERpSVFBTmRUTjE4?oc=5",
-        "source": "Axios",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:19:52.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UPDATE: Flash flood warning in place for Los Angeles Friday afternoon - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WRENMelJxd2NMMlJSTWN2VExfVG9SbVBBXzluQ0ZiaHNNVHExcXp4SnEtbnBTdFllRjAtMWUxZGtkMHdBQlBpZEpqZVFoMUhNU0ZKWnkzNDhBY05wX1IxZWRwWHRUSkppRktUd3ZETQ?oc=5",
-        "source": "Sacramento Bee",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:09:06.000Z",
-        "language": "English"
-      },
-      {
-        "title": "LA, San Diego face highest-level flood risk during relentless storm - The Weather Channel",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXk0YlJYMXdLUk1VQzJrelhyaXhkbFptVl9QUDhKTlV4Q29DUlRoV1M2TU5FNF9KN2wyT0gtX3c2cXN2SjRadXdhS2l5OThKamhJeTJsQ1E5REd1ZnpTanlCc013emJUR3k2NE1RRFNMNTZiQzRoTE4xQnpXNnIyZjFRYld5R1NlRWJjQ0Z4aWtXUQ?oc=5",
-        "source": "The Weather Channel",
-        "provider": "Google News",
-        "published_at": "2027-01-01T22:04:36.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UPDATE: Flood warning in place for San Bernardino County until Sunday midday - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81cWVOb1ZMazNkMW1sR3B6X2dRUHdNdzN0RVMxS1lwUTJ2VlhpTlNfczU4c3NYeW05LTVoTGNwVXd3ZE9PT0R5YUtiejNHSHZydUVzak1QUlgwdGZvdnVFcDV0NG1uQU5nVWhySUZ4RQ?oc=5",
-        "source": "Sacramento Bee",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:04:08.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Melrose Avenue shop owner discovers flood damage - NBC Los Angeles",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWR4NGpZNnZJX2FqUTRpc0paWG5pWkluWWhBX3RIbmdzdG9zLVpGbmg4R1R4OS1oeWsyTFQ5UUgyYzJOTnZQYlFxeTZzaFlPWVpuQk0xYk14TWZsTUJib2ZONEtmeXY0YTVXVkthM05mT0Y5d2UwMG9oTkhvQUlfNzltTnZ3eEszRTZreWtnMHp4UXYzb2NJd2lqXzhfNlpVdEU1NWN5RDB1QdIBsgFBVV95cUxQZlNyb0lSY244SzVuWXg1RHo3cy1oOUxoUDZnUFJyMng5c2NCTGZ1d1U5ZXU3ZnVYTTB3eTFOWEd2MkxkSXVSYnlUOEd3TWlvYW94Ty1qV0JuYXpSekZJell5bVVDRldpdllmZ040djVjS0tFV2dZZDZXSUxVSl9mV0pwdFZHNzBONFZHcjk3eW1mSXpqUXlxYXJ5bXZLRDdMUVRvLVdaTDZhSDJKYlVSd0pB?oc=5",
-        "source": "NBC Los Angeles",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:46:57.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Flash flood warning issued for Redlands, Inland Empire - Community Forward Redlands",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmVYV2MwRTZJWDduMXBhTzNDTTRiR1g2aU40alRabGZ5alNVOEE0Z3hNLTlBYzY4VzBWTlpQYXFYeDh5ZXdPYlpGWkNkRnZOVUpHOU51UUpNM093YkNSclhUZzU1eXZ3R0FSWjdHc01oQXJGSEdzVGhMLW1UbG45Y0lvVF9FUUk2YXdV?oc=5",
-        "source": "Community Forward Redlands",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:37:30.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Wisconsin’s Top 10 Weather and Climate Events of 2026 - Wisconsin State Climatology Office",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnNjM5N1puLVZUbU9aMGxibGJZdkJmUmZPbHNGM2VFdk5tY0RLWUZzTGV3TGlfRXQ5THNCWV8zb1hGcmhSWUJOM21jb1B2TlBXSTA1UjhLZ1JkMzR2enRyMzY4TVVodGJLdXc?oc=5",
-        "source": "Wisconsin State Climatology Office",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:08:02.000Z",
-        "language": "English"
-      },
-      {
-        "title": "After worst drought since 2008, rain is replenishing North Carolina lakes - Spectrum News",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa05POXV6bEYtbTR0dUNxRjBDUGhMZl9kU0ZlWW5NODJrS1ZtN1VKV0M5SklOaUNLVlc4NE04a3JDY1NyLWVFZm1IRGVTWklHQ1lremJGcHptRk5ITEFycmlPaGdEeDRuZmdaSDRhc2o5dmVpbTI3a1Jpckd1Z3B0ZHVpMVo1T19NOUE3cE42REhEUVJFV24zcHJMYTg2ajNHU21XeGRubzBfa2praTN5WURMOUk3T3pfaWFEVnJoWURFVGdsV0xDR1pSUFc?oc=5",
-        "source": "Spectrum News",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:36:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "The Final 2026 National Wildfire Stats: More Wildfires, More Acres Burned, And PL4 And 5 For Longer. - The Hotshot Wake Up",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOUVONGtoUE9tSUc0a19HLVNCTmtXdGVUaTQySzk5eF9KQ2J0dnBDTmhiMkY2WnltVVdsWnh1OG10RW9OM2pHZzhJeTlOUjQ1bFF4c1ZlSFBaRDhCSjZxcDBSY1lWUFlXRkF4ZnJMeDA2R21GcEtGYXVhMmY?oc=5",
-        "source": "The Hotshot Wake Up",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:17:10.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UPDATE: Flood warning affecting San Diego County until Saturday morning - Sacramento Bee",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQ2JoMWFHajVWM2FyZnNhSkVVME1XVTZxTHpKWmtGRzBhVHc3WUNvZEw0OVpBU1g0Smp0WENubWwzMzJkay1jLUd3UnBqMGRpVGlsNmE5cjdYa0Q4U2Q4MmdNV2ZDaUNaTF94aTR2NA?oc=5",
-        "source": "Sacramento Bee",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:54:06.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Southern California Faces Dangerous Flooding as Powerful Storm Hits - Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOTg4UktXZFpjZE55OFo1R1o2Tk5VWmpSbjFKOF9SaFFVd0hMUjl3WkR0MnZPTXJXc0pYYXhkeDFJUDFBRk9BVW5OSnhmSGxIZWRqMVRIcUtjR0NmU3pwV0hKWlhDYi1XWGNfMUxuRG1pd1NVZU1vWTQ5aWtzX3QxTm9maVdMWnJ0RjZKeFM2Z0tLM1JhN0hYNDVVMGZrVU8zWXNjdWlnZw?oc=5",
-        "source": "Time Magazine",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:53:29.000Z",
+        "published_at": "2027-01-01T22:53:00.000Z",
         "language": "English"
       }
     ],
     "health": [
+      {
+        "title": "LMH Health offers more options for men living with erectile dysfunction - LMH Health | Lawrence, KS",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYlRLZ2pBUTdCQTZ2X2RPdDFqTXBUWGxPck9FbHhXTzRrNFF0ZjJDU1NobG9uSEZIMmtSczhLV1BWdG9XYVE4bEZfYmtraVFzTWQwNU9rZkYzYU9IcnM1RVRGRHdQa04ySlVYaV84Q2pfQ2lDVHpQRXN0WVI4ck1NZExILUJDT1FiN0VrZGh0SEVDN3ZvVlE4?oc=5",
+        "source": "LMH Health | Lawrence, KS",
+        "provider": "Google News",
+        "published_at": "2027-01-02T06:12:12.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Santa Barbara Cottage Hospital welcomes first baby born of 2027 - Santa Barbara News-Press",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDJvemRUTUxwOWZuR1ZhNGVJemFWQUtrUnJyRDZyQkNPOFV1MjQ4czZSVjc5bW0tUUlVd3c0LU54MkkweXBNNjdJRERsWUxWenlpMW95YjN3alV0c19mSVhPRF80dlJDMlNrZVFJd19JUkFPdDkwVkQwX3dXT1FFeG5xbFhxcERNWUNNUE9uVEpRZnJpdXFJMlJqYU4xTXRPd1V3?oc=5",
+        "source": "Santa Barbara News-Press",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:54:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "5. Integrated health service delivery and access | Primary health care in Latin America and the Caribbean - Pan American Health Organization (PAHO)",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzlRVFdsRU9MbWRqeGUtWnQ2Y1MyWWpUcFVPVDZsbHNoOTBrV2ZoM1hIOFFWRjItMUMzdzNGeGlrWWxJb1dBb3NCU1FjR2dXdTZ0T0lMMWd5Z19TSGF4elhoUE5Qa2ZyalNNc1pub0NtYjRSSnpfU25vQW1rdElyUg?oc=5",
+        "source": "Pan American Health Organization (PAHO)",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:03:11.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Mercy Health goes out-of-network for Medical Mutual patients in Ohio - wtol.com",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTXRLWWY2R0hjdXVObVl6MDVWRm05Zl9rODZnT2dTMklMU0QxbF9xZjdlTmYxd2lacVNBZU5pVTNDVkNhenRaTGlTZEo1QmtXYVJXMWlKcEY3LXl5N01BSDRHSHdUVUhkTVNTRFhlbzd4bHdkbDl2YnlUX2RlZGNRdExUaDhpbDlRejBLNDNrTlZRb1pySlhpTWNWXzFnQ2lrMkxtZEExR2xZTklfYWRKZElFZk5xTllQTXlscVRQRGRmdWVXTVZIb2UwMkVNM0YyVFB0d3ZCdTd6QjlLMFJ0ZkU5ZHo1NjJhM1hHaUVvRzYxYUh5LVBWOHRGSzVqS2pQVW1Rdzdqcy1GNjRmQk9jUUpkVnJUX2lSMHB0RUktQkJtUlE3MVNhNTVLd0pBMlF1ZGtZ?oc=5",
+        "source": "wtol.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:45:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "PUBLIC NEWS SERVICE: Study finds majority of Americans favor government-run health care - the indiana citizen",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0lCaWswa1hXTGxQNlZ1cHgzNldNNVdaQ05LSVljeTBZWlp0OVhOWm9xQndGNUtsRnV4REZzOThpYXoyV0ZraGxCRTdtc2NOOU5IQmhNTFlWc1lIUkpvX3FzdHJOc2ZkVlBjWW9sSmlKTU1KX1JyeUlEMEZKUjVucVg1VVlfNENXU2V1Nl83ZnlESW9zOE5PekIwREpWaGpRWG1pVlhtOUxfd2J1cHJJdVBCRmw?oc=5",
+        "source": "the indiana citizen",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:39:44.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Mercy Hospital Oklahoma City announces first baby delivered in 2027 - KOCO",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekNIYzZTTGNLWU1VMWZBUnRudWJoUXZRZHlXRXk5a0Nqa01ZeTg0dWgwVHRWY0ZscFEtUDNoNXVuSFlBOXJUdENjeDVKN2JQTzFNeXZzbmJ2cEFrWnpWdHpRdUxIdDNuU2pqWkhNdVBXeWVZc1JjdGFmeFVXQlByY2ZlMFNRYkZzNjlmZ3IwNERiTjhzV25Z?oc=5",
+        "source": "KOCO",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:30:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "New Year's Day in Chicago: Chicagoans welcome 2027 with new traditions, health goals, hopes for year ahead - ABC7 Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDJaTFJKb1N5cmU1TDhZS3dyWndJSlZNNFpBejUyU1YwbHJBMlpHWUpTZk9RVHFKUmNkYVNFTmF1LVJJWmprcVFheVBPUWs5bnpfa0JOS1NwQmt3RC03aWJaanZnOVNzNUY2YUxKOHpyQk5PaDd5cTdtZHZ2REdnaG05ajY2V2NaZjZXc1h5bzBWWXA3T2VxNnNkLXd4VXVvd3B4MmhfMWVJN19DYllsUFBZamZiTGhNU2oxd2R3V2Y5OUHSAcgBQVVfeXFMUHNFeV9nTjBndlBGbnVRZmxGU0dVNkdteG5RaHM1cVRfaHBPMFpFYXZhdEZCS2hHRnFleVZrOVlkM1FZSHg2VV9SLS1iWkdXZFhfb1U0MGROR3VYN2NxYWVjc25lVTdUTS1xSlhkUkpQcUVDUFRMTEFwbEdOUi04QlFGVTdxNHRNRFQ4UWpoZWotdE1veVF3dExNQUV3RnhGanotdnNQNDVUbmxIY1pURG1LQ29wQTVXSkY3OGhSNWtvOHZjeklvTGs?oc=5",
+        "source": "ABC7 Chicago",
+        "provider": "Google News",
+        "published_at": "2027-01-02T02:31:09.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Welcome to the World, Baby Calum Hayes McCauley - Augusta Health",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSFhLUkMzX0lEcXJzbWVUZXA4VjJFeVBPTTcwS25vdTVpMU51b0hIelF0RjNBcUYtSk54bGpuTk91OEFfaEE3RWYtXzlUOGpyMzl4ZHNhWFkzc3dqS1BqUkJ4T2dqajBGVGdnUzJYZEprZDdaM194anU1VjIzc1k1ZlZ1WQ?oc=5",
+        "source": "Augusta Health",
+        "provider": "Google News",
+        "published_at": "2027-01-02T00:33:23.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTdMRXl5bDBIb2VxNHk4VVd4NnJXeVBvdWhiSldtLW1xbGdjRjJCWUkxdURsRy1WdGZEa2hseFQ4SVdNRGxxaEdHd0ZzWXM3LVZzcjZmRGdOdE9iLTlVUFNISUc4anJCeXQwXzBXMTdKdTkzQWdBNk5hMlp0LW9qa2Nn?oc=5",
+        "source": "The New York Times",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:38:05.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Summer launch expected for new response to mental health crises - WBAL-TV",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0lRR3puMXNyTDQzN0IxNFkyU0pOSlRJZk1oREdvWEpSZWRvOTNNSTF1c0VIc0RkZFZDdlpyNC1vSElwaFZDZ3plYTRrRU5hUThqclFqOURLLUtBYWxrSGR6eHAyd0N2N2JKamNYZ0p4YmZPbXJZaGRBR0NCaEZBT3pvaXdrajFlR2lpNC1fYWhaY0lnNUE?oc=5",
+        "source": "WBAL-TV",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:19:34.000Z",
+        "language": "English"
+      },
       {
         "title": "Moyamoya Disease in Children: Diagnostic Challenges and Neuroimaging Features - Cureus",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmcxdjVxSDdEcWJNR1loRlpQNTVXZ0J3Vi1rTEhMd3luSHlGWGpMcXF2YXVNYVZ1SERkVlAxOVVVRU5FbmY3dG1QVlBsSkZUdG94Ykl2QjV0dVZsNUl5TWk5R3BXNTFHWXBpLXJpdGN3TlBSNEE5OXFZdkdOeTZlRUpGdFZOeU9haEpPRUpYbG4zNzBUcWk5VkxNUVplSENkSV9CZWtSN2RDYVhLN29MRXZkSFcwQQ?oc=5",
         "source": "Cureus",
         "provider": "Google News",
         "published_at": "2027-01-01T22:59:57.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5",
+        "source": "ESPN",
+        "provider": "Google News",
+        "published_at": "2027-01-01T22:52:00.000Z",
         "language": "English"
       },
       {
@@ -482,97 +570,57 @@
         "provider": "Google News",
         "published_at": "2027-01-01T21:59:36.000Z",
         "language": "English"
-      },
-      {
-        "title": "Iowa measles outbreak 2026 - Outbreak News Today",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03eGZITkxTb0VlYXpKX0pmWFJXUzJWUXBNS2U5OFpJMDNZcHJBMFpyUWVOTktvU24yZVM4X3NoWnRmb0J0X1pEeUh0RWpaT3czUElKc1dWbkJENEQ0MlBNLUdCQklLb1dpVzJHVENDU3g2LXQyWFE?oc=5",
-        "source": "Outbreak News Today",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:03:35.000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Ways to Care for Your Mental Health After Cancer in 2027 - Cure Today",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUxFWUJTY2NaTVBIdEg4N3UyajBhUC1ZVGpucDN3ZDgzaS14cFI1cWROeXNGOW1GdHpDdnRYR3ZPaXFULXFxOEVDYUtqMzlmQ3ZvR2ZNYnl2TEx0QVBCZ0tQbnM4VEkxSXEzTmhEMTlUUXU5cUJVWlVZREQ0Y1d1Wnd2SXZqZl9aX3NJeExzN2l1VWV4?oc=5",
-        "source": "Cure Today",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:02:58.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Top 10 pediatric vaccine videos of 2026: Schedule changes, HPV, and maternal RSV - Contemporary Pediatrics",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2s0TGF2YzI1VHBzT1VrM2RIbUdna1NrS0N6aGRpLWsxQzJOYXVyYVdhd0xabnZkRlBzZ05zUTcwQW9yWmozVEE2MVgzaFdiQ3BqWEdrMkljNGtyaFFUMVdYOWFDYXBNWklDbnVOR2tjM0RBRW01clFZQkVHekFlemV1cTRxVmc?oc=5",
-        "source": "Contemporary Pediatrics",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:34:48.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTdMRXl5bDBIb2VxNHk4VVd4NnJXeVBvdWhiSldtLW1xbGdjRjJCWUkxdURsRy1WdGZEa2hseFQ4SVdNRGxxaEdHd0ZzWXM3LVZzcjZmRGdOdE9iLTlVUFNISUc4anJCeXQwXzBXMTdKdTkzQWdBNk5hMlp0LW9qa2Nn?oc=5",
-        "source": "The New York Times",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:00:17.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Penn State Health welcomes the first babies of 2027 - Penn State Health News",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdWI3c0NrcUdSa3dtczItNVVfZU13OFVpYl9LSXVJdVdhRlg0VDBtMDQ5dGF1V3ZqSlltSWJOdzc1VjRJUDdEdlM5djFJNkp1eU9WdUxfTDk4Yy11Tmx6R3Bac2JBWG9rN0loRjVFNnE5X0gzYmZEZE43MktiR0F5S0NNbUxBQVJPSS1IQ3ZkUWJ0WkREQ2ZB?oc=5",
-        "source": "Penn State Health News",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:53:37.000Z",
-        "language": "English"
-      },
-      {
-        "title": "City of Brownsville, TX - Municipal Government. . When a medical emergency happens, every minute matters. ❤️ As DHR Health Brownsville prepares for a $17.3 million expansion to bring more specialized care closer to home, one local family shares how lifesaving emergency care at Valley Regional Medical Center made all the difference for their daughter. Brownsville TV News Reporter Laura B. Martinez shares Jelena’s inspiring journey toward recovery. Learn More: https://vist.ly/63jgg - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZV95cGRBdHlQVTI0T3dBendoOFJJMlFnQ1B0Z2Vuajd2MGZqX3ptYXc4ZjZUNFFTVnREbFFWZkFKSWt2S01BQkJMWDRiT0k1eHhPeVVMS1F0YlFOTHQ2c1E1a2VyZy1qSl9jTFZiTTJnek1ZOXRxRFJpTWxiaEtjdGNqNHRPVW8zNjhVRGdCUkFITEpYTG5lelYwQnV3T094M1JWbWVfTXFJNDhPNGg5YQ?oc=5",
-        "source": "Facebook",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:14:54.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Timing is everything in new cancer vaccine design - EurekAlert!",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVDk0bmEzTGIwdndKS2ZwdzduUk1tcy1WeDRyc09rOUN6cHZLdktuZlZRMERMSkdIS1Z1b0VWcG5ack5GZktVUEtJcEtxV3VGc0psaHFRSHNmX1hB?oc=5",
-        "source": "EurekAlert!",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:11:26.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UConn Health Welcomes First Baby of 2027 - UConn Today",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JUzFad0hTbG1fbG5rNEVJM2ZWUXlBNU1jYmRxVGFDcUIyQnlTUFY1aU9nNExZSkFrMzJSOEFoRGFObDJIMmd1SHNFUFQwMWlVNjlWSXN3NmRzcTV2SWJtUDhpWjMtZl9IVk5qTEkzcGhSUDRCcDVnVWhBd3J4QQ?oc=5",
-        "source": "UConn Today",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:36:28.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Top 5 Institute for Value-Based Medicine Content of 2026 - The American Journal of Managed Care® (AJMC®)",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzZQYnpRQmJyZWlmRWoxWWhSTDJ3cFJGODV6a1kzdk82SGxsQ2pTOG8xNUpkTEpHN0VIWkxReWZvU1kwSUNkMjdTU2ZKenNXZ01WWE94eEJaOXl4VTJQRjFBTHJ0YTNRVm43SFdaRDAwM1hPRzFkYnFXRFd6S05QQld1VU5ETVlodHc?oc=5",
-        "source": "The American Journal of Managed Care® (AJMC®)",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:36:26.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Allina Health joins Sutter Health following successful transaction closing - Vitals - Sutter Health",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUVpeXNwV3BrcDhYUVBoMC03Sl81SkV2YmZIbmtJYV9lUTVoalNUc3dfUjVQUDdpb0x2eUxuX0dFaEdReXdjYlpTaHZPOTk4UDlsVEFtSTkwZklRdk4zTlRZaDVnTERHY1dsMkV1aHAzMnUwdjA0Q0ZWbmdGRlRLdVhONUhqYzJ1c2FmV3lOeHFBWkJ3U0Q5X0N6LUg?oc=5",
-        "source": "Vitals - Sutter Health",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:32:45.000Z",
-        "language": "English"
-      },
-      {
-        "title": "UVA Health Culpeper Medical Center Welcomes First Baby of 2027 - UVA Health",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXNzSXl1OXFjRkg4c0lpMjNSeTlnWEMxNHZrZlJtM3d6QWlsZDIydXpkS29hLXA1b3N5Z0lJQWIxY3Z1Q0hxOXBSNW56bUU5eGRSRE53LVlXWkhhTnM1ZzNWaHAzQ1FGNjlYY1VNb0MyWTVvalRWaXVGV3BnU1BVeHBJUXJEZFZpMV9lZjNjSk5yWWlGWXh3bw?oc=5",
-        "source": "UVA Health",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:01:14.000Z",
-        "language": "English"
       }
     ],
     "technology": [
+      {
+        "title": "This year, artificial intelligence is coming for you - New Statesman",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzNVYWpVbjB1bGtWdnFmUENfVTNqdEF1YXQycllJcVBoWmJIN3hWRV90NW4tdGtrNHZhejBWRnBkV09TZERSTWZWWlBlZGl0Tzk3UFF3QjRJdms0b1dVVzdWU1MyYk5kbUVycXk1LThOUTlGVkV4QXVQMUJwc2gxRm9VdE1GcnV0elVXMFBGMXlRdmtVTDZYV1Fn?oc=5",
+        "source": "New Statesman",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:52:43.000Z",
+        "language": "English"
+      },
+      {
+        "title": "RQI: Your Mother Is Competing With Artificial Intelligence For A Place To Live (RQI) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEpDbEs0ckppWlJ3RGZZaEJtVGE0Z3pDOGpVOTJXRHh4OHBUZEdvZ01RSVhoeVE5N0tOU0oxVmRvQVBrRWJrRkNUUE9IN0FtcmpOLTd4b3Vfb21ETlEzQ0hWRzhDNmFUTGtSeE84MTJpTnFpZ2VHeXJROXpYWWVZMDEyTWd5eU4zZWlKdzU4YzBHRlNDdV9rVkI0RGlTTUd4YVMzQ0YzWmNfSGNZSlNqRTNWWW1OOElvMXc?oc=5",
+        "source": "Seeking Alpha",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:42:40.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Spain sees signs of AI use in cyberattack that stalled car registrations - Hacked.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWpDM3M0dThSZVVMTmhiWEpXMDBORERoWHRWQW9ENFdRUlpZZUd4S2dlbnJfLWlqUFMtUGNiQklCeGMxM1lMSWRuY0hEbk9JZEZsXzhtNGhvaU5LSThoemNqTEhfdkNyVjhLRGpYT1JrejVVaVE?oc=5",
+        "source": "Hacked.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:17:39.000Z",
+        "language": "English"
+      },
+      {
+        "title": "AI Q&A Part 3 | Artificial intelligence, science, robots and the economy - The Tribune-Democrat",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVFFIRFBKVVg2TnF2VEQ0bWRVdS1YSUtka2tHd21JTy01RGUzTjZqZkt4RDhMNzBNVnNGOU1ZRU02ak01WjM0d2x0ZlFzcUNvMDJzV1NlaDBSRnIwdm9sSk1WQkg2cjc3RkFBODU5QUdGZWswbEk5enlzOEdyaUI5b0hRY19VRnNaUUhZSnRzVHI4QmhIS21iUHlLbFdEN3Q2NGctVVVTcktBT1V1SUZtWVZwSHZ3UlBQRlNTNElDYloyeHhUYkxDcGNNcG1TWlJjZ3l2enFwdU1aMVNKdnRMZw?oc=5",
+        "source": "The Tribune-Democrat",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:45:00.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies - Digital Journal",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGpPNVZRWEFMcENnXzlOYkRlU21KendtWUtxUU56QTJ4OVZ0SnFrUDkyNHVEVUZPTFhOb2ltSVFYemtkS0lLaEgtTmdqQlNzd2ZZLXBUdTZqOE1vQjc1XzNYQkxoenlmUEpOaFJrTTJLOHFzNzZpb2NPMFUtREdtMm9mWVNUSUR1T3I4cnlBMGt4R3VQeGhGa3VhNFZLSm1uTTBsVlZlSFJOWm1penNNTG9faGpzN1lGdHN0YlJ0YVI0eHdwRl9tWk5VSjBPVWZk?oc=5",
+        "source": "Digital Journal",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:28:23.000Z",
+        "language": "English"
+      },
+      {
+        "title": "New artificial intelligence laws go into effect - FOX21 News Colorado",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNkRHLV9zVlNTak5YNDBFN3lBTVVUMC1ySlFVTVhISktyNTJ5R1pYVy0ya1FKSUx0LVNHUlh3R3Z5Q2l6Z1RZZ0ppRHZWN1Z1Z2RqSU1pd3BOMEdzckhvSjJ3WWJHeWRlR08tTlo3UDhWTmVJUjhtN2lQaUs5aDRsQ2xzN3M0UdIBiwFBVV95cUxON3duWFI3WnRKeWNwYkhVX3o0aFlhN0lfcVJUQkpreDUzTGRZWV9UbzA4WEJDY1B2YXZHd1JwSG5RUlE0YUhZeVpLQmd6eE1GUFV5NTQzUk81bmR1cmVNRVlBMlJVRHBkTVhMaEFWZzFZcHRyRzcwR1FjeFF0dEZxQmo0SFZxanVOSVJR?oc=5",
+        "source": "FOX21 News Colorado",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:31:11.000Z",
+        "language": "English"
+      },
       {
         "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution - Українські Національні Новини (УНН)",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5",
@@ -598,19 +646,11 @@
         "language": "English"
       },
       {
-        "title": "Physical AI: Artificial Intelligence Meets the Real World - RT Insights",
+        "title": "Physical AI in 2027: Bringing Artificial Intelligence into the Real World - RT Insights",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
         "source": "RT Insights",
         "provider": "Google News",
         "published_at": "2027-01-01T21:22:31.000Z",
-        "language": "English"
-      },
-      {
-        "title": "The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies - Digital Journal",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGpPNVZRWEFMcENnXzlOYkRlU21KendtWUtxUU56QTJ4OVZ0SnFrUDkyNHVEVUZPTFhOb2ltSVFYemtkS0lLaEgtTmdqQlNzd2ZZLXBUdTZqOE1vQjc1XzNYQkxoenlmUEpOaFJrTTJLOHFzNzZpb2NPMFUtREdtMm9mWVNUSUR1T3I4cnlBMGt4R3VQeGhGa3VhNFZLSm1uTTBsVlZlSFJOWm1penNNTG9faGpzN1lGdHN0YlJ0YVI0eHdwRl9tWk5VSjBPVWZk?oc=5",
-        "source": "Digital Journal",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:48:33.000Z",
         "language": "English"
       },
       {
@@ -644,49 +684,81 @@
         "provider": "Google News",
         "published_at": "2027-01-01T16:56:55.000Z",
         "language": "English"
-      },
-      {
-        "title": "Artificial Intelligence Meets the Golden Rule - Walter Bradley Center for Natural and Artificial Intelligence",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzlkUC1KRDMtZW1CMldVUG93NTRMajBCRU1Ybmdnc2VVUHROUE40R2QwZFRScl9kUUsyZHp0cDF5bnpUbDZIdk9HSVNIOUNBQzVkZmJESXN2M3hqY1pnWHRqY2dpUUhmd0otWlFObUhRN1hTcDh5Ym5IRi1xZzZFMnF6WQ?oc=5",
-        "source": "Walter Bradley Center for Natural and Artificial Intelligence",
-        "provider": "Google News",
-        "published_at": "2027-01-01T16:28:56.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda - WAVY.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSy1kVTVoTUxDT2k5bk56RTlaR3hVbzlxMzI4UHlqbXdfQ1VLWTNzd1pmN2NSbm90VFB1ZnJidnoxVnFubmxDYWFmWUpSaUtNeWxTY0ltd0NHUXpYQXUxRHU1OU9Ra1FiWWpxQWRlNU9kNHBwdy1ROVd1bDQxd1pwYWl2bTdNTFktMUZzMUctbjNXVmtpdDNVSjNBMkNFWWFDVkJ0T3RQWF9rc3IxZFZlZUhOQzhhbzlSUXhaTdIBwgFBVV95cUxOeFpvdGdIb2tXNWc2ZzNCY05qaHhpbXhaNExmSmJveTZZbzl6UEJCcTViMXd4WGpoNnZnLXJUV3BhaWJRVk5JV1Itb3M0V1R2NkdnX1Q5OURRalZkckIyZGhVeTd2cUxiWlEyX1VlLXVqZ2lYc3l4MXlYS1F4NnRhTWg1a01QUjliaUJjUTVTZjdhRmM0U2ZWN3NJdjdGd183cHBQU3VFcjc4R1JWTDdTbmlfbTFjeS1lMHZKM1FVUklsZw?oc=5",
-        "source": "WAVY.com",
-        "provider": "Google News",
-        "published_at": "2027-01-01T15:59:48.000Z",
-        "language": "English"
-      },
-      {
-        "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk - Georgia Public Broadcasting",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
-        "source": "Georgia Public Broadcasting",
-        "provider": "Google News",
-        "published_at": "2027-01-01T15:44:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "2027 California employment law updates: Artificial intelligence and workplace surveillance - Part 1 - Daily Journal",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVB0MEI2Y2c5ZzRHWjJQMWN2SlJXdFdBT3ZJcy1pSzFKVGQ3dkxqZTd5R0JueHcza2FKOTA3S3N4NmV5WWRTTU8tcl9iUmJ5c0ZKbVN1dHl2TzUwcjhUUm5veUNpdWMyalgyWXVTV0d1NkQ0OGxnTjdhYlUyLVRYRVZ3WVFNRHpEYWZwcWEwM2JXSG13MTN1WE01eHhfMnRNSTd3Y3VSMF9kbmpRa21oR0p4eEVGMUtLWUtZVlB6Y0pKTGNOV1pILWdlNWtENXd6TS1KRzkwVQ?oc=5",
-        "source": "Daily Journal",
-        "provider": "Google News",
-        "published_at": "2027-01-01T15:04:16.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
-        "source": "Reuters",
-        "provider": "Google News",
-        "published_at": "2027-01-01T14:56:15.000Z",
-        "language": "English"
       }
     ],
     "society": [
+      {
+        "title": "USCG Base Miami Beach (027) - Homeland Security (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12aXR6VVN0YWxJOHpDMGQyYnJ6aXFaZ2liRkIyT1l5aWdtZnRrVTR2S0pqcklteVl4dmZ5ZGcteHhaVmVyQWZIY2p1TUNuVE5udzNrX0RUeUc?oc=5",
+        "source": "Homeland Security (.gov)",
+        "provider": "Google News",
+        "published_at": "2027-01-02T05:13:42.000Z",
+        "language": "English"
+      },
+      {
+        "title": "The top quotes from United Cup media days: 'We're the OGs' - WTA Tennis",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0FDU1BUTUZmeUs1dEFaaVF4X3NuN3pNaEF6WEdqekVFNEd5SzVvUVFrZG53WTg5Z2JMbkxxa0NSQTRRb1hjM2JfNDN0NVhFOTk0amhPQU9qQ05VRklibHBaSjR3ZHdfLW5SbUxMQ0JaXzJzQnlmTWJEVGNkOEZpZUVvYjZiS2ZVOU5yWDRIenZGd0l6NVJ0aW9ZbmpqUlFBSmxfR0NhdnlfWkpCRDdTSXFVTFF6Z2ppcVp0QzFtc2NGbGZq?oc=5",
+        "source": "WTA Tennis",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:06:37.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a2ZiUklCdlFxdWo0RU9zaW02dG9EUlU0WDBhZW9FUE5aNDNhZUgtbUw5aExyTXZJQ0VXVnZYZlJUUFVBeWNONnBhSlVNNy13VldOeXlUc3pzZTNvSzZzYnNtdXF2LVE5S0pTM0w4NA?oc=5",
+        "source": "MIT Media Lab",
+        "provider": "Google News",
+        "published_at": "2027-01-02T04:02:01.000Z",
+        "language": "English"
+      },
+      {
+        "title": "SAS 120, WAS 101: Trae Young Postgame Media Availability - NBA.com",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX21UQ2swclJzbnVvSWxvakFaUng0WE5Lb2EtTWFGMkEwSWphWFBReDdDdTI1MVdDdUtmV21zSE5SenpqX3pjX1B1OWs1cmhrUDh3NlhZYmZRNExacDJBa216WUdXMFM0cV93QjRTX25vWVg5aVp1bndqMUR0NE9ldzYtV0tfRDAzZE1NRE5xcw?oc=5",
+        "source": "NBA.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:48:06.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Monday Musings: The Word of the Year in Sports Media - Sports Media Watch",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzlqMkFpV0tVdjVZSDE5cHZpRmU5SDYxOVFrZ2t0R3BkeDhWZk1xanNnMHQxelJkUWVIeDZiRk1PYUxoeENTc3M0VnBOMlN6TVpheVVnSGE1NFRPMVA0eERxdVhEbFRqazhFSHozQUVsbWJEWThkVkI1dG90VDJYMmJOT0hSX0RkdlNWa09MVnNwQkJXc1E?oc=5",
+        "source": "Sports Media Watch",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:30:37.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd09oZGZISDZ0Mkd5YVFUaXpPOHpUYzlRM09xSnV0VHp1Nlh5eUVkU2tqSTEyOHBFSTBub1Rtd1dzelBtX2YwaWN2cTlDXzVXUnFFM3VWM19HMFNBUG9kY1Q5Z3RldE43ZklRaGd5dS1KOWQ0Mnl2MnVJV3VJQklNVV9B?oc=5",
+        "source": "The New York Times",
+        "provider": "Google News",
+        "published_at": "2027-01-02T03:17:30.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Chapter 11. Connection Between Social Media and Video Games - Psychiatry Online",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WTR6c2k4ZkZ5YjlYVUduMlhxVmN1N0FiTldPS202SmwxR29tY2M2QVdlcUlWcVBucVJrbUh3Q1NJWUFTZVg5NTA3Um5zczF0S2czR3ZmT1FFRDF0Q3E3ZnJLWEZLWkh1NlZBZnNlekJJd19SbndyUHotSVNGNlE?oc=5",
+        "source": "Psychiatry Online",
+        "provider": "Google News",
+        "published_at": "2027-01-02T01:31:28.000Z",
+        "language": "English"
+      },
+      {
+        "title": "Oliver Moore Postgame Media Availability | 1.1.27 - NHL.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHdQNjJPWmk5a1lvMzVwYzVKdlVRbldDRm5NdkRWazFxZU9iVGd4Wmh4d2czakZmZkpVbUhHdEFHZ1VPZWYyd2s3eE9RbzM4NE1ucGt6TGYtbXNEWWQ4SVMxOF9lM1dzVEZNR2w3Z3c0NFVsZXQzUHhfZ2dkcE03Y2NsMlcwUmlXUDlMZUFCbEdYb3BUQ19yU2pyRUoxb28?oc=5",
+        "source": "NHL.com",
+        "provider": "Google News",
+        "published_at": "2027-01-02T00:51:54.000Z",
+        "language": "English"
+      },
+      {
+        "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated' - PBS",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2VCSUtXQ2ZuTHRZV2tCWDB1N0NyRHR4d29qSzZYTV9RdUcxY0F6RkY2YW16T0R3YzlXT1FXVXF0VXY2c21DaXZyMGp3Z1l3YjQ5dldYdVNPaEtVMThUYUZERnRhR3dXS3RhLXJPaWo5emtBdW1xckJ3SDR0eU9PSzlQNzl6V05XRWtXWE9BeEFnVXZKLUN1amJnbVdnaEk2ams3dml1ZFVhd2JWWV9aTkt2QzlvZWlVMy1rVWpjaHI2eVdLRF9Uc1V1WEbSAdIBQVVfeXFMUHgtQlhjU2RZc2xlTGNCLXNRRFg5Um94Y1ZOYm1KckxpTFZNT2dxWU1QbU40TV9kZVNPUXFveXpqNUw5RWJDNnNUcGthNk54S1FXZUV4cEVuMS1TUjJPalJwSWxRbXp5bFprVVhzLTBSaVpLckZLTHcydWZSQkwwQ09IcHd0WEVFS1A4MWZmeFotbnlZWVJfMnM4YXotMkRhR0V5dmd5M1IzODFvNmUzNXU4eXpwQ09MX3ZUXzJJTFVKS3Rfcm5rdVl1dEJqbnFQT2xn?oc=5",
+        "source": "PBS",
+        "provider": "Google News",
+        "published_at": "2027-01-01T23:16:01.000Z",
+        "language": "English"
+      },
       {
         "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up - CNBC",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSDV1dWVFeWFWeTBtc09FRU9RSldWdlRqcWNBS0UzTzJhODhjUFlHYXM5Q3dFWTVQOTVnVC1rbTJxM0dTUWlkTUs4T0VPSkQ1WFdVNFl3cVNiTEtuLTk3RHV3UlhNaWtwZFFfdVlSX2RzUlNQenJDUkxOYUNMU0FaQ1J6VnFBbUdWNm9KenNpLVFqY2tkemhyTm1nb1I3SHh6UUZodWRpVEUwalNqN0pNRl9meWdMTURIek84WUs5M2REMVB4dHA3Z0p5WkxfUdIB0wFBVV95cUxQMHF6ajJ3SUtHN0dZaXB3MjZRRmVBV0ZoZjlkTnV6eE8xRnRMamVSZUZZbGhEX3kzNXFXX0RvcldTakM5YmFsaXhJdGF1aG5sejk2aXp3ZFI0X0lXaWpKQ1J5dFpDeWFPWWJTOGZQanYwSXAwd19ZTHhPY1hFNW9URTRpUng1XzFFTmlVQXlHcy1ydE1MSUlXeFNlTnVQQ3RFamIxODV3YUpZQ19idlVIUkRTaFRPTFo4SFFZMkVRSjNjeDI2SjlkdWJ2Y2pIaV9JR3g4?oc=5",
@@ -725,78 +797,6 @@
         "source": "YES! Magazine",
         "provider": "Google News",
         "published_at": "2027-01-01T21:52:42.000Z",
-        "language": "English"
-      },
-      {
-        "title": "TRUE EDUCATION IS HUMAN: Passion, Ethics, & Lived Experience in the Classroom - newpol.org",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbG5uUV9uOExiazdtaHBPeEdRbDdPUUJ2T3dnRVZzZ2dlemRDRW00bGpTY0pvdmh2M29vS1dNRHZFZFUxc25wTkFGSW1aZmlNbk5kVjU1Snd4RnhTMUt3cnpoTkIwVFRJT1NwUW5vaU56bHFfRmhJSjFyeF8taWVFQVhTcmhhYnZ5Y3BpQ2drUUVJLUhELXlz?oc=5",
-        "source": "newpol.org",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:50:32.000Z",
-        "language": "English"
-      },
-      {
-        "title": "The NYC Indie Spotlight: Homebody Trailer - NYC.gov",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0cGw0UkxJSnBKQUEzV3RHaTROSWxfbFMya0FQY185QVBkTTVEV2NCX2IydVdweDZSbEdsT3ZERm9iLTVNWHlROFBjQnA3REdhM0VBQjRmMGw1X2szMnhPS0dGZlQ1ZGM?oc=5",
-        "source": "NYC.gov",
-        "provider": "Google News",
-        "published_at": "2027-01-01T21:48:52.000Z",
-        "language": "English"
-      },
-      {
-        "title": "U.S.-Mexico Border Update: border barrier construction, migration in Mexico, border technologies - Washington Office on Latin America | WOLA",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRFRUYXBoMUNhSDRzZkx5bFBwMDNzZWVnSGtLY0t1VzFiWkRVeHFEWEc5Z296TFNBTVJ1WHhzWlJqRXA1SFlCVUM5U0NLWDVadGw1bi02VW9sNHdFMmEwdW1CZVhNcGNKb0c2ZF8xdFNRMFNKaWNnT0xJazQyQ1RYRjY4dXF0VFk0djQtekpQV2RRcEtTZExXQmpXTTFYSWpXT1U5U3Y4eXVkdWFYbnJYOFFFQU4yWEV1MnMzMnZ4OA?oc=5",
-        "source": "Washington Office on Latin America | WOLA",
-        "provider": "Google News",
-        "published_at": "2027-01-01T20:01:49.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Opinion | The K-12 Education Menu Goes à la Carte - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT3JkbURRNjU3Vm83Z0h4U1FNT0RLTlEwSnZNcC0zajFqZHlWZ2QtZWZlaWNDYi02SzBFU0EwcVFQd0lpS19TOC1ob2lILTdJV1E2VzFDNmF1cV95dzlHVUxnNGlORklPSXBxVS1PRVNKVHhXam5zOXBfWHBsQi0wXzR3?oc=5",
-        "source": "WSJ",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:33:00.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Media op: Danault - NHL.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HcnoxdjBseGlVUzJyNzJSWmpxcGNiOEdlTEhQLXY0bXM1bS05NkphUExmQVJJejc0SVEwcjc0UnlRV0RMQUNlcktPdmNJaGNmYXc0Zm9yT21LSXpjc19ibkZKTHc3dHNXVjdrR0FvNFhGZko2?oc=5",
-        "source": "NHL.com",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:06:07.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Edge David Bailey Media Availability (1/1) | Week 17 - New York Jets",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2xlRzRXSGpvcnp4LW1KM1FYeTRYOHhrX3laWGw5cTRSaks5X1JoeDFqTlVMa0Z5Qkc2UkJnZklMcnU4b19uMXlROEJ4UW9pTWZnLTJ6YU9qRy15bXFRUEdxZ2txY2RjSFAyaHQ2V3hldG5RLU1KeXNBa1hPRWVlLXQ0cG1zXzl4MU42dnZoX1A?oc=5",
-        "source": "New York Jets",
-        "provider": "Google News",
-        "published_at": "2027-01-01T19:05:47.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Project Overview ‹ 12 Predictions for AI 2027 - MIT Media Lab",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a2ZiUklCdlFxdWo0RU9zaW02dG9EUlU0WDBhZW9FUE5aNDNhZUgtbUw5aExyTXZJQ0VXVnZYZlJUUFVBeWNONnBhSlVNNy13VldOeXlUc3pzZTNvSzZzYnNtdXF2LVE5S0pTM0w4NA?oc=5",
-        "source": "MIT Media Lab",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:56:46.000Z",
-        "language": "English"
-      },
-      {
-        "title": "DL Harrison Phillips Media Availability (1/1) | Week 17 - New York Jets",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhqU0ktV09vSGVjRTNLX0dsWWltOUx4d1pCckpBRDZaY0xyR3NHak1RZFRzblBXWkViQ1VlZlM4WkJUVkVDMzcxd0NweDREZ1RBWkxpYVNSWHFfMDlSb0I1ZlB3c2h1ME84cjJibjEzVk1Xc2pscUJUM1ZKTE1XZkNOdUJWSUJrQzU3SDA0N1Y5RG9yY3dn?oc=5",
-        "source": "New York Jets",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:45:47.000Z",
-        "language": "English"
-      },
-      {
-        "title": "Practice Media | Jan. 1, 2027 - NHL.com",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PY0JjdW5mR3Z0OGtaZ1FBd0dTTU52eGJSX2QzUmd3RzZPbEJmUXV5MmtaZXBNcmFLRFh5Y1NYWGw1d0lzSU1SbEtqYXJvcnZILU5rTjVxSmN4UHBjRkZfZ1lreWg5RUpCRkVINlBSNl9PMkpyRlVTcmtTalhuWWc?oc=5",
-        "source": "NHL.com",
-        "provider": "Google News",
-        "published_at": "2027-01-01T18:43:24.000Z",
         "language": "English"
       }
     ]

@@ -1,96 +1,91 @@
 {
-  "generated_at": "2027-01-01T23:49:12.678Z",
+  "generated_at": "2027-01-02T06:14:48.257Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
     "russia-ukraine-war": [
       {
-        "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-        "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-ceasefire-violations-zelensky-putin-trump-20270101.html",
-        "source": "inquirer.com",
+        "title": "Progressive Charlestown : Impeach , Convict , and Remove Lawless Warmonger Trump",
+        "url": "https://www.progressive-charlestown.com/2027/01/impeach-convict-and-remove-lawless.html",
+        "source": "progressive-charlestown.com",
         "provider": "GDELT",
-        "published_at": "2027-01-01T23:00:00Z",
-        "language": "English"
-      },
-      {
-        "title": "US intelligence chiefs warn Congress of Cuba drone buildup ; allege China role in supplying components",
-        "url": "http://www.irishsun.com/news/279537929/us-intelligence-chiefs-warn-congress-of-cuba-drone-buildup-allege-china-role-in-supplying-components",
-        "source": "irishsun.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T23:00:00Z",
-        "language": "English",
-        "source_country": "Ireland"
-      },
-      {
-        "title": "Missile alerts across Ukraine minutes after U . S .- brokered New Year ceasefire ends",
-        "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
-        "source": "nbcnews.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T23:00:00Z",
+        "published_at": "2027-01-02T05:45:00Z",
         "language": "English",
         "source_country": "United States"
       },
       {
-        "title": "European Leaders Back Ukraine as New Year Ceasefire Faces Strain - Novinite . com",
-        "url": "https://www.novinite.com/view_news.php?id=242274",
-        "source": "novinite.com",
+        "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+        "url": "https://www.kcra.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
+        "source": "kcra.com",
         "provider": "GDELT",
-        "published_at": "2027-01-01T23:00:00Z",
+        "published_at": "2027-01-02T05:15:00Z",
         "language": "English",
-        "source_country": "Bulgaria"
+        "source_country": "United States"
       },
       {
-        "title": "New Year ceasefire begins as Russia, Ukraine swap POWs",
-        "url": "https://biztoc.com/x/59e1f0d49cf71ad9",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-31T19:15:53Z"
+        "title": "Cuba expanded drone program after Venezuela raid , US Congress told",
+        "url": "https://www.smh.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html",
+        "source": "smh.com.au",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T04:00:00Z",
+        "language": "English",
+        "source_country": "Australia"
       },
       {
-        "title": "Russia Restoring WWII Airfields and Bunkers Near NATO Border",
-        "url": "https://biztoc.com/x/20bf223fd956f4c3",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-31T19:15:35Z"
+        "title": "Putin hails war effort as Russians wish for peace",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace",
+        "source": "Al Jazeera English",
+        "published_at": "2027-01-01T06:01:15Z"
       },
       {
-        "title": "Potential Ireland-Ukraine ‘drone deal’ discussed during call between Taoiseach and Zelenskyy",
-        "url": "https://www.thejournal.ie/potential-drone-deal-discussed-during-call-between-taoiseach-and-zelenskyy-7272213-Dec2026/",
-        "source": "TheJournal.ie",
-        "published_at": "2026-12-31T19:00:24Z"
+        "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia",
+        "source": "Al Jazeera English",
+        "published_at": "2027-01-01T05:54:42Z"
       },
       {
-        "title": "Map Shows How Russia Failed Its 2026 Objective in Ukraine Stalemate",
-        "url": "https://biztoc.com/x/16672ca553ddd49d",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-31T19:00:23Z"
+        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
+        "url": "https://slashdot.org/firehose.pl?op=view&id=187213052",
+        "source": "Slashdot.org",
+        "published_at": "2027-01-01T01:52:49Z"
+      },
+      {
+        "title": "Putin says \"together we will prevail\" as Russia welcomes 2027 amid war with Ukraine",
+        "url": "https://m.economictimes.com/news/international/world-news/putin-says-together-we-will-prevail-as-russia-welcomes-2027-amid-war-with-ukraine/articleshow/137213673.cms",
+        "source": "Economictimes.com",
+        "published_at": "2027-01-01T01:37:17Z"
+      },
+      {
+        "title": "Russia made almost no battlefield advances in 2026, analysis shows",
+        "url": "https://uk.news.yahoo.com/ukraine-war-briefing-russia-made-011010682.html",
+        "source": "Yahoo Entertainment",
+        "published_at": "2027-01-01T01:10:10Z"
       }
     ],
     "israel-gaza-war": [
+      {
+        "title": "Israel gives Board of Peace until April to disarm Hamas in Gaza",
+        "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+        "source": "Free Malaysia Today",
+        "published_at": "2026-12-31T21:27:59Z"
+      },
       {
         "title": "Israeli army officers questioned over Gaza human shield allegations",
         "url": "https://www.channelnewsasia.com/world/israeli-army-officers-questioned-over-gaza-human-shield-allegations-6745196",
         "source": "CNA",
         "published_at": "2026-12-31T18:57:14Z"
-      },
-      {
-        "title": "Israeli Defence Minister gives Board of Peace until 15 April to disarm Hamas",
-        "url": "https://en.protothema.gr/2026/12/31/israeli-defence-minister-gives-board-of-peace-until-15-april-to-disarm-hamas/",
-        "source": "Protothema.gr",
-        "published_at": "2026-12-31T17:31:40Z"
-      },
-      {
-        "title": "Mansour Abbas tells Italian newspaper Hamas is 'absolutely a terrorist organization'",
-        "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-31/ty-article/.premium/mansour-abbas-tells-italian-paper-hamas-is-absolutely-a-terrorist-organization/000001a2-cc98-de77-a7e7-feb928050000",
-        "source": "Haaretz",
-        "published_at": "2026-12-31T17:26:04Z"
-      },
-      {
-        "title": "IDF: Over 2.7 million tons of food entered Gaza since ceasefire",
-        "url": "https://www.israelnationalnews.com/news/440134",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-31T17:07:13Z"
       }
     ],
     "sudan-civil-war": [
+      {
+        "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-269/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T05:15:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      },
       {
         "title": "Could the war in Sudan spread beyond its borders?",
         "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders",
@@ -154,20 +149,7 @@
         "published_at": "2026-12-24T00:58:23Z"
       }
     ],
-    "yemen-civil-war": [
-      {
-        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "url": "https://biztoc.com/x/4bfe7bd3facaa66a",
-        "source": "Biztoc.com",
-        "published_at": "2026-12-31T16:41:53Z"
-      },
-      {
-        "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-        "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
-        "source": "Al Jazeera English",
-        "published_at": "2026-12-31T12:59:41Z"
-      }
-    ],
+    "yemen-civil-war": [],
     "south-china-sea-dispute": [
       {
         "title": "Keeping the South China Sea Code anchored in UNCLOS",
@@ -178,35 +160,25 @@
     ],
     "israel-iran-confrontation": [
       {
-        "title": "WATCH: Iranian officials stranded after U.S. shuts down their flight home from exotic location",
-        "url": "https://www.wnd.com/2026/12/watch-iranian-officials-stranded-after-u-s-shuts/",
-        "source": "Wnd.com",
-        "published_at": "2026-12-31T18:35:41Z"
+        "title": "Trump reveals Israel warned of possible Cuban drone threat to his Florida estate",
+        "url": "https://www.israelnationalnews.com/news/440171",
+        "source": "Israelnationalnews.com",
+        "published_at": "2027-01-01T05:43:05Z"
       },
       {
-        "title": "Iran and Cuba are linked, but Israel didn’t make Trump act",
-        "url": "https://www.israelnationalnews.com/news/440141",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-31T18:34:45Z"
+        "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+        "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+        "source": "CNBC",
+        "published_at": "2027-01-01T05:01:01Z"
       },
       {
-        "title": "Fear not, Israel",
-        "url": "https://www.israelnationalnews.com/news/440146",
-        "source": "Israelnationalnews.com",
-        "published_at": "2026-12-31T18:06:00Z"
+        "title": "Trump wants Israel out of Syria. Eisenkot should name his price, not stall",
+        "url": "https://www.haaretz.com/middle-east-news/syria/2027-01-01/ty-article/.premium/trump-wants-israel-out-of-syria-eisenkot-should-name-his-price-not-stall/000001a2-ce7e-d295-a7ef-deff7b820000",
+        "source": "Haaretz",
+        "published_at": "2027-01-01T04:00:37Z"
       }
     ],
-    "libya-fragmentation": [
-      {
-        "title": "Arab News | Egyptian foreign minister : we are open to security coordination with Syria",
-        "url": "https://www.arabnews.com/middle-east/egyptian-foreign-minister-we-are-open-to-security-coordination-with-syria-3018474",
-        "source": "arabnews.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T09:45:00Z",
-        "language": "English",
-        "source_country": "Saudi Arabia"
-      }
-    ],
+    "libya-fragmentation": [],
     "syria-transition-crisis": [
       {
         "title": "Ayoub Kara warns of genocide against Druze in southern Syria",
@@ -216,42 +188,6 @@
       }
     ],
     "sahel-jihadist-insurgency": [
-      {
-        "title": "Niger extends deadline for expelled Mahamid Arab departure",
-        "url": "https://www.africanews.com/2027/01/01/niger-extends-deadline-for-expelled-mahamid-arabs-departure/",
-        "source": "africanews.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T14:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Niger Extends Expulsion Deadline for Mahamid Arabs as 37 , 000 Flee to Nigeria , Chad - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
-        "url": "https://www.nigerianeye.com/2027/01/niger-extends-expulsion-deadline-for.html",
-        "source": "nigerianeye.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T09:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
-      {
-        "title": "Ukraine Training Al - Qaeda - Linked Separatist Militants Fighting Russians In Mali",
-        "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/",
-        "source": "news.antiwar.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T05:30:00Z",
-        "language": "English",
-        "source_country": "United States"
-      },
-      {
-        "title": "Nigeria : The Mahmid Arab - Nigeria Test of Border Security and State Responsibility",
-        "url": "https://allafrica.com/stories/202612310228.html",
-        "source": "allafrica.com",
-        "provider": "GDELT",
-        "published_at": "2026-12-31T18:15:00Z",
-        "language": "English",
-        "source_country": "Nigeria"
-      },
       {
         "title": "A reset of diplomatic ties between the EU and the Sahel?",
         "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
@@ -265,44 +201,15 @@
         "published_at": "2026-12-14T21:42:56Z"
       }
     ],
-    "drc-eastern-conflict": [],
+    "drc-eastern-conflict": [
+      {
+        "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+        "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-31T23:45:46Z"
+      }
+    ],
     "somalia-al-shabaab-insurgency": [
-      {
-        "title": "Somalia ends two - year term on UN Security Council",
-        "url": "https://horseedmedia.net/en/somalia-ends-un-security-council-term/429961/",
-        "source": "horseedmedia.net",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T16:30:00Z",
-        "language": "English",
-        "source_country": "Somalia"
-      },
-      {
-        "title": "US remittance ban hits Somalia immediately , stoking fears of economic & humanitarian shock",
-        "url": "https://hapakenya.com/2027/01/01/us-remittance-ban-hits-somalia-immediately-stoking-fears-of-economic-humanitarian-shock/",
-        "source": "hapakenya.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T10:15:00Z",
-        "language": "English",
-        "source_country": "Kenya"
-      },
-      {
-        "title": "Somalia TikTok fundraising networks raise terrorist financing concerns",
-        "url": "http://sunatimes.com/articles/6672/Somalias-TikTok-fundraising-networks-raise-terrorist-financing-concerns",
-        "source": "sunatimes.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T07:15:00Z",
-        "language": "English",
-        "source_country": "Somalia"
-      },
-      {
-        "title": "US Democrats Accuse Trump of Targeting Somali Americans",
-        "url": "https://diplomat.so/articles/1743/US-Democrats-Accuse-Trump-of-Targeting-Somali-Americans",
-        "source": "diplomat.so",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T05:30:00Z",
-        "language": "English",
-        "source_country": "Somalia"
-      },
       {
         "title": "Trump officially ends bank transfers to Somalia over fraud concerns: ‘Turning off the hose’",
         "url": "https://nypost.com/2026/12/31/us-news/trump-officially-ends-bank-transfers-to-somalia-over-fraud-concerns-turning-off-the-hose/",
@@ -326,6 +233,30 @@
         "url": "https://www.newser.com/story/402551/trump-order-blocks-most-us-money-transfers-to-somalia.html",
         "source": "Newser",
         "published_at": "2026-12-31T14:49:00Z"
+      },
+      {
+        "title": "Trump bans U.S. money transfers to Somalia with executive order",
+        "url": "https://www.cbsnews.com/minnesota/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+        "source": "CBS News",
+        "published_at": "2026-12-31T11:53:45Z"
+      },
+      {
+        "title": "Trump signs order banning money transfers to Somalia from the U.S.",
+        "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+        "source": "NBC News",
+        "published_at": "2026-12-31T04:29:23Z"
+      },
+      {
+        "title": "Trump seeks to ban US remittances to Somalia",
+        "url": "https://rt-english.com/africa/650774-trump-seeks-ban-us-remittances-somalia/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-29T09:51:08Z"
+      },
+      {
+        "title": "UN extends peacekeeping mission in Somalia",
+        "url": "https://rt-english.com/africa/650539-un-extends-african-union-somalia-peacekeeping-mission/",
+        "source": "Rt-english.com",
+        "published_at": "2026-12-24T13:57:57Z"
       }
     ],
     "haiti-gang-crisis": [
@@ -342,7 +273,14 @@
         "published_at": "2026-12-29T13:57:43Z"
       }
     ],
-    "mexico-cartel-conflict": [],
+    "mexico-cartel-conflict": [
+      {
+        "title": "Mexican Government Sends Even More Soldiers to Sinaloa As Cartel War Rages On",
+        "url": "https://www.breitbart.com/border/2026/12/31/mexican-government-sends-even-more-soldiers-to-sinaloa-as-cartel-war-rages-on/",
+        "source": "Breitbart News",
+        "published_at": "2026-12-31T21:26:46Z"
+      }
+    ],
     "venezuela-guyana-essequibo-dispute": [
       {
         "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
@@ -362,92 +300,54 @@
     ],
     "taiwan-strait-tension": [
       {
-        "title": "Trump signs PORCUPINE Act to streamline US arms sales to Taiwan",
-        "url": "https://www.voanews.com/a/trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan-20261231/8242344.html",
-        "source": "VOA News",
-        "published_at": "2026-12-31T19:37:52Z"
+        "title": "Taiwan’s leader says relations with US remain ‘strong and robust’",
+        "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/taiwan-s-leader-says-relations-with-us-remain-strong-and-robust",
+        "source": "Free Malaysia Today",
+        "published_at": "2027-01-01T02:28:31Z"
       },
       {
-        "title": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
-        "url": "https://www.zerohedge.com/geopolitical/xi-rings-new-year-taiwan-reunification-talk-chip-bill-donroe-doctrine-push-world",
-        "source": "Zerohedge.com",
-        "published_at": "2026-12-31T16:40:00Z"
+        "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+        "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "source": "Al Jazeera English",
+        "published_at": "2026-12-31T23:47:25Z"
       },
       {
-        "title": "Trump's war on Islands: Taiwan is China. Greenland and Cuba are America. England could technically be Russia [Dumbass]",
-        "url": "https://www.fark.com/comments/14308654/Trumps-war-on-Islands-Taiwan-is-China-Greenland-Cuba-are-America-England-could-technically-be-Russia",
-        "source": "Fark.com",
-        "published_at": "2026-12-31T16:32:42Z"
-      },
-      {
-        "title": "Xi Makes New Year ‘Reunification’ Pitch to Taiwan Days After Trump Calls Island Nation ‘China’",
-        "url": "https://www.mediaite.com/media/news/xi-makes-new-year-reunification-pitch-to-taiwan-days-after-trump-calls-island-nation-china/",
-        "source": "Mediaite",
-        "published_at": "2026-12-31T14:06:40Z"
-      },
-      {
-        "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion, Looted Artworks Found in Ukraine, and More: Morning Links for December 31, 2026",
-        "url": "https://www.artnews.com/art-news/news/gwangju-biennale-president-looted-art-ukraine-morning-links-1234812344/",
-        "source": "ARTnews",
-        "published_at": "2026-12-31T13:57:03Z"
-      },
-      {
-        "title": "Raport al Pentagonului. China își consolidează rapid puterea militară pentru o posibilă invazie în Taiwan. Beijingul și-a modernizat forțele armate pentru descuraja sau contracara o eventuală intervenție militară americană într-un conflict din regiunea Indo Pacifică.",
-        "url": "https://www.biziday.ro/380670-2/",
-        "source": "Biziday.ro",
-        "published_at": "2026-12-31T11:14:16Z"
+        "title": "After Tucson F-16 ground crash, why Taiwan’s jets train under US codes — and what Washington gains",
+        "url": "https://www.foxnews.com/us/tucson-f-16-ground-crash-taiwan-jets-train-us-codes-washington-gains",
+        "source": "Fox News",
+        "published_at": "2026-12-31T22:00:00Z"
       }
     ],
     "korean-armistice-standoff": [
+      {
+        "title": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports",
+        "url": "https://m.economictimes.com/news/international/world-news/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports/articleshow/137213932.cms",
+        "source": "Economictimes.com",
+        "published_at": "2027-01-01T02:05:05Z"
+      },
       {
         "title": "North Korean online fraudster who scammed Americans and Canadians arrested in Cambodia, accused of transactions worth over $1.8 billion",
         "url": "https://en.protothema.gr/2026/12/31/north-korean-online-fraudster-who-scammed-americans-and-canadians-arrested-in-cambodia-accused-of-transactions-worth-over-1-8-billion/",
         "source": "Protothema.gr",
         "published_at": "2026-12-31T14:17:31Z"
-      },
-      {
-        "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
-        "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-        "source": "Fox News",
-        "published_at": "2026-12-30T16:04:25Z"
-      },
-      {
-        "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-        "url": "https://www.digitaljournal.com/article/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/",
-        "source": "Digital Journal",
-        "published_at": "2026-12-30T09:05:00Z"
-      },
-      {
-        "title": "North Korea stole record €6.5bn in cryptocurrency - Seoul",
-        "url": "https://www.rte.ie/news/world/2026/1230/1604300-north-korea-cryptocurrency/",
-        "source": "RTE",
-        "published_at": "2026-12-30T08:27:22Z"
       }
     ],
     "india-pakistan-kashmir-conflict": [
       {
-        "title": "Rescue operation continues in Indian - administered Kashmir as 13 more bodies recovered , death toll reaches 72",
-        "url": "https://www.presstv.co.uk/Detail/2027/01/01/784607/at-least-13-people-killed-by-another-avalanche-in-himalayan-village-in-kashmir",
-        "source": "presstv.co.uk",
+        "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2027/01/02/at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days-8/",
+        "source": "ghanamma.com",
         "provider": "GDELT",
-        "published_at": "2027-01-01T19:30:00Z",
-        "language": "English"
-      },
-      {
-        "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-        "url": "https://www.wcvb.com/article/rescuers-avalanche-himalayan-kashmir-undetected/74826840",
-        "source": "wcvb.com",
-        "provider": "GDELT",
-        "published_at": "2027-01-01T19:30:00Z",
+        "published_at": "2027-01-02T05:15:00Z",
         "language": "English",
-        "source_country": "United States"
+        "source_country": "Ghana"
       },
       {
-        "title": "India spending 31K cr to boost underground assets along border – The Navhind Times",
-        "url": "https://navhindtimes.in/national-news/india-spending-31k-cr-to-boost-underground-assets-along-borders/",
-        "source": "navhindtimes.in",
+        "title": "MoD to construct underground shelters for formations deployed along Pak borders",
+        "url": "https://www.dailyexcelsior.com/mod-to-construct-underground-shelters-for-formations-deployed-along-pak-borders/",
+        "source": "dailyexcelsior.com",
         "provider": "GDELT",
-        "published_at": "2027-01-01T19:30:00Z",
+        "published_at": "2027-01-02T00:45:00Z",
         "language": "English",
         "source_country": "India"
       },
@@ -456,23 +356,86 @@
         "url": "https://www.hurriyetdailynews.com/more-than-60-feared-killed-by-avalanche-in-indian-kashmir-231240",
         "source": "Hurriyet Daily News",
         "published_at": "2026-12-31T09:41:48Z"
-      },
-      {
-        "title": "Pakistan's music finds listeners beyond political borders",
-        "url": "https://www.dw.com/en/pakistans-music-finds-listeners-beyond-political-borders/a-80320484",
-        "source": "DW (English)",
-        "published_at": "2026-12-30T12:51:00Z"
-      },
-      {
-        "title": "How Pakistani music transcends political borders",
-        "url": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484",
-        "source": "DW (English)",
-        "published_at": "2026-12-30T12:51:00Z"
       }
     ],
-    "ethiopia-northern-conflict": [],
-    "nigeria-internal-security-crisis": [],
+    "ethiopia-northern-conflict": [
+      {
+        "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-269/",
+        "source": "ghanamma.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T05:15:00Z",
+        "language": "English",
+        "source_country": "Ghana"
+      }
+    ],
+    "nigeria-internal-security-crisis": [
+      {
+        "title": "Political violence rose in 2026 , data shows . This year could be worse .",
+        "url": "https://www.spokesman.com/stories/2027/jan/01/political-violence-rose-in-2026-data-shows-this-ye/",
+        "source": "spokesman.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T23:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "2027 Election : Kalu warns against violence says Nigeria will remain one",
+        "url": "https://dailypost.ng/2027/01/01/2027-election-kalu-warns-against-violence-says-nigeria-will-remain-one/",
+        "source": "dailypost.ng",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T22:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
+        "title": "Pope Denounces Beheading of African Christians Without Identifying Attacker Jihadist Motivation",
+        "url": "https://www.breitbart.com/faith/2027/01/01/pope-denounces-beheading-african-christians-without-identifying-attackers-jihadist-motivation/",
+        "source": "breitbart.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Gombe CSOs condemn political violence , demand prosecution",
+        "url": "https://punchng.com/2027-gombe-csos-condemn-political-violence-demand-prosecution-of-perpetrators/",
+        "source": "punchng.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T19:30:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      }
+    ],
     "afghanistan-governance-security-crisis": [],
-    "ecuador-organized-crime-crisis": []
+    "ecuador-organized-crime-crisis": [
+      {
+        "title": "Opinion : A military - style war on Latin American cartels is doomed from the start",
+        "url": "https://www.mercurynews.com/2027/01/01/commentary-a-military-style-war-on-latin-american-cartels-is-doomed-from-the-start/",
+        "source": "mercurynews.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T16:00:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "From no new war to military strikes around the world : Trump dramatic reversal | U . S .",
+        "url": "https://english.elpais.com/usa/2026-12-31/from-no-new-wars-to-military-strikes-around-the-world-trumps-dramatic-reversal.html",
+        "source": "english.elpais.com",
+        "provider": "GDELT",
+        "published_at": "2026-12-31T16:00:00Z",
+        "language": "English",
+        "source_country": "Spain"
+      },
+      {
+        "title": "Refrain From Escalating Violence : Trump , Milei and Bukele Gather as Regional Allies Warn Cuba After Strikes",
+        "url": "https://www.ibtimes.co.uk/trump-latin-american-leaders-mar-lago-cuba-strikes-1841963",
+        "source": "ibtimes.co.uk",
+        "provider": "GDELT",
+        "published_at": "2026-12-30T15:30:00Z",
+        "language": "English",
+        "source_country": "United Kingdom"
+      }
+    ]
   }
 }
