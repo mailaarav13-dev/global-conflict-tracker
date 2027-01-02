@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:14:48.257Z",
+  "generated_at": "2027-01-02T13:54:02.674Z",
   "provider": "newsapi.org + GDELT",
   "sample": false,
   "items": {
@@ -275,10 +275,38 @@
     ],
     "mexico-cartel-conflict": [
       {
+        "title": "The Pacific Highway : The global fight against the cartels",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3405813/the-pacific-highway-part-3",
+        "source": "rnz.co.nz",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T04:00:00Z",
+        "language": "English"
+      },
+      {
+        "title": "The Pacific Highway : How international drug syndicates are targeting NZ",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3405340/the-pacific-highway-part-1",
+        "source": "rnz.co.nz",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T04:00:00Z",
+        "language": "English"
+      },
+      {
         "title": "Mexican Government Sends Even More Soldiers to Sinaloa As Cartel War Rages On",
-        "url": "https://www.breitbart.com/border/2026/12/31/mexican-government-sends-even-more-soldiers-to-sinaloa-as-cartel-war-rages-on/",
-        "source": "Breitbart News",
-        "published_at": "2026-12-31T21:26:46Z"
+        "url": "https://www.breitbart.com/politics/2026/12/31/mexican-government-sends-even-more-soldiers-to-sinaloa-as-cartel-war-rages-on/",
+        "source": "breitbart.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T21:15:00Z",
+        "language": "English",
+        "source_country": "United States"
+      },
+      {
+        "title": "Sheinbaum Rejects Trump Regional Bloc as Fight Over Cuba and Mexican Cartels Intensifies",
+        "url": "https://www.latintimes.com/sheinbaum-rejects-trumps-regional-bloc-fight-over-cuba-mexican-cartels-intensifies-603749",
+        "source": "latintimes.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-01T19:45:00Z",
+        "language": "English",
+        "source_country": "United States"
       }
     ],
     "venezuela-guyana-essequibo-dispute": [
@@ -299,6 +327,42 @@
       }
     ],
     "taiwan-strait-tension": [
+      {
+        "title": "Taiwanese president makes appeal for peace , status quo with China – Brandon Sun",
+        "url": "https://www.brandonsun.com/national/2027/01/02/taiwanese-president-makes-appeal-for-peace-status-quo-with-china",
+        "source": "brandonsun.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T10:30:00Z",
+        "language": "English",
+        "source_country": "Canada"
+      },
+      {
+        "title": "Taiwan vice - president makes rare visit to Austria",
+        "url": "https://www.freemalaysiatoday.com/category/world/2027/01/02/taiwan-s-vice-president-makes-rare-visit-to-austria",
+        "source": "freemalaysiatoday.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T10:15:00Z",
+        "language": "English",
+        "source_country": "Malaysia"
+      },
+      {
+        "title": "Taiwan - Europe ties complement U . S . relations amid uncertainties : VP Hsiao",
+        "url": "https://focustaiwan.tw:443/politics/202701020010",
+        "source": "focustaiwan.tw",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T09:45:00Z",
+        "language": "English",
+        "source_country": "Taiwan"
+      },
+      {
+        "title": "Taiwan vice president made rare visit to Austria , official says",
+        "url": "https://www.asiaone.com/world/taiwan-vice-president-made-rare-visit-austria-official-says",
+        "source": "asiaone.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T07:45:00Z",
+        "language": "English",
+        "source_country": "Singapore"
+      },
       {
         "title": "Taiwan’s leader says relations with US remain ‘strong and robust’",
         "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/taiwan-s-leader-says-relations-with-us-remain-strong-and-robust",
@@ -334,11 +398,20 @@
     ],
     "india-pakistan-kashmir-conflict": [
       {
+        "title": "Kashmir avalanches : Indian troops search for survivors",
+        "url": "https://punchng.com/indian-troops-search-for-survivors-after-deadly-avalanches/",
+        "source": "punchng.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T12:15:00Z",
+        "language": "English",
+        "source_country": "Nigeria"
+      },
+      {
         "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2027/01/02/at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days-8/",
+        "url": "https://www.ghanamma.com/2027/01/02/at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days-22/",
         "source": "ghanamma.com",
         "provider": "GDELT",
-        "published_at": "2027-01-02T05:15:00Z",
+        "published_at": "2027-01-02T10:15:00Z",
         "language": "English",
         "source_country": "Ghana"
       },
@@ -370,6 +443,15 @@
       }
     ],
     "nigeria-internal-security-crisis": [
+      {
+        "title": "Kogi Imams pray for violence - free elections , end to insecurity – Daily Trust",
+        "url": "https://dailytrust.com/kogi-imams-pray-for-violence-free-elections-end-to-insecurity/",
+        "source": "dailytrust.com",
+        "provider": "GDELT",
+        "published_at": "2027-01-02T10:15:00Z",
+        "language": "English",
+        "source_country": "Niger"
+      },
       {
         "title": "Political violence rose in 2026 , data shows . This year could be worse .",
         "url": "https://www.spokesman.com/stories/2027/jan/01/political-violence-rose-in-2026-data-shows-this-ye/",
